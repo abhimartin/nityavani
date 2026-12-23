@@ -13,6 +13,7 @@ import { languageName, scriptClass, transliterationLang } from '../lib/lang.ts';
 import { isReadToday, markRead, setTrackPrefs, toggleFavourite, unmarkRead } from '../lib/progress.ts';
 import { navigate } from '../lib/router.ts';
 import { useApp } from '../state.tsx';
+import { ShareVerseButton } from './ShareButtons.tsx';
 
 interface Props {
   reading: ReadingFile;
@@ -109,6 +110,7 @@ export function ReadingCard({ reading, track, manifest, readable = true, heading
         <button type="button" aria-pressed={fav} onClick={() => update((s) => toggleFavourite(s, reading.id))}>
           {fav ? '★ Favourite' : '☆ Favourite'}
         </button>
+        <ShareVerseButton reading={reading} track={track} manifest={manifest} language={language} />
         {!linkToPage ? null : (
           <button type="button" className="link-button" onClick={() => navigate({ tab: 'verse', track: track.id, slug: reading.slug })}>
             Open

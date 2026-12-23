@@ -1,3 +1,4 @@
+import { Festivals } from './components/Festivals.tsx';
 import { Progress } from './components/Progress.tsx';
 import { Settings } from './components/Settings.tsx';
 import { Today } from './components/Today.tsx';
@@ -9,6 +10,7 @@ import { useApp } from './state.tsx';
 const TABS: { tab: Route['tab']; label: string; icon: string }[] = [
   { tab: 'today', label: 'Today', icon: '☀' },
   { tab: 'tracks', label: 'Tracks', icon: '❖' },
+  { tab: 'festivals', label: 'Festivals', icon: '✺' },
   { tab: 'progress', label: 'Progress', icon: '◔' },
   { tab: 'settings', label: 'Settings', icon: '⚙' },
 ];
@@ -40,6 +42,9 @@ export function App() {
         break;
       case 'tracks':
         page = <Tracks {...(route.track ? { open: route.track } : {})} />;
+        break;
+      case 'festivals':
+        page = <Festivals />;
         break;
       case 'progress':
         page = <Progress />;

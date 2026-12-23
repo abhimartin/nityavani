@@ -1,7 +1,8 @@
 import type { ManifestTrack } from '../lib/data.ts';
-import { calendarWeeks, currentStreak, readInLast, trackProgress } from '../lib/progress.ts';
+import { calendarWeeks, currentStreak, readInLast, readSlugs, trackProgress } from '../lib/progress.ts';
 import { navigate } from '../lib/router.ts';
 import { useApp } from '../state.tsx';
+import { ShareJourneyButton } from './ShareButtons.tsx';
 import { useIndex } from './useReading.ts';
 
 function TrackBar({ track }: { track: ManifestTrack }) {
@@ -99,6 +100,19 @@ export function Progress() {
           </tbody>
         </table>
       </div>
+
+      <ShareJourneyButton
+        journey={{
+          daysInLast7: days,
+          streak,
+          tracks: followed.map((t) => {
+            // Distinct readings read, capped at the track size (a withdrawn reading can
+            // linger in the log). The Tracks list below counts against the live index.
+            const read = Math.min(readSlugs(progress, t.id).size, t.count);
+            return { title: t.title, read, total: t.count, complete: read >= t.count };
+          }),
+        }}
+      />
 
       <h2 className="section-title">Tracks</h2>
       {followed.length ? (
