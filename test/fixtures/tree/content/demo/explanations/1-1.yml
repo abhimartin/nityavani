@@ -1,0 +1,8 @@
+reading: demo-1-1
+review: approved
+drafted_by: ai
+model: test-model
+reviewed_by: Owner
+cites: [demo-pd]
+text: An approved explanation.
+licence: CC-BY-SA-4.0

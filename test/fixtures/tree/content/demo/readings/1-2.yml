@@ -1,0 +1,8 @@
+id: demo-1-2
+track: demo
+slug: 1-2
+ref: "1.2"
+order: 2
+original: {source: demo-pending-original, text: "PENDING-SECRET-ORIGINAL"}
+translations:
+  - {source: demo-pd, text: "PENDING-SECRET-ORPHANED-TRANSLATION"}

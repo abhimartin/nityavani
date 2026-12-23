@@ -4,7 +4,7 @@
 |---|---|---|
 | Code, build scripts, infrastructure, workflows | `app/`, `shared/`, `scripts/`, `infra/`, `.github/`, root config | MIT (`/LICENSE`) |
 | Reviewed explanations | `content/*/explanations/` | CC BY-SA 4.0 (`CC-BY-SA-4.0.txt`) |
-| Reader contributions (perspectives, corrections, images; phase 1c) | `content/**` | CC BY-SA 4.0, declared by the contributor in the PR checkbox |
+| Reader contributions (perspectives and corrections; phase 1c) | `content/**` | CC BY-SA 4.0, declared by the contributor (PR checkbox, or the in-app form before the owner turns it into a PR) |
 | Original verses | `content/*/readings/` (`original:`) | Public domain (ancient and medieval texts). The transcription used is credited on its source record. |
 | Translations | `content/*/readings/` (`translations:`) | Per source: see `sources/<id>.yml`, field `licence`, with `licence_basis` explaining why |
 | Generated transliteration | `content/*/readings/` (`transliteration:`) | Produced deterministically by `shared/translit.ts` from the original; no separate rights |
@@ -28,3 +28,11 @@
 
 Explanations drafted with AI say so on the page ("Explanation drafted with AI and reviewed
 by <name>"), even after a human has edited and approved them. AI never translates verses.
+
+## Fonts
+
+The app self-hosts Noto Serif Devanagari and Noto Serif Tamil (400 and 600, script subsets,
+woff2, from the Fontsource 5.3.1 packages) under the SIL Open Font License 1.1:
+`OFL-1.1-NotoSerifDevanagari.txt`, `OFL-1.1-NotoSerifTamil.txt`. Self-hosted rather than
+loaded from Google Fonts so that no third party sees a reader's visit and the CSP can stay
+`font-src 'self'`.

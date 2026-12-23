@@ -48,6 +48,10 @@ jobs:
       - name: Validate content
         run: npm run validate
 
+      # No raw-HTML or eval sinks in app code (A05 / XSS, structurally), no em dashes in copy.
+      - name: Sinks and copy
+        run: npm run check:copy
+
       # The build is the only place the licence gate, the prerendered verse pages and
       # the service worker version all meet; it fails on a missing page or an empty one.
       - name: Build
