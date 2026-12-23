@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit and transliteration supplied contain only the second half of the verse ("unperishing within the perishing, he who sees thus, sees"). The first half, which corresponds to "Seated equally in all beings, the supreme Lord" in both translations, is missing from the original text field. The t
+reading: gita-13-28
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse describes a particular way of looking at the world. Every living being changes and
+  eventually dies, and on the surface beings differ greatly from one another. The verse says that
+  within all of them the supreme Lord is present equally, no more in one than in another, and that
+  this presence does not perish when the beings themselves do. The closing phrase, "he who thus
+  seeth, he seeth", makes a pointed claim: a person who notices this is the one who really sees.
+  Ordinary sight catches only what is passing and different, while this sight recognises something
+  lasting and shared. You might take it as an invitation to look at the people and creatures around
+  you, and at loss and change, and ask what remains the same underneath.'
+licence: CC-BY-SA-4.0

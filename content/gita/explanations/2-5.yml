@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The two translations diverge on arthakāmān: Besant gives "our well-wishers", while Bharati's Tamil gives "gurus who desire wealth". The explanation presents both neutrally without choosing; please check that this handling is acceptable. I also left the speaker unnamed because the supplied data does 
+reading: gita-2-5
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'The speaker here is weighing a terrible choice: he would have to kill his own revered
+  teachers to win. He says it would be better to live as a beggar, eating scraps, than to do that.
+  Whatever he gained afterwards would be stained with their blood, so every pleasure would carry the
+  memory of how it was won. The two translations describe the teachers differently at one point. The
+  English calls them "our well-wishers", people who want good for him. The Tamil describes them as
+  teachers who desire wealth. The same Sanskrit phrase has been understood both ways. On either
+  reading the point holds: some victories cost so much that poverty looks better. The verse invites
+  you to consider what a gain is worth if getting it means harming those you owe respect.'
+licence: CC-BY-SA-4.0

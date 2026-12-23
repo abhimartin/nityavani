@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit text reads "नियस्य" (niyasya), and the generated transliteration copies it. This is probably a transcription error for "नियम्य" (niyamya, "having controlled"), which is what both translations reflect ("controlling" / "கட்டுப்படுத்தி"). Please check the original text against the printed 
+reading: gita-18-51
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "This verse is part of a longer sentence, which is why it ends on a comma. It lists qualities
+  of a person rather than finishing a thought. First, a mind that has been made clear and clean, so
+  it sees things as they are. Second, steadiness: holding yourself in check with firm resolve rather
+  than being carried off by every impulse. Third, stepping back from the pull of the senses. Sound
+  is named first, standing for everything we hear, see, touch, taste and smell. Fourth, putting down
+  the two forces that drive most reactions. The English translation calls them passion and malice,
+  while the Tamil calls them likes and dislikes, a gentler and more everyday wording. Either way,
+  the picture is of someone who is no longer pushed around by craving for some things and aversion
+  to others."
+licence: CC-BY-SA-4.0

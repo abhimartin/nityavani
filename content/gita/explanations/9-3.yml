@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil translation (bharati-tamil-gita) does not seem to match the verse in two places, so I did not rely on it. (1) It reads "இல்லறத்தில்" (in household life), where the Sanskrit has "dharmasyāsya" (of this dharma); this may be a transcription error for "இவ்வறத்தில்" (in this dharma). (2) It rea
+reading: gita-9-3
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+text: 'Krishna is speaking to Arjuna, addressed here as Parantapa. He has just been describing a
+  teaching, and now says what happens to those who have no faith in it: they do not reach him, and
+  instead return to the paths of this world of death. The word translated here as "knowledge" is
+  dharma in the Sanskrit, a word that can also carry the sense of a teaching or a way of living. The
+  verse does not describe a punishment handed down. It describes a turning back, in which a person
+  without trust in the teaching stays on the familiar road where things are born and die. Faith here
+  seems to mean something like the willingness to take a teaching seriously enough to follow it. You
+  might read the verse as a claim that where you place your trust shapes where you end up.'
+licence: CC-BY-SA-4.0

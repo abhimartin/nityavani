@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit text and transliteration supplied contain only the second half of the verse ("and who He is and what His powers, hear that briefly from Me"). Both translations also cover the Field, its nature, its modifications and its origin, which belong to a first line missing from the original here
+reading: gita-13-4
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse is a kind of table of contents. The speaker promises a short account of two things
+  and asks you to listen. The first is "the Field": what it is, what it is like, how it changes, and
+  where it comes from. The second is "He", which the Tamil translation names as the knower of the
+  Field: who that is and what his powers or greatness are. The verse does not answer any of these
+  questions yet. It only lines them up, so that the verses that follow have a clear shape. It may
+  help to read it as an invitation to hold two questions in mind: what is the thing being known, and
+  who is the one that knows it? The word "briefly" signals that a large subject is about to be given
+  in summary.'
+licence: CC-BY-SA-4.0

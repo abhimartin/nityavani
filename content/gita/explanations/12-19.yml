@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Besant's English matches the Sanskrit closely. One word in the Tamil translation may differ: aniketaḥ (Besant: "homeless") is rendered "குறியற்றான்", which seems closer to "one without a mark or fixed aim" than "homeless". I am not sure of Bharati's intended sense, so the explanation follows Besant 
+reading: gita-12-19
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+  - bharati-tamil-gita
+text: 'This verse continues a description of the kind of person Krishna calls dear to him. Such a
+  person is not lifted up by praise or knocked down by blame, but treats both the same. They are
+  silent, which suggests someone who does not need to talk much or argue their case. They are
+  content with whatever comes, rather than always wanting something different. "Homeless" can be
+  read literally, as a wanderer with no fixed house, or more broadly as someone who is not tied to
+  any one place as their own. With a steady mind and full of devotion, this person is dear to
+  Krishna. The verse leaves you with a question: how much of your own peace depends on what others
+  say about you, or on what you have?'
+licence: CC-BY-SA-4.0

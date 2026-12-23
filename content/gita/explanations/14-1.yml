@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The two translations diverge on Sanskrit 'itaḥ': Besant has 'gone hence' (from here), while Bharati's Tamil reads as 'attained fulfilment in this very world'. The explanation mentions both neutrally; please check my reading of the Tamil and whether this difference should be shown to readers.
+reading: gita-14-1
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse opens a new chapter. Krishna tells Arjuna he will once more teach the highest
+  wisdom, the best of all kinds of knowing. The word "again" suggests he is returning to something
+  already touched on, now from a fresh angle. He also gives a reason to listen closely: this is the
+  understanding by which all the sages reached the highest perfection. The two translations shown
+  differ slightly on that last point. The English says the sages have "gone hence" to perfection,
+  which suggests reaching it on leaving this world. The Tamil says they attained fulfilment in this
+  very world. Either way, the verse is an invitation: what follows is presented not as theory but as
+  knowledge that has changed those who truly understood it.'
+licence: CC-BY-SA-4.0

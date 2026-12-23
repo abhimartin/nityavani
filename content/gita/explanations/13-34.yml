@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit and transliteration supplied contain only the second half of the verse (kṣetraṃ kṣetrī tathā kṛtsnaṃ prakāśayati bhārata). The first half, with the sun comparison that both translations render, is missing from the original text. Please check the transcription and restore the full verse 
+reading: gita-13-34
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse works by comparison. A single sun lights up the whole world: it does not need many
+  suns to reach every place, and everything becomes visible because of it. In the same way, the
+  verse says, the "Lord of the Field" lights up the whole "Field". The Tamil translation words this
+  as the one who possesses the field. The picture is of one knower or owner whose presence makes
+  everything in its domain known, just as sunlight makes things seen. The emphasis falls on "one"
+  and "whole": a single source, and nothing left in the dark. You might read it as an invitation to
+  notice the difference between what is experienced and the awareness by which it is experienced at
+  all. "O Bharata" is simply the speaker addressing his listener.'
+licence: CC-BY-SA-4.0

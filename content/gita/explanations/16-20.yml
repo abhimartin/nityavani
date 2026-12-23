@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Besant translation matches the Sanskrit. The Tamil text has a probable transcription error: it reads "கதையைச்" (kathai, "story"), where the Sanskrit "gatim" would give "கதியைச்" (gati, "state/destination"). Please check the Tamil against a printed source before display. The explanation follows t
+reading: gita-16-20
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse describes a downward spiral. The speaker, addressing Arjuna as Kaunteya, son of
+  Kunti, says that deluded people are born again and again into what the translation calls
+  demoniacal wombs, meaning conditions that keep reinforcing the same harmful nature. Because they
+  never reach "Me", the divine speaker, they sink lower still. The central idea is that delusion
+  feeds on itself: each life lived in confusion makes the next one harder to turn around, and the
+  distance from the divine grows. Some readers take this literally, as a statement about rebirth and
+  its consequences. Others read it as a picture of how destructive habits deepen the longer they go
+  unexamined. Either way, the verse is a sober warning about where a certain way of living leads,
+  and it marks not reaching the divine as the real loss.'
+licence: CC-BY-SA-4.0

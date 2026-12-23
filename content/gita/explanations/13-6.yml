@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit and transliteration supplied contain only the second half of the verse (the ten senses and the one, and the five sense-fields). Both translations also cover a first half (great elements, individuality, reason, the unmanifested) that is missing from the original text shown. Please check 
+reading: gita-13-6
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse is a list, not a complete sentence. It ends on a semicolon, so the thought carries
+  on into the next verse. It names the building blocks of a person and their world: the great
+  elements, the sense of being an individual "I", reason, and something called the unmanifested,
+  meaning what has not yet taken visible form. Then come "the ten senses and the one", which the
+  Tamil translation simply counts as eleven, and the five "pastures" of the senses. That image
+  suggests the senses are like grazing animals, each wandering over its own field of experience. The
+  verse does not ask you to do anything. It works more like an inventory, setting out everything
+  from solid matter to your inner sense of self, so that you can look at it all as something to be
+  examined.'
+licence: CC-BY-SA-4.0

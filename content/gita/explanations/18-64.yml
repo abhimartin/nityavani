@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Minor mismatch for review: the Sanskrit as printed reads "dṛḍham iti" (firmly dear), which matches the Tamil "firm friend". Besant's "steadfast of heart" appears to describe Arjuna himself and may follow a variant reading (possibly dṛḍhamatiḥ) rather than the text shown. The explanation mentions the
+reading: gita-18-64
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "Near the very end of the Gita, Krishna asks Arjuna to listen once more. He calls what he is
+  about to say his supreme word, the most secret of all, and the verse itself is a pause before that
+  teaching rather than the teaching. What stands out is the reason he gives: he speaks because
+  Arjuna is dear to him, and for Arjuna's good. The deepest teaching is presented as something
+  shared out of affection, not as a command or a test. The two translations here differ slightly.
+  The English says Arjuna is beloved and steadfast of heart, while the Tamil says he is a firm
+  friend, so the firmness belongs to the bond itself. Either way, the verse invites you to hear what
+  follows as advice from someone who cares about you."
+licence: CC-BY-SA-4.0

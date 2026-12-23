@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil translation reads "இந்து மகனே" (son of Indu) where the Sanskrit has kaunteya (son of Kunti) and Besant has "son of Kuntî". This looks like a transcription error for "குந்தி மகனே" and should be checked against the printed source. The Tamil also lists sun before moon, the reverse of the Sans
+reading: gita-7-8
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+  - bharati-tamil-gita
+text: "Here the speaker of the Gita, addressing the listener as son of Kunti, describes himself
+  through a string of everyday examples. He is the taste in water (Besant's old word \"sapidity\"
+  simply means flavour), the light in the moon and the sun, sound carried through space, and the
+  strength or manliness in human beings. In the Vedas he is the pranava, the sacred syllable, which
+  Besant renders as \"the Word of Power\". The pattern is the same each time: he points not to the
+  thing itself but to the quality that makes it what it is. Water without taste, or a sun without
+  light, would hardly be water or sun. The verse invites you to notice the divine in the most
+  ordinary experiences, such as drinking water, seeing daylight, or hearing a sound."
+licence: CC-BY-SA-4.0

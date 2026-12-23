@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Two possible transcription problems to check against the sources. (1) Besant's text here reads "Foundation, house, Seed"; the Sanskrit nidhānam means a storehouse, so a word such as "Treasure-" may have dropped out before "house". (2) The Tamil begins with "புகழ்" (fame), which does not match gatiḥ 
+reading: gita-9-18
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse is simply a list of names, with no verb at all. In the Gita it is the divine
+  speaker describing what he is to the world, and the Tamil translation makes this explicit by
+  adding "of this world" to each name. The names move from the personal to the cosmic. First come
+  relationships: the path or goal you travel toward, the one who supports you, the lord, the witness
+  who sees everything, the home, the shelter, and the friend (Besant says "Lover"; the Tamil says
+  companion). Then come the larger roles: where everything begins, where it dissolves, the ground it
+  stands on, where it is stored, and a seed that never runs out. Taken together, the verse says that
+  one reality is both as close as a friend and as vast as the beginning and end of all things.'
+licence: CC-BY-SA-4.0

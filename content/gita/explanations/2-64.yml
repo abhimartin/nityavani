@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The meaning is not in doubt and the translations match the verse; this flag is for likely transcription errors in the source text. The Sanskrit reads "वियुक्तैस्तुं" with a stray anusvara, where the expected reading is "वियुक्तैस्तु"; the generated transliteration carries the same error ("tuṃ"). In 
+reading: gita-2-64
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse describes a way of living in the world without being pushed around by it. The
+  person here does not hide from the things the senses meet: sights, tastes, sounds, people,
+  possessions. They still move among them. What has changed is the pull. Their senses are free from
+  attraction and repulsion, the grabbing at what pleases and the flinching from what does not. The
+  senses are also under their own control rather than running the show. The result is what Besant
+  calls peace, and what the Tamil translation renders as comfort or solace. The opening "But"
+  suggests a contrast with someone who is carried away by the senses. The verse places calm not in
+  avoiding life, but in meeting it without craving or aversion steering you.'
+licence: CC-BY-SA-4.0

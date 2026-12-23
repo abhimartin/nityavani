@@ -1,0 +1,20 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The translations diverge on one item. For the Sanskrit apaiśunam, Besant gives "absence of crookedness", while the Tamil gives வண்மை, which normally means generosity or liberality; the word is more usually understood as absence of slander or fault-finding. Please check the Tamil transcription and wh
+reading: gita-16-2
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse is a list rather than a full sentence. It names eleven qualities one after another
+  and ends on a comma, so the thought is completed in the verses around it. The qualities are: not
+  harming, truthfulness, freedom from anger, letting go, inner peace, straightforwardness,
+  compassion for living beings, not craving what others have, gentleness, modesty and steadiness.
+  Many are described by what is absent, such as no harm, no wrath and no fickleness, which suggests
+  that character is shaped as much by what you hold back from as by what you do. The two
+  translations differ slightly in places. Where the English has "harmlessness", the Tamil says not
+  killing, and where the English has "absence of crookedness", the Tamil uses a word meaning
+  generosity. You might read the list slowly and notice which quality comes easily to you and which
+  does not.'
+licence: CC-BY-SA-4.0

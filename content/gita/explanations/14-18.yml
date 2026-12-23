@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Besant English text appears cut off mid-phrase: it ends at "enveloped in the vilest" with no noun (probably "qualities") and no closing punctuation. Please check the transcription against the printed edition. I relied on the Sanskrit and the complete Tamil translation to fill in the sense of the
+reading: gita-14-18
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "This verse sums up where three kinds of inner quality lead a person. Those settled in
+  harmony, a state of clarity and balance, rise upward. Those driven by restless activity stay in
+  the middle, neither rising nor sinking. Those caught in inertia, described here as wrapped up in
+  the lowest qualities and habits, go downward. The verse itself does not say what upward and
+  downward mean. They can be read as a person's fate after death or as the direction a life takes
+  here and now, and readers understand it both ways. In either reading the point is plain: the
+  quality you settle into most deeply sets your direction. You might ask yourself which of the three
+  shapes most of your days."
+licence: CC-BY-SA-4.0

@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The two translations render the Sanskrit 'nirvedam' differently. Besant has 'indifference' towards what has been and will be heard. The Tamil says 'vedanai' (pain or distress) will not arise in regard to either. The explanation presents both neutrally, but a reviewer should check whether the Tamil i
+reading: gita-2-52
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "This verse describes a turning point. Right now, the mind is pictured as caught in a tangle
+  of delusion, a thick confusion that makes it hard to see clearly. When your understanding finally
+  gets through that tangle, something changes in how you relate to what you have been told and what
+  you may yet be told. The English translation calls this change indifference: other people's words,
+  whether already heard or still to come, lose their pull on you. The Tamil translation puts it a
+  little differently, saying that neither what has been heard nor what will be heard will cause you
+  distress. Either way, the point is a kind of freedom. A mind that sees clearly for itself is no
+  longer pushed around, or unsettled, by everything it hears."
+licence: CC-BY-SA-4.0

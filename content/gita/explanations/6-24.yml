@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit as transcribed reads "सङ्कल्पप्रभावान्" (and the generated IAST "saṅkalpaprabhāvān"), whereas the usual reading of this verse is "सङ्कल्पप्रभवान्" (prabhavān, "born of"), which is what both translations reflect. This looks like a transcription error in the original text, so please check
+reading: gita-6-24
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: This verse is half of a sentence, which is why the translation ends on a comma. It describes
+  two preparations for stilling the mind. The first is letting go of desires completely, with
+  nothing held back. The verse says these desires arise from sankalpa. Besant's English renders that
+  word as "imagination", while Bharati's Tamil glosses it as the mind's resolve or intention. Either
+  way, the point is that wanting begins in the mind, when it pictures something and fixes on it. The
+  second preparation is using the mind itself to rein in the whole group of senses, on every side.
+  The senses are treated as one crowd pulling outward in many directions, and the mind is what
+  gathers them back. What this leads to is left for the lines that follow.
+licence: CC-BY-SA-4.0

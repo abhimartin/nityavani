@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The original text and transliteration contain only the second half of the verse (the Brahma-sutra line). Both translations cover the full verse, including the first half about rishis singing in many ways and various chants, which is missing from the Sanskrit provided. Please check whether the first 
+reading: gita-13-5
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse points backward rather than forward: it says that what is being taught here is not
+  new. Seers (rishis) have already sung of it in many different ways, in a variety of sacred chants
+  or metres, and also in the concise statements called Brahma-sutra, which are described as
+  carefully reasoned and settled in their conclusions. The English translation does not name what
+  was sung about; the Tamil translation supplies it in brackets as the kshetra, "the field". The
+  verse sets poetic, sung teaching alongside reasoned, argued teaching, suggesting that the same
+  subject has been approached both through inspired song and through careful thought. For a reader,
+  it is a reminder that this teaching is offered as part of a long, shared inquiry, something many
+  voices have explored and tested, not a single isolated claim.'
+licence: CC-BY-SA-4.0

@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit and transliteration supplied contain only the second half of the verse (constant even-mindedness in wished-for and unwished-for events). Both translations also cover unattachment and non-identification with son, wife and home, which come from the first half-line that is missing from the
+reading: gita-13-10
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "This verse names three inner qualities, and it ends mid-sentence because it belongs to a
+  longer list. The first is unattachment: not clinging. The second concerns family and home.
+  Besant's English calls it not identifying yourself with son, wife or home, while Bharati's Tamil
+  puts it as not regarding them as your own possessions. Either way, the point is not to stop caring
+  for them, but to avoid treating them as what you are or what you own. The third is a steady mind
+  at all times, whether what arrives is something you hoped for or something you did not want. Taken
+  together, the verse describes a person whose inner balance does not rise and fall with what they
+  have or with what happens to them."
+licence: CC-BY-SA-4.0

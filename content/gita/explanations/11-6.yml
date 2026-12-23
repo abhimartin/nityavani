@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil translation (bharati-tamil-gita) as transcribed leaves out the Rudras: it names the Adityas, Vasus, Ashvins and Maruts only. The Sanskrit (rudrān) and Besant's English both include them. This may be a transcription gap in the Tamil source, so please check it. The explanation follows the Sa
+reading: gita-11-6
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+  - bharati-tamil-gita
+text: "This verse is an invitation to look. The listener, addressed as Bharata, is told again and
+  again to \"behold\". First comes a list of names: the Adityas, the Vasus, the Rudras, the two
+  Ashvins and the Maruts. The verse does not stop to explain who they are. It simply sets them
+  before the listener's eyes, one group after another. Then the list opens out into something wider:
+  many marvels that have never been seen before. The repeated \"behold\" gives the verse its feeling
+  of urgency and wonder, as if what is being shown is too much to describe and can only be pointed
+  at. You might read it as a moment of pause before a great sight, when all that is asked of you is
+  to pay attention and look."
+licence: CC-BY-SA-4.0

@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil translation as transcribed has no word for "without attachment" (asaktaḥ in the Sanskrit; present in Besant's English). This may be a dropped word in the transcription; please check it against the source. The explanation follows Besant and the Sanskrit on this point. Minor: Besant renders 
+reading: gita-3-7
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse describes a way of living that Krishna praises to Arjuna. It has three parts.
+  First, the mind keeps the senses in check, so you are not simply pulled along by whatever you see,
+  hear or want. Second, you do not withdraw from life: the hands, feet and voice, the "organs of
+  action", stay busy with work. Third, you do that work without attachment, meaning without clinging
+  to it or to what it might bring you. Doing all three together is what the verse calls yoga by
+  action, or karma yoga. The person who lives this way is called worthy in the English translation
+  and excellent in the Tamil. The point is that discipline here is not about doing nothing. It is
+  about acting fully in the world while staying steady and free inside.'
+licence: CC-BY-SA-4.0

@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit and transliteration supplied contain only the second half-line of the verse (janma-mṛtyu-jarā-vyādhi-duḥkha-doṣānudarśanam). Both translations also cover dispassion towards sense objects and absence of egoism, which belong to the first half-line and are missing from the original text. P
+reading: gita-13-9
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "This verse is part of a longer list of qualities, which is why it ends mid-sentence. It names
+  three. The first is dispassion towards the objects of the senses: not being pulled around by what
+  you see, taste or touch. The second is absence of egoism, meaning not placing \"I\" and \"mine\"
+  at the centre of everything. The third is a steady, clear look at the hard facts of life. Besant's
+  English puts this as insight into the pain and evil that belong to birth, death, old age and
+  sickness. Bharati's Tamil instead lists sorrow and fault alongside those four, as things to keep
+  in view. Either way, the point is honesty rather than gloom. Everyone is born, ages, falls ill and
+  dies, and remembering this can loosen the grip of craving and self-importance."
+licence: CC-BY-SA-4.0

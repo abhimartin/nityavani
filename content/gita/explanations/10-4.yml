@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil translation (bharati-tamil-gita) looks incomplete against the Sanskrit and Besant. It seems to lack equivalents for satyam (truth), damah (self-restraint), shamah (calmness) and sukham (pleasure), possibly a transcription gap, so I relied on Besant and the Sanskrit only. Also, the verse is
+reading: gita-10-4
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+text: "This verse is a list, and it stops mid-sentence: the thought is left open and is not
+  completed within this verse. What it names are states of mind and experience. Some are qualities
+  people usually admire: reason, wisdom, freedom from confusion, forgiveness, truthfulness,
+  self-restraint and calmness. Then the list turns to pairs of opposites: pleasure and pain,
+  existence and non-existence, fear and courage. Notice that it does not sort these into good and
+  bad. Pain sits beside pleasure, and fear beside courage, as parts of one picture. Read on its own,
+  the verse invites you to see the whole range of inner life, the clear and steady moments as well
+  as the frightening ones, as belonging together, before the sentence goes on to say something about
+  them all."
+licence: CC-BY-SA-4.0

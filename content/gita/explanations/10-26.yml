@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil translation names the Gandharva as சித்தரகுப்தன் (Chitragupta), but the Sanskrit reads citrarathaḥ and Besant has Chitraratha. This looks like a transcription error in the Tamil source text and should be checked against a printed edition of Bharati's translation. The explanation follows th
+reading: gita-10-26
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+  - bharati-tamil-gita
+text: 'This verse is one line in a longer list where the speaker of the Gita points to the foremost
+  example in each group and says, in effect, "that one is me." Here four are named: among all trees,
+  the Asvattha, which the Tamil translation gives as the arasa maram, the sacred fig; among the
+  divine Rishis, or seers, Narada; among the Gandharvas, a class of celestial beings, Chitraratha;
+  and among the perfected ones, the sage Kapila. The English translation leaves out the words "I
+  am," but the Tamil states them outright. The idea is that when you meet whatever stands highest of
+  its kind, whether a tree, a seer or a sage, you can treat it as a glimpse of the divine. The verse
+  does not argue the point. It simply offers examples and invites you to look at excellence around
+  you in that light.'
+licence: CC-BY-SA-4.0

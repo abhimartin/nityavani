@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil translation has "நிலையற்றதும்" (unstable, impermanent) where the Sanskrit has kūṭastham and Besant has "Unchanging". This is the opposite sense and may be a transcription error for something like "நிலையுற்றதும்"; please check against a printed edition of Bharati. The explanation relies on 
+reading: gita-12-3
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+text: "This verse is only the first half of a sentence. It describes a certain kind of seeker
+  without yet saying what becomes of them, so the thought is finished in the verse that follows.
+  These are people who direct their worship toward the ultimate reality with no form at all. The
+  verse piles up words for it, and nearly every one says what it is not: it cannot be destroyed,
+  cannot be put into words, is not visible to the senses, and cannot be grasped by thought. It is
+  everywhere, and it does not change, move or end. The list itself makes a point. When something has
+  no shape, name or image, language can only gesture at it by negation. You might notice how hard it
+  is to hold your attention on something described this way."
+licence: CC-BY-SA-4.0

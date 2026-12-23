@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil text (bharati-tamil-gita) reads "அறிவற்றது" ("without knowledge") where the Sanskrit has avināśi ("indestructible"). This is probably a transcription error for "அழிவற்றது" ("without destruction"). Please check it against a printed edition. The explanation relies on the Besant translation a
+reading: gita-2-17
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+text: 'This verse points to something it simply calls "That": a reality that runs through everything
+  you see, the way a thread runs through cloth. The verse makes two claims about it. First, it
+  pervades "all this", meaning the whole world around us. Second, it cannot be destroyed. No person
+  and no force is able to bring it to an end. The verse itself does not give this reality a name,
+  and readers have understood "That" in different ways, so it is worth noticing how open the wording
+  is. The point for a reader is a change of perspective. Bodies, things and situations come and go,
+  but the verse asks you to know that underneath all the change there is something that does not
+  perish and that nothing can take away.'
+licence: CC-BY-SA-4.0

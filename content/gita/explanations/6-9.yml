@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Besant renders one item in the list as "foreigners"; the Sanskrit word in that position (dveṣya) appears to mean someone hated or hateful, and the Tamil translation has "opponents/enemies" (எதிரிகள்). The explanation mentions the difference neutrally. Please check whether that handling is acceptable
+reading: gita-6-9
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse lists nearly every kind of person you might meet: those who love you, friends,
+  enemies, strangers, people who stand neutral, relatives, and both the good and the wrongdoing. It
+  says that the person who can look on all of them with an even mind stands out above others. The
+  two translations differ on one item in the list: the English has "foreigners" where the Tamil has
+  "opponents". Either way, the point is the same. We naturally warm to some people and harden toward
+  others, and our judgment bends accordingly. The verse holds up a steadier way of seeing, one that
+  is not pulled around by liking and disliking. It does not say that good and bad actions are the
+  same, only that the mind regarding the people behind them stays balanced.'
+licence: CC-BY-SA-4.0

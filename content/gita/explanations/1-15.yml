@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil translation as transcribed gives the name of Dhananjaya's conch as "வேத தத்தம்" (Veda-datta), while the Sanskrit and Besant both have Devadatta. This looks like a transcription or printing error in the Tamil source and should be checked. The explanation follows the Sanskrit and Besant. Als
+reading: gita-1-15
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: This verse is part of a longer sentence describing the moment before a great battle, when the
+  warriors sound their conch shells. Three figures are named, each with a conch that has a name of
+  its own. Hrishikesha, whom the Tamil translation calls Kannan (Krishna), blows Panchajanya.
+  Dhananjaya blows Devadatta. Vrikodara, described as a man of terrible deeds, blows the mighty
+  conch Paundra. The Tamil translation identifies him as Bhima and renders his name as
+  "wolf-bellied". The verse teaches nothing directly; it sets the scene. Naming each conch gives the
+  moment weight and ceremony, much as a story might name a hero's sword. You can read it as a roll
+  call, with each blast announcing that a particular person is present and ready, before the
+  conversation at the heart of the book begins.
+licence: CC-BY-SA-4.0

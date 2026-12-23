@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit and transliteration supplied contain only the second half of the verse (the line about purusha). Both translations also cover a first half about Matter/prakriti as the cause of causes and effects, which is missing from the original text field. The explanation covers the full verse as tr
+reading: gita-13-21
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse divides existence into two roles. Matter, the stuff of nature, is described as the
+  source of all causes and effects: the body, the senses, and the whole chain of one thing leading
+  to another. Spirit, the conscious presence called purusha in the Sanskrit, is described as the
+  reason pleasure and pain are experienced at all. The word "enjoyment" here does not mean liking
+  something. It means undergoing or tasting it, and the Tamil translation speaks simply of feeling
+  pleasure and pain. So the verse says that nature does the doing, while the conscious self is the
+  one to whom it is all felt. It invites you to notice the difference between what happens in you
+  and the one who is aware of it happening.'
+licence: CC-BY-SA-4.0

@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit reads śabdabrahma ("sound/word-Brahman"), but the Besant text as supplied says "Brâhmic world". This may be a transcription slip for "Brâhmic word"; please check against the 1922 printed edition. The Tamil has "world of sound", which keeps the sense of śabda. The explanation notes the d
+reading: gita-6-44
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse is about the momentum of spiritual effort. Someone who has practised yoga before
+  is drawn back to it by that earlier practice, almost in spite of themselves. Both translations
+  stress that this pull does not depend on willpower: the person is "irresistibly swept away",
+  carried along even without choosing it. The second half makes a striking claim: merely wanting to
+  understand yoga already takes a person a long way. The Sanskrit phrase for what the seeker goes
+  beyond joins the word for sound or word with Brahman, and the two translations render it
+  differently. The English has "the Brâhmic world", while the Tamil speaks of passing beyond the
+  world of sound. Either way, the encouragement is that sincere effort is not lost, and that honest
+  curiosity itself carries you forward.'
+licence: CC-BY-SA-4.0

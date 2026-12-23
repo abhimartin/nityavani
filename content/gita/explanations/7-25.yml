@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The two translations disagree on the first half of the verse. Besant has 'Nor am I of all discovered, enveloped in My creation-illusion' (Krishna is veiled and not manifest to all). The Tamil text says roughly 'Me, who am the light of all, yogamaya does not envelop' (Krishna is the light of all and 
+reading: gita-7-25
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'Krishna is speaking about why most people do not recognise him. In the English translation
+  here, he says he is not revealed to everyone, because he is hidden behind his own
+  "creation-illusion" (the Sanskrit word is yogamaya), a kind of veil that belongs to him. The Tamil
+  translation shown reads the first line differently: Krishna is the light of everything, and that
+  veil does not cover him. Both translations agree on the second line: the world, being confused,
+  does not know him as unborn and never perishing. In both readings, what is real and lasting goes
+  unnoticed by a world caught up in confusion. You might take the verse as a prompt to ask what can
+  be missed when you look only at the surface of things.'
+licence: CC-BY-SA-4.0

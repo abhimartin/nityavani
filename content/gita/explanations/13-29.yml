@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit in the original field (and its transliteration) contains only the second line of the verse (not harming the self, reaching the highest goal). The first line, about seeing the same Lord dwelling equally everywhere, is missing, although both translations include it. Please check the sourc
+reading: gita-13-29
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "This verse links a way of seeing with a way of living. The person described sees the same
+  Lord present equally everywhere, in every being and place, without more here and less there.
+  Because of that vision, the translation says, he does not destroy the Self, and so walks the
+  highest path. The two translations shown here phrase the middle part a little differently: the
+  English speaks of not destroying the Self, while the Tamil speaks of not bringing suffering upon
+  oneself. Either way, the thought is that harm begins with seeing others as wholly separate. If the
+  same presence lives in everyone, then injuring or despising another is a kind of self-injury, and
+  recognising that sameness is what keeps a person from it. The verse offers this as a description,
+  leaving you to consider what seeing equally might change in your own day."
+licence: CC-BY-SA-4.0

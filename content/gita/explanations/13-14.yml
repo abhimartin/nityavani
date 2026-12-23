@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit text and transliteration contain only the second half of the verse ("all-hearing, dwells in the world, enveloping all"). Both translations cover the full verse, including the first line about hands, feet, eyes, heads and mouths, which is missing from the original as supplied. Please che
+reading: gita-13-14
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse describes a reality that is present everywhere at once. The picture is
+  deliberately impossible to draw: hands and feet in every place, eyes, heads and mouths in every
+  direction, ears that hear everything. It is not describing a giant body with many limbs. The point
+  is that nowhere is outside its reach, nothing goes unseen or unheard, and it surrounds and holds
+  everything in the world. The two translations differ slightly in tone. The English calls it "That"
+  and then "He", while the Tamil says "It" throughout, so the verse can be read as speaking of a
+  personal God or of an impersonal presence. Either way, it invites you to consider that whatever is
+  most sacred is not far away but already all around you, and that every hand and every face might
+  be seen as belonging to it.'
+licence: CC-BY-SA-4.0

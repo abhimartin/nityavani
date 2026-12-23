@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Besant's "acting in harmony with Me" adds "with Me"; the Sanskrit has only "yuktaḥ" (disciplined, joined in yoga), with no word for "Me". Bharati's Tamil has "standing in yoga" with no reference to Krishna. The explanation presents both readings neutrally. Please check that this handling is acceptab
+reading: gita-3-26
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: This verse is advice to someone who understands more than the people around them. Most people
+  are deeply invested in their work and its results. The verse says a wise person should not
+  unsettle them or leave them confused about what they are doing. Instead, the wise person should
+  keep working too, in a steady and disciplined way, so that others find action itself worth doing
+  well. The teaching is by example rather than by argument. The two translations differ on one
+  point. Besant's English says the wise person acts "in harmony with Me", meaning Krishna, who is
+  speaking. Bharati's Tamil says only that the person acts while established in yoga. Either way,
+  the point is that insight does not give you licence to look down on others or pull away their
+  footing. You show a better way by how you work.
+licence: CC-BY-SA-4.0

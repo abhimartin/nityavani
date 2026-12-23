@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil translation text runs past this verse: it includes Arjuna looking at Krishna and speaking, plus the speaker label 'Arjuna says:', which belong to 1.21. Please check the verse segmentation of the Tamil source. Also, Besant has the missiles 'about to begin' while the Tamil says arrows had be
+reading: gita-1-20
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+text: "This verse is a moment of held breath just before the battle. The two armies are in position,
+  and the warrior described here looks across at the sons of Dhritarashtra, the opposing side, drawn
+  up and ready. He is identified by two descriptions: the son of Pandu, and the one whose banner
+  carries the emblem of an ape. The Tamil translation names him as Partha, that is, Arjuna. Weapons
+  are at the point of being loosed. The English says the flight of missiles is about to begin, while
+  the Tamil says arrows had started to fly. Either way, he lifts his bow, as any fighter would. The
+  sentence is left unfinished, though. It ends on a comma and carries into the next verse, where he
+  speaks instead of shooting. That small pause, at the last possible second, is where the rest of
+  the Gita begins."
+licence: CC-BY-SA-4.0

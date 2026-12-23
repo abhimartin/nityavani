@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil translation (bharati-tamil-gita) reads "இனத்தையும்" (kind/race/community) where the Sanskrit has krodham (anger) and Besant has "wrath". This looks like a transcription error for "சினத்தையும்" (anger). Please check the Tamil text against the source before publishing. The explanation relies
+reading: gita-16-18
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+text: "This verse describes people who have handed themselves over to five things: egoism, power,
+  insolence, lust and wrath. These are not passing moods here but something a person leans on and
+  lives by. The translation calls such people malicious, and then says something striking: they hate
+  \"Me in the bodies of others and in their own.\" The speaker of the Gita is saying that he is
+  present within every living body. Seen this way, hostility toward another person is not only aimed
+  at that person, but at the divine presence within them. The verse also includes one's own body,
+  suggesting that a life driven by pride and anger turns against something sacred in oneself as
+  well. Whatever your own beliefs, the verse invites you to consider what you are really opposing
+  when you give way to contempt."
+licence: CC-BY-SA-4.0

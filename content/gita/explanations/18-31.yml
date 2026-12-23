@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Besant text reads "understandeth away Right and Wrong", which looks like a transcription error, probably for "awry". The Sanskrit ayathāvat and Bharati's Tamil ("does not know as they are") both support the sense "incorrectly", and I explained the verse on that basis. Please check the Besant wor
+reading: gita-18-31
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse describes a particular kind of faulty judgment. Krishna tells Arjuna (addressed
+  here as Partha) that when the mind grasps right and wrong, and what should and should not be done,
+  in a distorted way, that understanding is called rajasic, which Besant renders as "passionate".
+  The Tamil translation puts it plainly: it is an intellect that does not know these things as they
+  really are. Notice that the verse is not describing someone who has no sense of right and wrong at
+  all. It describes someone whose sense of them is skewed, so the picture is inaccurate. The word
+  "passionate" hints at why: strong desire and restlessness can bend how we see our choices. The
+  verse invites you to ask whether your own sense of what you ought to do is clear, or coloured by
+  what you want.'
+licence: CC-BY-SA-4.0

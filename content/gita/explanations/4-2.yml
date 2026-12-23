@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Minor mismatch for reviewer: the Sanskrit and Besant address the listener as Parantapa, but the Tamil text has பார்த்தா (Partha). Both are names for Arjuna and the meaning is otherwise consistent, but the Tamil transcription may be worth checking against a printed edition.
+reading: gita-4-2
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "This verse describes how a teaching travels through time. The yoga being spoken of was not
+  kept in books or discovered alone. It was handed down a line, each generation receiving it from
+  the one before, and in this way the King-Sages came to know it. These were rulers who were also
+  wise, which suggests the teaching was meant to be lived amid responsibility and not only in
+  retreat. Then comes a sober admission: over a very long stretch of time, this yoga faded from the
+  world. The English translation says it decayed, while the Tamil says it was lost. Either way, the
+  point is that even precious knowledge is fragile. It lasts only as long as people keep passing it
+  on and practising it. The verse sets up a question: if it faded, how can it be recovered?"
+licence: CC-BY-SA-4.0

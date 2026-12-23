@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Both translations match the verse in meaning. However, the Tamil text contains the word "கிறுதியுடையன", which looks like a transcription error for "இறுதியுடையன" ("having an end", matching Sanskrit antavantaḥ and Besant's "finite"). Please check it against the Tamil source before publishing.
+reading: gita-2-18
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse draws a line between the body and the one who lives in it. Bodies, it says, are
+  finite: they have an end. But the "embodied One", the self that wears these bodies, is described
+  with three words: eternal, indestructible and immeasurable, meaning it cannot be sized up or fully
+  grasped. Notice that the verse speaks of many bodies but one indweller. The closing words,
+  "Therefore fight", draw a conclusion from this. The listener, addressed as Bharata, is being told
+  that the end of bodies is not the end of what truly lives in them, so that fear of that ending
+  need not hold him back from the task in front of him. Whether or not you share this view of the
+  self, the verse invites you to ask what in you, if anything, does not change or end.'
+licence: CC-BY-SA-4.0

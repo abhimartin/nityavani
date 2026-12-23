@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Minor mismatch for review: the Sanskrit word tatparaḥ does not seem to be clearly rendered in Besant's English, while the Tamil renders it as 'holding Brahman as supreme'. Besant's phrasing ('and he also who') can also read as two different people, where the Tamil describes one person with all the q
+reading: gita-4-39
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "This verse describes who comes to wisdom and what wisdom brings. Faith here means a trusting,
+  wholehearted openness to what is being taught. Alongside it comes mastery over the senses: not
+  being pulled around by every sight, craving or distraction. The English translation lists faith
+  and sense-mastery side by side. The Tamil translation describes a single person who has faith,
+  controls the senses, and also holds Brahman, the ultimate reality, as the highest aim. Either way,
+  the point is that wisdom is not just cleverness. It grows in someone who is sincere, steady and
+  focused. The second half makes a promise: once wisdom is gained, supreme peace follows quickly.
+  Peace is shown as the natural result of understanding, not as something chased separately."
+licence: CC-BY-SA-4.0

@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Besant English says "liberation from birth and death", but the Sanskrit has jarā-maraṇa (old age and death), and the Tamil translation also says old age and death. The explanation mentions both wordings. Please check whether the English matches the printed Besant edition or is a transcription er
+reading: gita-7-29
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "This verse closes the seventh chapter by describing a certain kind of seeker. Such people
+  take shelter in Krishna, who is the speaker here, and they make a real effort to be free of the
+  cycle of ageing and dying. The English translation calls this liberation from birth and death,
+  while the Tamil translation speaks of old age and death. Either way, the idea is release from the
+  wearing-down that every life goes through. The verse says three things open up to those who strive
+  like this. They come to know the Eternal, the ultimate reality that the Tamil calls Brahman. They
+  come to know the Self fully. And they come to understand action in its entirety. Notice that
+  refuge and effort go together here: leaning on something greater does not replace your own
+  striving, it gives it a direction."
+licence: CC-BY-SA-4.0

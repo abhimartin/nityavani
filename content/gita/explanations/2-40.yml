@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Besant English renders the Sanskrit 'dharmasya' as 'this knowledge', while the Sanskrit and the Tamil translation both say 'dharma'. The explanation points out the difference neutrally; please check that this handling is acceptable. Also, 'this' refers to a teaching introduced in an earlier vers
+reading: gita-2-40
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse offers reassurance about the path being taught at this point in the Gita. It makes
+  three promises. First, no effort made on this path is ever lost: whatever you manage to do counts,
+  even if you stop partway. Second, there is no transgression, meaning you cannot do harm or incur a
+  fault by trying and falling short. Third, even a small amount of it protects a person from great
+  fear. The English translation calls this "knowledge", while the Sanskrit word is dharma, which the
+  Tamil translation keeps as "this dharma". Either way, the point is encouraging. You do not need to
+  finish, or to be perfect, for a sincere beginning to be worth something. The verse does not say
+  here what the great fear is, so readers may understand it in different ways.'
+licence: CC-BY-SA-4.0

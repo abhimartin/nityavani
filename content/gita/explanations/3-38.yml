@@ -1,0 +1,21 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The verse uses bare pronouns (tena, idam) and the data does not include the neighbouring verses that say what "it" and "this" are, so I left them unnamed rather than supply that from outside the sources. The two translations also differ: Besant has "This" where Bharati's Tamil has "this world". The 
+reading: gita-3-38
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: >-
+  This verse gives three pictures of something real being hidden by a covering. Smoke surrounds a
+  flame, dust clouds a mirror, and an embryo lies wrapped inside the womb. In each case the thing
+  underneath is still there, only out of sight. You might notice that the coverings are not alike:
+  smoke shifts easily, dust needs wiping, and birth takes time.
+
+
+  The verse then says that in the same way "this" is covered by "it", without naming either one.
+  Both words point back to the verses around it. The two translations shown here handle this
+  differently. The English leaves it as "This", with a capital letter, while the Tamil reads it as
+  "this world". Either way, the point is that what hides a thing does not destroy it.
+licence: CC-BY-SA-4.0
