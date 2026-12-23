@@ -155,22 +155,47 @@ export function currentStreak(s: ProgressState, today: DateKey): number {
   return n;
 }
 
-/** The last `weeks` weeks as rows Monday..Sunday, each day marked read or not. */
-export function calendarWeeks(s: ProgressState, today: DateKey, weeks = 5): { date: DateKey; read: boolean; future: boolean }[][] {
+export interface MonthCell {
+  date: DateKey;
+  /** Day of the month, 1..31, as shown in the cell. */
+  day: number;
+  read: boolean;
+  future: boolean;
+  today: boolean;
+}
+
+/** 'YYYY-MM-DD' for a year, a 1-based month and a day. */
+const keyOf = (year: number, month: number, day: number): DateKey => `${String(year).padStart(4, '0')}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+
+/**
+ * One calendar month (`month` is 1-based, as people write it) as rows Monday..Sunday.
+ * Days outside the month are null, so the grid pads the first and last week. The
+ * month's length comes from date-key arithmetic (the 1st of next month minus one day),
+ * which gets February right in leap years without a table.
+ */
+export function calendarMonth(s: ProgressState, year: number, month: number, today: DateKey): (MonthCell | null)[][] {
   const days = daysWithReading(s);
+  const first = keyOf(year, month, 1);
+  const nextFirst = month === 12 ? keyOf(year + 1, 1, 1) : keyOf(year, month + 1, 1);
+  const length = dayNumber(nextFirst) - dayNumber(first);
   // 1970-01-01 was a Thursday; (dayNumber + 3) % 7 is 0 on Mondays.
-  const weekday = (dayNumber(today) + 3) % 7;
-  const start = addDays(today, -weekday - (weeks - 1) * 7);
-  const rows: { date: DateKey; read: boolean; future: boolean }[][] = [];
-  for (let w = 0; w < weeks; w++) {
-    const row = [];
-    for (let d = 0; d < 7; d++) {
-      const date = addDays(start, w * 7 + d);
-      row.push({ date, read: days.has(date), future: date > today });
-    }
-    rows.push(row);
+  const lead = (dayNumber(first) + 3) % 7;
+  const cells: (MonthCell | null)[] = Array.from({ length: lead }, () => null);
+  for (let d = 0; d < length; d++) {
+    const date = addDays(first, d);
+    cells.push({ date, day: d + 1, read: days.has(date), future: date > today, today: date === today });
   }
+  while (cells.length % 7) cells.push(null);
+  const rows: (MonthCell | null)[][] = [];
+  for (let i = 0; i < cells.length; i += 7) rows.push(cells.slice(i, i + 7));
   return rows;
+}
+
+/** The earliest date with any reading logged, or null for a reader with no history. */
+export function firstReadDay(s: ProgressState): DateKey | null {
+  let first: DateKey | null = null;
+  for (const d of daysWithReading(s)) if (first === null || d < first) first = d;
+  return first;
 }
 
 /** Index into the track's reading list for today, by the reader's pace. */

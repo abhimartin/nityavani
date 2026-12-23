@@ -274,11 +274,21 @@ details summary { cursor: pointer; color: var(--accent); padding: 8px 0; min-hei
 .archive a { display: inline-block; min-height: 32px; }
 .tick { color: var(--read); }
 
-.calendar { border-collapse: separate; border-spacing: 6px; margin-top: 8px; }
+/* Month view: 7 x 32px cells + 8 x 6px spacing = 272px, inside a 390px phone's card. */
+.month-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; max-width: 284px; margin-top: 12px; }
+.month-nav button { min-width: 44px; padding: 8px 0; font-size: 1.2rem; line-height: 1; }
+.month-nav button:disabled { opacity: 0.4; cursor: default; }
+.month-title { font-size: 1rem; font-weight: 600; margin: 0; text-align: center; }
+.calendar { border-collapse: separate; border-spacing: 6px; margin-top: 4px; }
 .calendar th { font-size: 0.7rem; color: var(--ink-soft); font-weight: 400; }
-.calendar td { width: 32px; height: 32px; border-radius: 8px; background: var(--line); }
-.calendar td.read { background: var(--gold); }
-.calendar td.future { background: transparent; border: 1px dashed var(--line); }
+.calendar td { width: 32px; height: 32px; border-radius: 8px; background: var(--line); text-align: center; vertical-align: middle; font-size: 0.8rem; color: var(--ink); }
+/* --accent-ink is white on the light gold and near-black on the dark-theme gold: the day
+   number keeps 4.5:1 on a read day in both themes. */
+.calendar td.read { background: var(--gold); color: var(--accent-ink); font-weight: 600; }
+.calendar td.future { background: transparent; border: 1px dashed var(--line); color: var(--ink-soft); }
+.calendar td.pad { background: transparent; }
+/* Today is marked by shape as well as colour: an outline ring, inset by the spacing. */
+.calendar td[aria-current='date'] { outline: 2px solid var(--ink); outline-offset: 2px; font-weight: 700; }
 .track-progress { padding: 8px 0; }
 .track-progress .row { display: flex; justify-content: space-between; }
 progress { width: 100%; height: 10px; accent-color: var(--accent); }

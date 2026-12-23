@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import {
-  calendarWeeks,
+  calendarMonth,
   currentStreak,
   emptyState,
   featuredTrack,
+  firstReadDay,
   isReadToday,
   joinTrack,
   leaveTrack,
@@ -101,15 +102,58 @@ describe('gentle streak', () => {
     expect(currentStreak(s, '2027-07-11')).toBe(0);
   });
 
-  it('lays out the calendar Monday to Sunday ending in today’s week', () => {
-    const s = withReads([T]);
-    const weeks = calendarWeeks(s, T, 5);
-    expect(weeks).toHaveLength(5);
+  it('pads a month that starts on a Monday with nothing before the 1st', () => {
+    // March 2027 starts on a Monday and has 31 days: five rows, three trailing blanks.
+    const weeks = calendarMonth(emptyState(), 2027, 3, T);
     expect(weeks.every((w) => w.length === 7)).toBe(true);
-    const last = weeks[4]!;
-    expect(last[0]!.date).toBe('2027-07-05'); // a Monday
-    expect(last.find((d) => d.date === T)).toMatchObject({ read: true, future: false });
-    expect(last[6]).toMatchObject({ date: '2027-07-11', future: true });
+    expect(weeks[0]![0]).toMatchObject({ date: '2027-03-01', day: 1 });
+    expect(weeks).toHaveLength(5);
+    expect(weeks[4]!.slice(3)).toEqual([null, null, null, null]);
+    expect(weeks[4]![2]).toMatchObject({ date: '2027-03-31', day: 31 });
+  });
+
+  it('pads a month that starts on a Sunday with six blanks', () => {
+    // August 2027 starts on a Sunday: the 1st is the last cell of the first row.
+    const weeks = calendarMonth(emptyState(), 2027, 8, T);
+    expect(weeks[0]!.slice(0, 6)).toEqual([null, null, null, null, null, null]);
+    expect(weeks[0]![6]).toMatchObject({ date: '2027-08-01', day: 1 });
+    expect(weeks).toHaveLength(6);
+    const days = weeks.flat().filter((d) => d !== null);
+    expect(days).toHaveLength(31);
+    expect(days.map((d) => d.day)).toEqual(Array.from({ length: 31 }, (_, i) => i + 1));
+  });
+
+  it('knows February in leap and common years', () => {
+    const count = (y: number) => calendarMonth(emptyState(), y, 2, T).flat().filter((d) => d !== null).length;
+    expect(count(2028)).toBe(29);
+    expect(count(2027)).toBe(28);
+    expect(count(2100)).toBe(28); // divisible by 100, not by 400
+    const feb = calendarMonth(emptyState(), 2028, 2, T).flat().filter((d) => d !== null);
+    expect(feb.at(-1)).toMatchObject({ date: '2028-02-29', day: 29 });
+  });
+
+  it('marks read, unread, future and today in the current month', () => {
+    const s = withReads(['2027-07-01', T]);
+    const days = calendarMonth(s, 2027, 7, T).flat().filter((d) => d !== null);
+    expect(days.find((d) => d.date === '2027-07-01')).toMatchObject({ read: true, future: false, today: false });
+    expect(days.find((d) => d.date === '2027-07-02')).toMatchObject({ read: false, future: false });
+    expect(days.find((d) => d.date === T)).toMatchObject({ read: true, future: false, today: true });
+    expect(days.find((d) => d.date === '2027-07-11')).toMatchObject({ read: false, future: true, today: false });
+    expect(days.filter((d) => d.today)).toHaveLength(1);
+  });
+
+  it('a past month has no future days and no today', () => {
+    const s = withReads(['2027-06-15']);
+    const days = calendarMonth(s, 2027, 6, T).flat().filter((d) => d !== null);
+    expect(days.some((d) => d.future || d.today)).toBe(false);
+    expect(days.filter((d) => d.read).map((d) => d.date)).toEqual(['2027-06-15']);
+  });
+
+  it('finds the first day with a reading, across tracks', () => {
+    expect(firstReadDay(emptyState())).toBeNull();
+    let s = withReads(['2027-07-03', '2027-07-05']);
+    s = markRead(s, 'thirukkural', '1', '2027-05-20');
+    expect(firstReadDay(s)).toBe('2027-05-20');
   });
 });
 

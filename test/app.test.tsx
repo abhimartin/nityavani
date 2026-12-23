@@ -271,6 +271,50 @@ describe('Progress', () => {
     await render(app(), '/progress');
     expect(container.textContent).toContain('Read 1 of the last 7 days');
   });
+
+  /** The heading the component should show, in the same locale the test runs in. */
+  const month = (y: number, m: number) => new Date(y, m - 1, 1, 12).toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
+  const button = (name: string) => container.querySelector<HTMLButtonElement>(`button[aria-label="${name}"]`)!;
+  const withLog = (dates: string[]) =>
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({ v: 1, tracks: {}, log: { gita: dates.map((date) => ({ date, slug: '2-47' })) }, favourites: [], settings: {} }));
+
+  it('shows the current month, with today marked and Next disabled', async () => {
+    withLog(['2027-06-03']);
+    await render(app('2027-06-10'), '/progress');
+    expect(container.querySelector('.month-title')!.textContent).toBe(month(2027, 6));
+    expect(container.querySelector('table.calendar')!.getAttribute('aria-label')).toBe(`Days read, ${month(2027, 6)}`);
+    expect(button('Next month').disabled).toBe(true);
+    const today = container.querySelector('td[aria-current="date"]')!;
+    expect(today.textContent).toContain('10');
+    expect(today.textContent).toContain('2027-06-10: not read');
+    expect(container.querySelector('td.read')!.textContent).toContain('2027-06-03: read');
+    // June 2027 starts on a Tuesday: one empty cell before the 1st, with no label.
+    const first = container.querySelector('tbody tr')!.children;
+    expect(first[0]!.className).toBe('pad');
+    expect(first[0]!.textContent).toBe('');
+    expect(first[1]!.textContent).toContain('2027-06-01');
+  });
+
+  it('goes back month by month to the first logged reading, then stops', async () => {
+    withLog(['2027-04-20', '2027-06-01']);
+    await render(app('2027-06-10'), '/progress');
+    expect(button('Previous month').disabled).toBe(false);
+    await act(async () => button('Previous month').click());
+    expect(container.querySelector('.month-title')!.textContent).toBe(month(2027, 5));
+    expect(button('Next month').disabled).toBe(false);
+    await act(async () => button('Previous month').click());
+    expect(container.querySelector('.month-title')!.textContent).toBe(month(2027, 4));
+    expect(container.querySelector('td.read')!.textContent).toContain('2027-04-20: read');
+    expect(button('Previous month').disabled).toBe(true);
+    await act(async () => button('Next month').click());
+    expect(container.querySelector('.month-title')!.textContent).toBe(month(2027, 5));
+  });
+
+  it('with no history, stays on the current month', async () => {
+    await render(app('2027-06-10'), '/progress');
+    expect(button('Previous month').disabled).toBe(true);
+    expect(button('Next month').disabled).toBe(true);
+  });
 });
 
 describe('router', () => {
