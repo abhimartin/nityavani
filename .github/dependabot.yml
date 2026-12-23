@@ -6,6 +6,10 @@
 # If a grouped PR stalls for two cycles, split the group. Do not raise the open-PR limit:
 # a second open version-update PR means last month's is being superseded rather than
 # updated in place, which is how a queue nobody merges starts.
+#
+# cooldown: a release must be 7 days old before a version-update PR proposes it. Most
+# malicious npm and Actions releases are caught and pulled within days, so waiting a week
+# costs nothing on a monthly cycle. Security updates ignore the cooldown by design.
 version: 2
 updates:
   - package-ecosystem: npm
@@ -13,6 +17,8 @@ updates:
     schedule:
       interval: monthly
     open-pull-requests-limit: 1
+    cooldown:
+      default-days: 7
     groups:
       npm-monthly:
         patterns: ["*"]
@@ -32,6 +38,8 @@ updates:
     schedule:
       interval: monthly
     open-pull-requests-limit: 1
+    cooldown:
+      default-days: 7
     groups:
       actions-monthly:
         patterns: ["*"]
