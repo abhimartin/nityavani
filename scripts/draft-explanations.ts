@@ -13,7 +13,8 @@
  *
  * Spend guards: --dry-run makes no API call at all; --submit refuses (exit 3) when the
  * conservative estimate for everything it would send exceeds --budget (default $90),
- * before a client is even created; --collect reports the measured usage and cost.
+ * before a client is even created, and refuses (exit 4) when any reading it would send is
+ * already in an uncollected batch; --collect reports the measured usage and cost.
  *
  * Credentials: an `ant auth login` profile (preferred; no stored key), or ANTHROPIC_API_KEY
  * set for one command from the Keychain. Never written, logged or passed on; see client().
@@ -36,6 +37,7 @@ import {
   ANSWER_ALLOWANCE,
   batchRequest,
   budgetProblem,
+  pendingProblem,
   CALIBRATION_MARGIN,
   calibratedOutput,
   outputPerReading,
@@ -66,6 +68,7 @@ const DRAFTS = join(root, '.drafts');
 const MANIFEST = join(DRAFTS, 'manifest.json');
 /** Exit code for "refused by the budget guard", distinct from usage (2) and runtime (1) errors. */
 const EXIT_OVER_BUDGET = 3;
+const EXIT_PENDING = 4;
 
 const { values } = parseArgs({
   options: {
@@ -210,9 +213,18 @@ async function main(): Promise<void> {
     console.log('Nothing to draft: every reading already has an explanation file.');
     return;
   }
+  // Duplicate guard, also before a client exists: never pay twice for the same readings.
+  const manifest = readManifest();
+  const pending = pendingProblem(
+    manifest,
+    plans.flatMap((p) => p.inputs.map((i) => i.reading.id)),
+  );
+  if (pending) {
+    console.error(pending);
+    process.exit(EXIT_PENDING);
+  }
 
   const api = await client();
-  const manifest = readManifest();
   for (const p of plans) {
     if (p.inputs.length === 0) continue;
     const batch = await api.messages.batches.create({ requests: p.inputs.map((i) => batchRequest(i, model, effort)) });

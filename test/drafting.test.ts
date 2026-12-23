@@ -15,6 +15,7 @@ import {
   ANSWER_ALLOWANCE,
   batchRequest,
   budgetProblem,
+  pendingProblem,
   CALIBRATION_MARGIN,
   calibratedOutput,
   CHARS_PER_TOKEN,
@@ -270,6 +271,29 @@ describe('cost estimate (characters only, no token-counting call)', () => {
     expect(calibratedOutput([rec({ measured: { billed: 5, output: 5000 } })], 'claude-fable-5-2', 'medium')).toBeNull();
     const records = [rec({ measured: { billed: 10, output: 8000 } }), rec({ effort: 'high', measured: { billed: 10, output: 90000 } }), rec({})];
     expect(calibratedOutput(records, 'claude-fable-5-2', 'medium')).toEqual({ perRequest: Math.ceil(800 * CALIBRATION_MARGIN), results: 10 });
+  });
+});
+
+describe('duplicate-submit guard', () => {
+  const rec = (over: Partial<BatchRecord>): BatchRecord => ({ batchId: 'msgbatch_pending1', track: 'gita', model: 'claude-fable-5-2', effort: 'medium', submittedAt: '2026-12-23T06:40:00Z', estimateUsd: 11, readings: ['gita-1-1', 'gita-1-2'], allowed: {}, ...over });
+
+  it('refuses when a reading is already in an uncollected batch, naming the batch', () => {
+    const msg = pendingProblem([rec({})], ['gita-1-2', 'gita-1-3']);
+    expect(msg).toMatch(/Refusing to submit/);
+    expect(msg).toMatch(/msgbatch_pending1 \(gita, submitted 2026-12-23T06:40:00Z\): 1 of these readings/);
+    expect(msg).toMatch(/--collect all/);
+  });
+
+  it('allows readings that are only in collected batches, or in none', () => {
+    expect(pendingProblem([rec({ collectedAt: '2026-12-23T07:00:00Z' })], ['gita-1-1'])).toBeNull();
+    expect(pendingProblem([rec({})], ['thirukkural-1'])).toBeNull();
+    expect(pendingProblem([], ['gita-1-1'])).toBeNull();
+  });
+
+  it('lists every clashing batch, as a repeated full run would hit one per track', () => {
+    const msg = pendingProblem([rec({}), rec({ batchId: 'msgbatch_pending2', track: 'thirukkural', readings: ['thirukkural-1'] })], ['gita-1-1', 'thirukkural-1']);
+    expect(msg).toMatch(/msgbatch_pending1/);
+    expect(msg).toMatch(/msgbatch_pending2/);
   });
 });
 
