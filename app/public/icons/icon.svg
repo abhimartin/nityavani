@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Nityavani">
+  <rect width="512" height="512" rx="112" fill="#b4441b"/>
+  <!-- A diya: the lamp lit each day. -->
+  <path d="M136 300c0 52 54 86 120 86s120-34 120-86z" fill="#fbf7f0"/>
+  <rect x="200" y="386" width="112" height="22" rx="11" fill="#fbf7f0"/>
+  <path d="M256 128c-30 44-46 78-46 108a46 46 0 0 0 92 0c0-30-16-64-46-108z" fill="#f4c04f"/>
+  <path d="M256 196c-12 18-18 32-18 44a18 18 0 0 0 36 0c0-12-6-26-18-44z" fill="#fff3d1"/>
+</svg>

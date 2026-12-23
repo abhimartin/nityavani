@@ -1,0 +1,9 @@
+id: demo-1-1
+track: demo
+slug: 1-1
+ref: "1.1"
+order: 1
+original: {source: demo-original, text: "धर्मक्षेत्रे"}
+translations:
+  - {source: demo-pd, text: "On the field of dharma."}
+  - {source: demo-pending, text: "PENDING-SECRET-HINDI-TEXT"}

@@ -1,0 +1,15 @@
+year: 2027
+festivals:
+  - id: verified-fest
+    name: Verified Festival
+    dates: ["2027-03-01"]
+    significance: Checked.
+    readings: [demo-1-1, demo-1-2]
+    source: "Drik Panchang https://www.drikpanchang.com/x"
+    verified: true
+  - id: unverified-fest
+    name: UNVERIFIED-SECRET-FESTIVAL
+    dates: ["2027-01-01"]
+    significance: Not checked.
+    source: memory
+    verified: false

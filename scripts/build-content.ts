@@ -41,6 +41,8 @@ export interface ManifestTrack {
   nativeTitle?: string;
   description: string;
   unit: 'verse' | 'passage';
+  /** Language of the original text (sa, awa, ta), for the lang attribute on titles. */
+  originalLang: string;
   languages: string[];
   defaultLanguage?: string;
   count: number;
@@ -122,6 +124,7 @@ export function buildOutputs(tree: ContentTree): Map<string, string> {
       title: track.title,
       description: track.description,
       unit: track.unit,
+      originalLang: published[0]!.original.lang,
       // Only languages that actually have published text: a pending-only language is not a choice.
       languages: track.languages.filter((l) => published.some((r) => r.translations.some((t) => t.lang === l))),
       count: published.length,
