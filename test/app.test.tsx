@@ -54,7 +54,15 @@ const files: Record<string, unknown> = {
   '/data/gita/r/2-48.json': reading('2-48', {
     translations: [{ source: 'en1', lang: 'en', text: '<img src=x onerror="window.__pwned=1"><script>window.__pwned=1</script>' }],
   }),
-  '/data/hanuman-chalisa/index.json': [{ slug: '1', ref: '1' }],
+  '/data/hanuman-chalisa/index.json': [{ slug: '1', ref: 'Chaupai 1' }],
+  '/data/hanuman-chalisa/r/1.json': reading('1', {
+    id: 'hanuman-chalisa-1',
+    track: 'hanuman-chalisa',
+    ref: 'Chaupai 1',
+    original: { source: 'o2', lang: 'awa', text: 'जय हनुमान ज्ञान गुन सागर' },
+    transliteration: { source: 'generated-iast', lang: 'awa-Latn', text: 'jaya hanumāna jñāna guna sāgara' },
+    translations: [],
+  }),
 };
 
 let container: HTMLDivElement;
@@ -105,14 +113,63 @@ function follow(track: string, extra: Record<string, unknown> = {}) {
 }
 
 describe('Today', () => {
-  it('invites a new reader to choose a track', async () => {
+  it('shows a first-time visitor today’s featured reading, not a menu', async () => {
+    // 2027-06-01 is day 151 of the year; 151 % 2 tracks picks the second, the Chalisa.
     await render(app());
-    expect(container.textContent).toContain('Choose a track');
+    expect(container.textContent).not.toContain('Choose a track');
+    expect(container.querySelector('h1')!.textContent).toBe('Nitya Vani: the eternal word, for your day.');
+    const hero = container.querySelector('.hero')!;
+    expect(hero.getAttribute('data-track')).toBe('hanuman-chalisa');
+    expect(hero.querySelector('.hero-ref')!.textContent).toBe('Chaupai 1');
+    expect(hero.querySelector('.hero-original')!.getAttribute('lang')).toBe('awa');
+    // No translation exists for the Chalisa: the transliteration stands in, never a promise.
+    expect(hero.querySelector('.hero-translit')!.textContent).toBe('jaya hanumāna jñāna guna sāgara');
+    expect(hero.querySelector('.hero-credit')!.textContent).toContain('Original:');
   });
 
-  it('shows the shared-calendar reading with lang attributes on every script', async () => {
+  it('writes no progress for an unjoined hero, and Follow joins the track', async () => {
+    await render(app());
+    const buttons = () => [...container.querySelectorAll('.hero button')].map((b) => b.textContent);
+    expect(buttons()).not.toContain('Mark as read');
+    expect(buttons()).toContain('Follow this text');
+    expect(localStorage.getItem(STORAGE_KEY)).toBeNull();
+    const follow = [...container.querySelectorAll('button')].find((b) => b.textContent === 'Follow this text')!;
+    await act(async () => follow.click());
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY)!);
+    expect(Object.keys(saved.tracks)).toEqual(['hanuman-chalisa']);
+    expect(saved.log).toEqual({});
+    expect(buttons()).toContain('Mark as read');
+  });
+
+  it('makes the first followed track the hero and the rest compact cards', async () => {
+    localStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify({ v: 1, tracks: { gita: { pace: 'shared', since: CALENDAR_EPOCH, language: 'en' }, 'hanuman-chalisa': { pace: 'shared', since: CALENDAR_EPOCH, language: null } }, log: {}, favourites: [], settings: {} }),
+    );
+    await render(app());
+    expect(container.querySelector('.hero')!.getAttribute('data-track')).toBe('gita');
+    expect(container.querySelector('.hero-ref')!.textContent).toBe('Shloka 2.47');
+    expect(container.querySelector('.hero-translation')!.textContent).toBe('Thy business is with the action only.');
+    expect(container.querySelector('.hero')!.textContent).toContain('Read what it means →');
+    expect([...container.querySelectorAll('.compact')].map((c) => c.getAttribute('data-track'))).toEqual(['hanuman-chalisa']);
+  });
+
+  it('links a tile to each track on the Tracks tab', async () => {
+    await render(app());
+    const tiles = [...container.querySelectorAll('.tile a')];
+    expect(tiles.map((a) => a.getAttribute('href'))).toEqual(['/tracks/gita', '/tracks/hanuman-chalisa']);
+    expect(container.querySelector('#tiles-h')!.textContent).toBe('Five texts, one Vani a day');
+  });
+
+  it('colours by attribute only: no inline style anywhere (CSP style-src self)', async () => {
     follow('gita');
     await render(app());
+    expect(container.querySelectorAll('[style]')).toHaveLength(0);
+  });
+
+  it('shows the full reading with lang attributes on every script on its page', async () => {
+    follow('gita');
+    await render(app(), '/v/gita/2-47');
     const original = container.querySelector('.original')!;
     expect(original.textContent).toBe('कर्मण्येवाधिकारस्ते');
     expect(original.getAttribute('lang')).toBe('sa');
@@ -124,7 +181,7 @@ describe('Today', () => {
 
   it('labels an AI-drafted explanation with its human reviewer', async () => {
     follow('gita');
-    await render(app());
+    await render(app(), '/v/gita/2-47');
     expect(container.textContent).toContain('Explanation drafted with AI and reviewed by Abhinav.');
   });
 
@@ -135,6 +192,7 @@ describe('Today', () => {
     await act(async () => btn.click());
     expect(btn.getAttribute('aria-pressed')).toBe('true');
     expect(JSON.parse(localStorage.getItem(STORAGE_KEY)!).log.gita).toEqual([{ date: CALENDAR_EPOCH, slug: '2-47' }]);
+    expect(container.querySelector('.hero .pill')!.textContent).toBe('✓ Read today');
   });
 });
 
@@ -172,9 +230,14 @@ describe('masthead and name band', () => {
 
   it('labels a reading by its form, not "verse"', async () => {
     follow('gita');
-    await render(app());
+    await render(app(), '/v/gita/2-47');
     expect(container.querySelector('.reading-title .ref')!.textContent).toBe('Shloka 2.47');
-    expect(container.textContent).toContain('Today’s Vani');
+  });
+
+  it('heads the day’s reading "Today’s Vani"', async () => {
+    follow('gita');
+    await render(app());
+    expect(container.querySelector('h1')!.textContent).toContain('Today’s Vani');
   });
 });
 
