@@ -1,0 +1,3 @@
+# Copy to terraform.tfvars (gitignored). Nothing here is secret, and there is no email
+# address anywhere in this stack: alarm subscriptions are made in the SNS console.
+attach_custom_domain = false

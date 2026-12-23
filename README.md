@@ -35,3 +35,9 @@ own licence. See `LICENSE` and `LICENSES/README.md`.
 ## Contributing
 
 See `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md`. Security reports: `SECURITY.md`.
+
+## Deploying
+
+Owner steps (bootstrap, Terraform, Cloudflare DNS, alarm subscription, repo variables) are
+in `docs/runbook.md`. Pushes to `main` deploy through a GitHub OIDC role; there are no
+stored keys or repository secrets.
