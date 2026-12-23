@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit word sambhūti literally suggests 'coming into being' or 'becoming', but Paramananda renders it as 'the Unmanifested (First Cause)'. This looks like an interpretive reading rather than a transcription error, and the explanation follows the translation as given while noting that the terms
+reading: upanishads-isha-14
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - paramananda-1919
+  - sanskrit-wikisource-upanishads
+  - generated-iast
+text: "This verse says that two kinds of knowing belong together. One is understanding the
+  destructible: everything that has taken form and will someday pass away, including your own body
+  and the world around you. The other is understanding what this translation calls the Unmanifested
+  or First Cause, the unseen source from which all of that arises. According to the verse, whoever
+  holds both at once gains two things. Knowing the perishable world for what it is carries you
+  across death, and knowing its source brings immortality. The point seems to be balance: neither
+  turning away from the changing world nor attending to it alone. The Sanskrit terms here are very
+  compact and have been read in more than one way, so the bracketed words in the translation reflect
+  the translator's own understanding of them."
+licence: CC-BY-SA-4.0
