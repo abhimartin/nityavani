@@ -52,7 +52,14 @@
   --ink-soft: #6b5d52;
   --accent: #b4441b;
   --accent-ink: #ffffff;
-  --gold: #c8922a;
+  /* #9c6b14, not the old #c8922a: a read day on the calendar must stand out from an
+     unread one (3:1 against --line for a graphical object; the old gold was 2.06:1). */
+  --gold: #9c6b14;
+  /* Gold for text (the completion badge): 4.5:1 on --bg. */
+  --gold-ink: #8a6212;
+  /* Text on the track-coloured hero, in both themes (the hero is dark in both). */
+  --on-hero: #fffaf2;
+  --on-hero-soft: #f2e4cf;
   --line: #e7ddd0;
   --read: #2f7d4f;
   --note-bg: #fff4e0;
@@ -83,6 +90,7 @@
     --accent: #f08a5d;
     --accent-ink: #1a110b;
     --gold: #e0b354;
+    --gold-ink: #e0b354;
     --line: #3a3028;
     --read: #6fcf97;
     --note-bg: #33281c;
@@ -98,12 +106,39 @@
   --accent: #f08a5d;
   --accent-ink: #1a110b;
   --gold: #e0b354;
+  --gold-ink: #e0b354;
   --line: #3a3028;
   --read: #6fcf97;
   --note-bg: #33281c;
   --focus: #8ab4ff;
   color-scheme: dark;
 }
+
+/*
+ * Per-track palettes: a hero gradient (--hero-a to --hero-b), an ink for the track's
+ * name on the page background (--t-ink) and a tint (--t-tint). Selected by the
+ * data-track attribute, never an inline style: the CSP is style-src 'self', and
+ * prerendered pages would emit inline styles the browser then blocks. Contrast
+ * measured for WCAG AA by the designer: --on-hero on both stops, --t-ink on --bg and
+ * --surface, in each theme.
+ */
+[data-track='gita'] { --hero-a: #1e2f6e; --hero-b: #1d5d78; --t-ink: #1e2f6e; --t-tint: #e8edf8; }
+[data-track='upanishads'] { --hero-a: #2e1f5c; --hero-b: #5a3680; --t-ink: #5a3680; --t-tint: #efeaf7; }
+[data-track='hanuman-chalisa'] { --hero-a: #7e2410; --hero-b: #b0401a; --t-ink: #9a3412; --t-tint: #fdeee6; }
+[data-track='ramcharitmanas'] { --hero-a: #1c4527; --hero-b: #39682c; --t-ink: #2d5a22; --t-tint: #ecf3e6; }
+[data-track='thirukkural'] { --hero-a: #5c360a; --hero-b: #8a5a10; --t-ink: #7a4a0c; --t-tint: #f8efe0; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) [data-track='gita'] { --hero-b: #1a4a60; --t-ink: #9db8ff; --t-tint: #1a2135; }
+  :root:not([data-theme='light']) [data-track='upanishads'] { --hero-b: #472a66; --t-ink: #c9b0f2; --t-tint: #231c33; }
+  :root:not([data-theme='light']) [data-track='hanuman-chalisa'] { --hero-b: #8e3415; --t-ink: #ff9e74; --t-tint: #2e1b14; }
+  :root:not([data-theme='light']) [data-track='ramcharitmanas'] { --hero-b: #2e5524; --t-ink: #a6d68f; --t-tint: #1a2618; }
+  :root:not([data-theme='light']) [data-track='thirukkural'] { --hero-b: #6f480d; --t-ink: #e9b95c; --t-tint: #2a2012; }
+}
+:root[data-theme='dark'] [data-track='gita'] { --hero-b: #1a4a60; --t-ink: #9db8ff; --t-tint: #1a2135; }
+:root[data-theme='dark'] [data-track='upanishads'] { --hero-b: #472a66; --t-ink: #c9b0f2; --t-tint: #231c33; }
+:root[data-theme='dark'] [data-track='hanuman-chalisa'] { --hero-b: #8e3415; --t-ink: #ff9e74; --t-tint: #2e1b14; }
+:root[data-theme='dark'] [data-track='ramcharitmanas'] { --hero-b: #2e5524; --t-ink: #a6d68f; --t-tint: #1a2618; }
+:root[data-theme='dark'] [data-track='thirukkural'] { --hero-b: #6f480d; --t-ink: #e9b95c; --t-tint: #2a2012; }
 
 :root[data-text-size='sm'] { --base-size: 15px; }
 :root[data-text-size='lg'] { --base-size: 20px; }
@@ -247,7 +282,7 @@ details summary { cursor: pointer; color: var(--accent); padding: 8px 0; min-hei
 .track-progress { padding: 8px 0; }
 .track-progress .row { display: flex; justify-content: space-between; }
 progress { width: 100%; height: 10px; accent-color: var(--accent); }
-.badge { color: var(--gold); font-weight: 600; margin: 4px 0 0; }
+.badge { color: var(--gold-ink); font-weight: 600; margin: 4px 0 0; }
 
 .pager { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .credits pre.attribution { white-space: pre-wrap; font-size: 0.7rem; background: var(--bg); padding: 8px; border-radius: 8px; }
@@ -266,6 +301,87 @@ progress { width: 100%; height: 10px; accent-color: var(--accent); }
 }
 .tabbar a[aria-current='page'] { color: var(--accent); font-weight: 600; }
 .tab-icon { font-size: 1.25rem; line-height: 1.2; }
+
+/* Today: the headline for a first visit, the kicker, the hero, compact cards, tiles. */
+.headline { font-family: var(--serif); font-size: 1.6rem; line-height: 1.25; margin: 12px 0 8px; }
+.subline { color: var(--ink-soft); margin: 0 0 16px; }
+.kicker { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); font-weight: 600; margin: 16px 0 8px; }
+.kicker-date { font-weight: 400; }
+
+.hero {
+  color: var(--on-hero);
+  border-radius: 24px;
+  padding: 20px 20px 16px;
+  margin: 0 0 16px;
+  /* A soft light in the top corner over the track's gradient. No image, no glow. */
+  background:
+    radial-gradient(120% 80% at 100% 0%, rgb(255 250 242 / 0.1), transparent 60%),
+    linear-gradient(160deg, var(--hero-a), var(--hero-b));
+}
+.hero :focus-visible { outline-color: var(--on-hero); }
+.hero-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.hero-track { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--on-hero-soft); }
+.pill { font-size: 0.75rem; font-weight: 600; border: 1px solid currentColor; border-radius: 999px; padding: 0 10px; white-space: nowrap; }
+.hero-ref { font-family: var(--serif); font-size: 1.9rem; line-height: 1.2; font-weight: 600; margin: 6px 0 10px; overflow-wrap: anywhere; }
+/* Long passages are clamped so the actions stay in view; the full text is one tap away. */
+.hero-original, .hero-translation, .compact-original {
+  white-space: pre-line;
+  display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden;
+}
+.hero-original { font-size: 1.4rem; line-height: 1.85; margin: 0 0 10px; -webkit-line-clamp: 6; line-clamp: 6; }
+.hero-translation {
+  font-family: var(--serif); font-size: 1.05rem; line-height: 1.6; color: var(--on-hero-soft);
+  border-top: 1px solid rgb(255 250 242 / 0.25); padding-top: 10px; margin: 0 0 16px;
+  -webkit-line-clamp: 5; line-clamp: 5;
+}
+.hero-translation.script-taml { font-family: var(--taml); }
+.hero-translation.script-deva { font-family: var(--deva); }
+.hero-translit { font-style: italic; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.hero button { background: transparent; color: var(--on-hero); border-color: rgb(255 250 242 / 0.6); font-weight: 600; }
+.hero button.hero-primary { background: var(--on-hero); color: var(--hero-a); border-color: var(--on-hero); }
+.hero .muted { color: var(--on-hero-soft); }
+.hero-credit { font-size: 0.72rem; line-height: 1.4; color: var(--on-hero-soft); margin: 12px 0 0; }
+
+.compact {
+  background: var(--t-tint);
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--hero-b);
+  border-radius: 16px;
+  padding: 12px 16px;
+  margin: 0 0 12px;
+}
+.compact .hero-meta { color: var(--t-ink); }
+.compact-title { font-size: 1rem; margin: 0; color: var(--t-ink); }
+.compact-title .ref { font-weight: 400; }
+.compact-original { font-size: 1.1rem; line-height: 1.8; margin: 8px 0 0; -webkit-line-clamp: 2; line-clamp: 2; }
+.compact .link-button { color: var(--t-ink); }
+
+.tiles {
+  list-style: none; display: flex; gap: 10px;
+  overflow-x: auto; scroll-snap-type: x mandatory;
+  margin: 0 -16px; padding: 4px 16px 12px; scroll-padding-inline: 16px;
+}
+.tile { flex: 0 0 140px; scroll-snap-align: start; }
+.tile a {
+  display: flex; flex-direction: column; gap: 2px; height: 100%;
+  background: var(--surface); border: 1px solid var(--line); border-top: 6px solid var(--hero-b);
+  border-radius: 16px; padding: 10px 12px 12px;
+  text-decoration: none; color: var(--ink);
+}
+.tile-native { color: var(--t-ink); font-size: 1.05rem; line-height: 1.6; font-weight: 400; }
+.tile-title { font-family: var(--serif); font-weight: 600; font-size: 0.9rem; }
+.tile-count { font-size: 0.75rem; color: var(--ink-soft); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero { animation: hero-in 0.35s ease-out; }
+  .tile a { transition: transform 0.15s ease-out; }
+  .tile a:hover { transform: translateY(-2px); }
+}
+@keyframes hero-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
 
 /* Prerendered verse pages: the static text before the app takes over. */
 .static-verse { max-width: 680px; margin: 0 auto; padding: 16px; }

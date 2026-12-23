@@ -3,6 +3,7 @@ import {
   calendarWeeks,
   currentStreak,
   emptyState,
+  featuredTrack,
   isReadToday,
   joinTrack,
   leaveTrack,
@@ -200,5 +201,27 @@ describe('storage wrapper', () => {
     expect(importState(exportState(s))).toEqual(s);
     expect(importState('{"tracks":{}}')).toBeNull();
     expect(importState('nope')).toBeNull();
+  });
+});
+
+describe('featuredTrack: a first visit sees a different text each day', () => {
+  const tracks = ['gita', 'hanuman-chalisa', 'thirukkural', 'upanishads', 'ramcharitmanas'];
+
+  it('is a pure function of the date', () => {
+    expect(featuredTrack('2027-06-01', tracks)).toBe(featuredTrack('2027-06-01', [...tracks]));
+    expect(featuredTrack('2027-01-01', tracks)).toBe('gita');
+    expect(featuredTrack('2027-01-02', tracks)).toBe('hanuman-chalisa');
+    expect(featuredTrack('2027-01-06', tracks)).toBe('gita');
+  });
+
+  it('covers every track in any run of consecutive days as long as the list', () => {
+    for (const start of ['2027-01-01', '2027-03-15', '2028-02-27']) {
+      const seen = new Set(Array.from({ length: tracks.length }, (_, i) => featuredTrack(addDays(start, i), tracks)));
+      expect(seen.size, start).toBe(tracks.length);
+    }
+  });
+
+  it('has nothing to feature without tracks', () => {
+    expect(featuredTrack('2027-01-01', [])).toBeUndefined();
   });
 });

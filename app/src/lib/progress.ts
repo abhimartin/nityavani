@@ -11,7 +11,7 @@
  * a consecutive-day counter that resets to zero and punishes a reader for one busy day.
  * The consecutive count is still shown, smaller.
  */
-import { addDays, dayNumber, isDateKey, personalIndex, sharedIndex, type DateKey, type LogEntry } from '../../../shared/calendar.ts';
+import { addDays, dayNumber, dayOfYear, isDateKey, personalIndex, sharedIndex, type DateKey, type LogEntry } from '../../../shared/calendar.ts';
 
 export type Pace = 'shared' | 'personal';
 export type TextSize = 'sm' | 'md' | 'lg' | 'xl';
@@ -178,6 +178,18 @@ export function todaysIndex(s: ProgressState, trackId: string, slugs: readonly s
   const prefs = s.tracks[trackId];
   if (!prefs || prefs.pace === 'shared') return sharedIndex(today, slugs.length);
   return personalIndex(s.log[trackId] ?? [], today, slugs.length, prefs.since, (slug) => slugs.indexOf(slug));
+}
+
+/**
+ * The text shown to a reader who follows none yet: a different one each day, the same
+ * for everyone on the same local date (the date basis `todaysIndex` uses), so a first
+ * visit shows a reading straight away instead of a menu. Pure: date and list in, one
+ * item out. Day of year rather than days since the epoch, so it needs no launch date;
+ * the cost is that 31 December and 1 January can repeat a track, which is harmless.
+ */
+export function featuredTrack<T>(today: DateKey, tracks: readonly T[]): T | undefined {
+  if (tracks.length === 0) return undefined;
+  return tracks[dayOfYear(today) % tracks.length];
 }
 
 // ─── Loading untrusted stored data ───────────────────────────────────────────

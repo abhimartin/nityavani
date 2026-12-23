@@ -75,6 +75,11 @@ export function sharedIndex(today: DateKey, count: number, epoch: DateKey = CALE
   return mod(dayNumber(today) - dayNumber(epoch), count);
 }
 
+/** 0 on 1 January, 364 (or 365 in a leap year) on 31 December. */
+export function dayOfYear(key: DateKey): number {
+  return dayNumber(key) - dayNumber(`${key.slice(0, 4)}-01-01`);
+}
+
 export interface LogEntry {
   date: DateKey;
   slug: string;
