@@ -138,13 +138,53 @@ describe('Today', () => {
   });
 });
 
+describe('masthead and name band', () => {
+  it('names the link "Nityavani", with a decorative icon', async () => {
+    await render(app());
+    const brand = container.querySelector('.masthead a.brand')!;
+    expect(brand.textContent).toBe('Nityavani');
+    expect(brand.querySelector('img')!.getAttribute('alt')).toBe('');
+  });
+
+  it('shows the name in eleven more scripts, hidden from screen readers but described', async () => {
+    await render(app());
+    const band = container.querySelector('.name-band')!;
+    expect(band.getAttribute('aria-hidden')).toBe('true');
+    // A sibling of the header, not inside it: the sticky masthead stays one line tall.
+    expect(band.closest('.masthead')).toBeNull();
+    const spans = [...band.querySelectorAll('span')];
+    expect(spans.map((s) => s.getAttribute('lang'))).toEqual(['hi', 'bn', 'as', 'pa', 'gu', 'or', 'ta', 'te', 'kn', 'ml', 'mni-Mtei']);
+    expect(spans[0]!.textContent).toBe('नित्यवाणी');
+    const sr = band.nextElementSibling!;
+    expect(sr.className).toBe('sr-only');
+    expect(sr.textContent).toBe('Nityavani, the name written in twelve Indian scripts.');
+  });
+
+  it('appears on verse pages', async () => {
+    await render(app(), '/v/gita/2-47');
+    expect(container.querySelector('.name-band')).not.toBeNull();
+  });
+
+  it('does not appear on the other tabs', async () => {
+    await render(app(), '/tracks');
+    expect(container.querySelector('.name-band')).toBeNull();
+  });
+
+  it('labels a reading by its form, not "verse"', async () => {
+    follow('gita');
+    await render(app());
+    expect(container.querySelector('.reading-title .ref')!.textContent).toBe('Shloka 2.47');
+    expect(container.textContent).toContain('Today’s Vani');
+  });
+});
+
 describe('XSS: scripture is text, never markup', () => {
   it('renders a translation containing HTML as visible characters', async () => {
     follow('gita');
     await render(app(), '/v/gita/2-48');
     const t = container.querySelector('.translation-text')!;
     expect(t.textContent).toContain('<script>');
-    expect(container.querySelector('img')).toBeNull();
+    expect(container.querySelector('.reading img')).toBeNull();
     expect(container.querySelector('.reading script')).toBeNull();
     expect((window as { __pwned?: number }).__pwned).toBeUndefined();
   });

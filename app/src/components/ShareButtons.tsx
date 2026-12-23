@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { formRef } from '../../../shared/forms.ts';
 import type { Manifest, ManifestTrack, ReadingFile } from '../lib/data.ts';
 import { SITE, shareCard, verseUrl, type ShareOutcome } from '../lib/share.ts';
 import { drawJourneyCard, drawVerseCard, renderCard, type JourneyCardInput } from '../lib/shareCard.ts';
@@ -32,6 +33,7 @@ export function ShareVerseButton({ reading, track, manifest, language }: { readi
   const { busy, message, run } = useShare();
   const translation = reading.translations.find((t) => t.lang === language) ?? (language ? reading.translations[0] : undefined);
   const credit = translation ? manifest.sources[translation.source]?.credit : manifest.sources[reading.original.source]?.credit;
+  const ref = formRef(track.id, reading.ref);
   return (
     <>
       <button
@@ -44,14 +46,14 @@ export function ShareVerseButton({ reading, track, manifest, language }: { readi
                 (ctx) =>
                   drawVerseCard(ctx, {
                     trackTitle: track.title,
-                    reference: reading.ref,
+                    reference: ref,
                     original: { text: reading.original.text, lang: reading.original.lang },
                     ...(translation ? { translation: { text: translation.text, lang: translation.lang } } : {}),
                     ...(credit ? { credit } : {}),
                   }),
                 `nityavani-${reading.id}.png`,
               ),
-            `${track.title} ${reading.ref} · Nityavani`,
+            `${track.title} ${ref} · Nityavani`,
             verseUrl(track.id, reading.slug),
           )
         }

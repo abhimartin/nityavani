@@ -36,3 +36,9 @@ woff2, from the Fontsource 5.3.1 packages) under the SIL Open Font License 1.1:
 `OFL-1.1-NotoSerifDevanagari.txt`, `OFL-1.1-NotoSerifTamil.txt`. Self-hosted rather than
 loaded from Google Fonts so that no third party sees a reader's visit and the CSP can stay
 `font-src 'self'`.
+
+It also self-hosts Noto Sans Meetei Mayek (400, Meetei Mayek subset, woff2, from the
+Fontsource 5.3.1 package) under the same licence, `OFL-1.1-NotoSansMeeteiMayek.txt`, for the
+Manipuri spelling of the name in the masthead's name band. The band's other scripts
+(Bengali and Assamese, Gurmukhi, Gujarati, Odia, Telugu, Kannada, Malayalam) use the
+reader's system fonts and ship nothing.

@@ -6,6 +6,7 @@
  * through `escapeHtml` (text and attribute contexts alike; quotes included). The
  * tests feed it a translation containing `<script>` and attribute-breaking quotes.
  */
+import { formRef } from '../../shared/forms.ts';
 import type { ManifestTrack, ReadingFile } from '../build-content.ts';
 
 export const SITE = 'https://nityavani.rolledoff.com';
@@ -39,7 +40,8 @@ export function versePath(track: string, slug: string): string {
 
 export function versePageHtml(indexHtml: string, { reading, track, credits, ogImage }: PageInput): string {
   const url = `${SITE}${versePath(track.id, reading.slug)}`;
-  const title = `${track.title} ${reading.ref} | Nityavani`;
+  const ref = formRef(track.id, reading.ref);
+  const title = `${track.title} ${ref} | Nityavani`;
   const firstTranslation = reading.translations.find((t) => t.lang === (track.defaultLanguage ?? 'en')) ?? reading.translations[0];
   const description = summary(firstTranslation?.text ?? reading.transliteration?.text ?? reading.original.text);
   const e = escapeHtml;
@@ -58,8 +60,8 @@ export function versePageHtml(indexHtml: string, { reading, track, credits, ogIm
   ].join('\n    ');
 
   const blocks: string[] = [
-    `<p class="muted">${e(track.title)} ${e(reading.ref)}${reading.title ? ` · ${e(reading.title)}` : ''}</p>`,
-    `<h1 class="page-title">${e(track.title)} ${e(reading.ref)}</h1>`,
+    `<p class="muted">${e(track.title)} ${e(ref)}${reading.title ? ` · ${e(reading.title)}` : ''}</p>`,
+    `<h1 class="page-title">${e(track.title)} ${e(ref)}</h1>`,
     `<p class="verse original ${scriptClass(reading.original.lang)}" lang="${e(reading.original.lang)}">${e(reading.original.text)}</p>`,
   ];
   if (reading.transliteration) {
@@ -76,7 +78,7 @@ export function versePageHtml(indexHtml: string, { reading, track, credits, ogIm
     blocks.push(`<p class="credit">${e(by)} CC BY-SA 4.0.</p>`);
   }
   blocks.push(`<p class="credit">Original: ${e(credits[reading.original.source] ?? reading.original.source)}</p>`);
-  blocks.push(`<p><a href="/">Read today’s verse on Nityavani</a></p>`);
+  blocks.push(`<p><a href="/">Read today’s Vani on Nityavani</a></p>`);
 
   const body = `<div id="root"><article class="static-verse">\n${blocks.join('\n')}\n</article></div>`;
 

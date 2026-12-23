@@ -29,7 +29,7 @@ describe('verse pages', () => {
 
   it('replaces the generic head with exactly one set of verse tags', () => {
     expect(html.match(/<title>/g)).toHaveLength(1);
-    expect(html).toContain('<title>Bhagavad Gita 2.47 | Nityavani</title>');
+    expect(html).toContain('<title>Bhagavad Gita Shloka 2.47 | Nityavani</title>');
     expect(html.match(/rel="canonical"/g)).toHaveLength(1);
     expect(html).toContain('href="https://nityavani.rolledoff.com/v/gita/2-47"');
     expect(html).toContain('og:image" content="https://nityavani.rolledoff.com/og/gita.png"');

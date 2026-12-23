@@ -41,7 +41,7 @@ export function Today() {
   return (
     <section aria-labelledby="today-h">
       <h1 id="today-h" className="page-title">
-        Today <span className="muted small">{date}</span>
+        Today’s Vani <span className="muted small">{date}</span>
       </h1>
       {followed.length === 0 ? (
         <div className="card welcome">

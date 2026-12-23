@@ -4,6 +4,7 @@ import { Settings } from './components/Settings.tsx';
 import { Today } from './components/Today.tsx';
 import { Tracks } from './components/Tracks.tsx';
 import { VersePage } from './components/VersePage.tsx';
+import { NAME_SPELLINGS } from './lib/names.ts';
 import { navigate, useRoute, type Route } from './lib/router.ts';
 import { useApp } from './state.tsx';
 
@@ -14,6 +15,25 @@ const TABS: { tab: Route['tab']; label: string; icon: string }[] = [
   { tab: 'progress', label: 'Progress', icon: '◔' },
   { tab: 'settings', label: 'Settings', icon: '⚙' },
 ];
+
+/**
+ * The name in eleven more scripts. Decorative for a screen reader, which would otherwise
+ * read eleven words it may have no voice for; one sentence says what it is instead.
+ */
+function NameBand() {
+  return (
+    <>
+      <p className="name-band" aria-hidden="true">
+        {NAME_SPELLINGS.slice(1).map((n) => (
+          <span key={n.lang} lang={n.lang}>
+            {n.text}
+          </span>
+        ))}
+      </p>
+      <p className="sr-only">Nityavani, the name written in twelve Indian scripts.</p>
+    </>
+  );
+}
 
 export function App() {
   const route = useRoute();
@@ -75,12 +95,12 @@ export function App() {
             navigate({ tab: 'today' });
           }}
         >
-          <span lang="sa" className="script-deva">
-            नित्यवाणी
-          </span>{' '}
-          <span className="brand-latin">Nityavani</span>
+          <img src="/icons/icon.svg" alt="" width="28" height="28" />
+          <span>Nityavani</span>
         </a>
       </header>
+      {/* Outside the sticky header, so it scrolls away. Today and verse pages only. */}
+      {route.tab === 'today' || route.tab === 'verse' ? <NameBand /> : null}
       {!persisted ? (
         <p className="banner" role="status">
           This browser is not saving your progress (private browsing or storage is full). Your reading still works.

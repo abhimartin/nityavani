@@ -8,6 +8,7 @@
  * CSS (`white-space: pre-line`), not by turning newlines into <br> markup.
  */
 import { useState } from 'react';
+import { formRef } from '../../../shared/forms.ts';
 import type { Manifest, ManifestTrack, ReadingFile } from '../lib/data.ts';
 import { languageName, scriptClass, transliterationLang } from '../lib/lang.ts';
 import { isReadToday, markRead, setTrackPrefs, toggleFavourite, unmarkRead } from '../lib/progress.ts';
@@ -42,7 +43,7 @@ export function ReadingCard({ reading, track, manifest, readable = true, heading
     <article className="reading" aria-labelledby={`h-${reading.id}`}>
       <header className="reading-head">
         <H id={`h-${reading.id}`} className="reading-title">
-          <span className="track-name">{track.title}</span> <span className="ref">{reading.ref}</span>
+          <span className="track-name">{track.title}</span> <span className="ref">{formRef(track.id, reading.ref)}</span>
         </H>
         {reading.title ? <p className="reading-subtitle">{reading.title}</p> : null}
       </header>
@@ -78,7 +79,7 @@ export function ReadingCard({ reading, track, manifest, readable = true, heading
       ) : null}
 
       {reading.alignmentUncertain ? (
-        <p className="note">The translation for this verse may not line up exactly with the original; the printed translation groups verses differently.</p>
+        <p className="note">The translation of this Vani may not line up exactly with the original; the printed translation groups the text differently.</p>
       ) : null}
 
       {reading.explanation ? (
