@@ -47,7 +47,7 @@ changes a component.
 | **A07 Authentication Failures** | Phase 1: none | No accounts or passwords. (Phase 1c suggestion form: Turnstile, rate limits, no account.) |
 | **A08 Software or Data Integrity Failures** | CI gate, content | The content-policy job runs the base commit's scripts and reads the PR as data, so a PR cannot weaken its own checks; DCO sign-off; CODEOWNERS on sensitive paths; deterministic build with a content hash. |
 | **A09 Security Logging and Alerting Failures** | CloudFront, alarms | CloudFront access logs to a private bucket with 30-day expiry; request-spike and 5xx alarms to an SNS topic; the deploy fails unless that topic has a confirmed subscription. No PII is logged (the site collects none). |
-| **A10 Mishandling of Exceptional Conditions** | App, SW, CI, deploy | Storage failures degrade with a visible banner; failed loads show retry; network-first HTML so an update never strands a reader; scheduled audit opens an issue on failure; no `|| true` in CI; the build fails on a missing or empty verse page. |
+| **A10 Mishandling of Exceptional Conditions** | App, SW, CI, deploy, drafting | Storage failures degrade with a visible banner; failed loads show retry; network-first HTML so an update never strands a reader; scheduled audit opens an issue on failure; no `|| true` in CI; the build fails on a missing or empty verse page. Explanation drafting checks each batch result's type and `stop_reason` before reading content: refused, truncated, errored, expired, canceled and missing results become a needs-manual list (report file and PR body), never a file and never a silent skip; `--submit` refuses before creating a client when the cost estimate exceeds `--budget`. |
 
 ### OWASP Top 10 for LLM Applications (AI touchpoints)
 
