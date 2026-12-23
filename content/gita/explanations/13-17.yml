@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit and transliteration supplied contain only the second half of the verse (bhūtabhartṛ ca ... prabhaviṣṇu ca). Both translations also cover a first line about being undivided yet seemingly divided among beings, which is missing from the original text field. Please check the transcription o
+reading: gita-13-17
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "This verse describes \"that which is to be known\", the reality the chapter has been pointing
+  toward. It says this reality is not actually split up among living beings, even though it seems to
+  sit separately in each one. Besant's English says it is \"seated distributively\", while Bharati's
+  Tamil says it stands \"as if\" divided. Think of how one thing can appear in many places without
+  being cut into pieces. The verse then gives it three roles: it supports all beings, it devours
+  them, and it brings them forth. In other words, the same single presence is behind the sustaining,
+  the ending and the beginning of everything that lives. The verse invites you to look past the
+  apparent separateness of creatures and consider that one undivided source may hold them all."
+licence: CC-BY-SA-4.0
+

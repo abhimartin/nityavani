@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Sanskrit text and transliteration supplied contain only the second half of the verse (anye sāṅkhyena yogena karmayogena cāpare). The first half, which corresponds to 'Some by meditation behold the Self in the self by the Self', is missing, although both translations cover the full verse. Please 
+reading: gita-13-25
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "This verse says that people come to see the Self by different routes. Some reach it through
+  meditation: turning inward, they behold the Self within themselves, by means of the Self. In other
+  words, what is being looked for, where it is found, and what does the looking are all the same
+  thing. Others arrive by what the verse calls the Sankhya Yoga, and others again by the Yoga of
+  Action. The verse only names these paths and does not describe them here. It also does not rank
+  them or say that one is better than another. It simply sets them side by side as ways different
+  people come to the same seeing. The sentence ends on a semicolon in the translation, so the
+  thought carries on into the next verse."
+licence: CC-BY-SA-4.0
+
