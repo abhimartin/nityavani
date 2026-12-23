@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { shareCard, verseUrl, type ShareEnv } from '../app/src/lib/share.ts';
 import { CARD_H, CARD_W, drawJourneyCard, drawVerseCard, fontFor, wrap, type Ctx2D } from '../app/src/lib/shareCard.ts';
-import { splitFestivals } from '../app/src/components/Festivals.tsx';
+import { readingLabel, sourceLabel, splitFestivals } from '../app/src/components/Festivals.tsx';
 import type { ManifestFestival } from '../scripts/build-content.ts';
 
 const file = new File([new Uint8Array([1])], 'card.png', { type: 'image/png' });
@@ -149,5 +149,18 @@ describe('festival list', () => {
     const { upcoming, past } = splitFestivals([f('a', ['2027-01-14']), f('b', ['2027-01-14', '2027-01-16']), f('c', ['2027-03-06'])], '2027-01-15');
     expect(upcoming.map((x) => x.id)).toEqual(['b', 'c']);
     expect(past.map((x) => x.id)).toEqual(['a']);
+  });
+});
+
+describe('festival labels', () => {
+  it('formats reading slugs for people', () => {
+    expect(readingLabel('2-47')).toBe('2.47');
+    expect(readingLabel('doha-1')).toBe('doha 1');
+    expect(readingLabel('isha-1')).toBe('isha 1');
+    expect(readingLabel('1')).toBe('1');
+  });
+  it('drops the URL and the punctuation before it', () => {
+    expect(sourceLabel('Drik Panchang, Lohri 2027, https://www.drikpanchang.com/x')).toBe('Drik Panchang, Lohri 2027');
+    expect(sourceLabel('https://www.drikpanchang.com/x')).toBe('the panchang');
   });
 });
