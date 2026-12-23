@@ -1,0 +1,7 @@
+# Copy to backend.hcl (gitignored) and fill in the bucket. Then:
+#   terraform -chdir=infra init -backend-config=backend.hcl
+bucket       = "<shared-rolledoff-state-bucket>"
+key          = "nityavani/prod/terraform.tfstate"
+region       = "us-east-1"
+encrypt      = true
+use_lockfile = true

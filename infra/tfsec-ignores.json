@@ -1,0 +1,8 @@
+{
+  "aws-cloudfront-enable-waf": 1,
+  "aws-cloudfront-use-secure-tls-policy": 1,
+  "aws-s3-enable-bucket-logging": 2,
+  "aws-s3-enable-versioning": 1,
+  "aws-s3-encryption-customer-key": 2,
+  "aws-sns-enable-topic-encryption": 1
+}

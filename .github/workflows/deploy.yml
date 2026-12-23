@@ -1,0 +1,115 @@
+name: Deploy
+
+# Deploys the static site on every push to main, and only then. Never on pull_request,
+# never pull_request_target, never workflow_dispatch from another branch: the AWS role
+# trusts exactly `repo:abhimartin/nityavani:ref:refs/heads/main`, so any other ref is
+# refused by AWS itself (A01), and this file does not try to widen that.
+#
+# No stored AWS keys and no repository secrets at all: GitHub OIDC issues a short-lived
+# token, the role is assumed for one hour at most. The role ARN and the state bucket
+# name are repository *variables* (not secret, not useful without the trust policy).
+# Terraform is never run here; the owner applies infra with MFA (`make apply`).
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# One deploy at a time, in order; never cancel a running sync half-way.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  # Until the bootstrap role exists there is nothing to deploy to. Say so on every
+  # run (a visible warning), rather than failing every merge or skipping silently.
+  not-configured:
+    if: vars.AWS_DEPLOY_ROLE_ARN == '' || vars.TF_STATE_BUCKET == ''
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "::warning title=Deploy not configured::Set repository variables AWS_DEPLOY_ROLE_ARN and TF_STATE_BUCKET (docs/runbook.md). Nothing was deployed."
+
+  deploy:
+    if: vars.AWS_DEPLOY_ROLE_ARN != '' && vars.TF_STATE_BUCKET != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      id-token: write # OIDC token for AWS; the only extra permission in this repo
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+
+      # Build before touching AWS: a failing build never gets credentials.
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+
+      - uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          role-session-name: nityavani-deploy
+          role-duration-seconds: 1800
+          aws-region: us-east-1
+          mask-aws-account-id: true
+
+      # Read outputs from the state file with GetObject (the role cannot write state,
+      # and nothing is copied into settings where it could go stale). Values are masked:
+      # Actions logs on a public repo are public.
+      - name: Read stack outputs
+        id: stack
+        env:
+          STATE_BUCKET: ${{ vars.TF_STATE_BUCKET }}
+        run: |
+          set -euo pipefail
+          aws s3 cp "s3://${STATE_BUCKET}/nityavani/prod/terraform.tfstate" "$RUNNER_TEMP/state.json" --only-show-errors
+          get() { jq -er --arg k "$1" '.outputs[$k].value' "$RUNNER_TEMP/state.json"; }
+          bucket=$(get site_bucket); dist=$(get cloudfront_distribution_id); topic=$(get alarm_topic_arn)
+          rm -f "$RUNNER_TEMP/state.json"
+          echo "::add-mask::$bucket"; echo "::add-mask::$dist"; echo "::add-mask::$topic"
+          { echo "bucket=$bucket"; echo "dist=$dist"; echo "topic=$topic"; } >> "$GITHUB_OUTPUT"
+
+      # Cache-Control per object class:
+      #   assets/, fonts/  content-hashed or versioned: a year, immutable.
+      #   everything else  HTML, sw.js, data, manifest: revalidate every time, so a
+      #                    deploy is visible at once (the invalidation clears the edge).
+      # --delete last, after the new files are in place, so there is no moment where
+      # the live index.html points at assets that are already gone.
+      - name: Sync to S3
+        env:
+          BUCKET: ${{ steps.stack.outputs.bucket }}
+        run: |
+          set -euo pipefail
+          aws s3 sync dist/ "s3://${BUCKET}/" --only-show-errors --exclude '*' --include 'assets/*' --include 'fonts/*' --exclude '*.map' \
+            --cache-control 'public, max-age=31536000, immutable'
+          aws s3 sync dist/ "s3://${BUCKET}/" --only-show-errors --exclude 'assets/*' --exclude 'fonts/*' --exclude '*.map' \
+            --cache-control 'public, max-age=0, must-revalidate'
+          aws s3 sync dist/ "s3://${BUCKET}/" --only-show-errors --delete --exclude '*.map'
+
+      - name: Invalidate CloudFront
+        env:
+          DIST: ${{ steps.stack.outputs.dist }}
+        run: aws cloudfront create-invalidation --distribution-id "$DIST" --paths '/*' --query 'Invalidation.Id' --output text
+
+      # A10. Alarms are only useful if someone receives them. Subscriptions are made in
+      # the console (no email address in code or state), so nothing re-creates one that
+      # disappears. This fails the run, after the site is deployed, until the topic has
+      # at least one CONFIRMED subscription.
+      - name: Alarm topic has a confirmed subscriber
+        env:
+          TOPIC: ${{ steps.stack.outputs.topic }}
+        run: |
+          set -euo pipefail
+          confirmed=$(aws sns list-subscriptions-by-topic --topic-arn "$TOPIC" \
+            --query "length(Subscriptions[?SubscriptionArn!='PendingConfirmation' && SubscriptionArn!='Deleted'])" --output text)
+          if [ "$confirmed" -lt 1 ]; then
+            echo "::error title=No confirmed alarm subscription::The site deployed, but the alarm topic nityavani-prod-alarms has no confirmed subscription, so alarms reach nobody. AWS console > SNS > Topics > nityavani-prod-alarms > Create subscription > Email, then click the confirmation link in the email. See docs/runbook.md."
+            exit 1
+          fi
+          echo "alarm topic has $confirmed confirmed subscription(s)"
