@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation is based directly on the Awadhi text and transliteration. The glosses of "jai", "gosai" and "guru deva ki nai" are my own reading and should be checked. The app will also need a human translation to show alongside it.
+reading: hanuman-chalisa-37
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse comes near the end of the hymn, and it is a cry of praise followed by a simple
+  request. The word \"jai\", a shout of victory or praise, is said three times to Hanuman, who is
+  addressed as \"gosai\", a respectful title along the lines of lord or master. Then comes the
+  request: be kind to me, in the way a guru is. That comparison is the heart of the verse. A
+  teacher's kindness is not only about giving you things. It is patient, personal, and aimed at
+  helping you grow and find your way. So the verse asks for guidance as much as for favour. You
+  could read it as a reminder that the help worth asking for is often the kind that teaches you
+  something."
+licence: CC-BY-SA-4.0

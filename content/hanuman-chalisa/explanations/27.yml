@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied with this reading, so the explanation is based directly on the Awadhi text and the transliteration. A reviewer should check it against the translation the app will display. "tinake" is read here as referring to Rama (his tasks).
+reading: hanuman-chalisa-27
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse of the Hanuman Chalisa speaks to Hanuman about his relationship with Rama. The
+  first line places Rama above everyone and describes him with two words that do not usually go
+  together: tapasvī, someone who lives a life of austerity and self-discipline, and rājā, a king. He
+  is pictured as a ruler who holds the highest position and yet lives like a renunciate. The second
+  line turns to Hanuman: all the work of this great king was carried out by you. The verse honours
+  Rama as supreme, and in the same breath it honours Hanuman as the one who actually got his tasks
+  done. You might take from it a picture of greatness as simplicity joined with power, and of
+  devotion shown through service and action more than through words."
+licence: CC-BY-SA-4.0

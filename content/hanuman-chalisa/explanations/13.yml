@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests on my own reading of the Awadhi text and transliteration. Please check it against an approved translation before publishing. In particular, I left the "thousand-mouthed" one (sahasa badana) unnamed and described Shripati on
+reading: hanuman-chalisa-13
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: This verse continues a scene of praise addressed to Hanuman. The speaker within it is called
+  Shripati, "the Lord of Shri", a title for the divine Lord whom Hanuman serves. He tells Hanuman
+  that even a being with a thousand mouths sings of his fame, and after saying this he draws Hanuman
+  close and embraces him. The picture of a thousand mouths suggests that one voice would never be
+  enough to tell all of Hanuman's glory. What stands out, though, is the embrace. The praise does
+  not come from a distance or from above. It ends in a gesture of warmth, with the master holding
+  his servant to himself. You might read the verse as saying that devotion is answered with
+  affection and closeness, not only with honour.
+licence: CC-BY-SA-4.0

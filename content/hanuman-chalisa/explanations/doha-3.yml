@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests on my own reading of the Awadhi text rather than on a citable translation. Please check it against a translation before publishing, in particular the reading of "sura bhūpa" as "king among the gods" addressed to Hanuman.
+reading: hanuman-chalisa-doha-3
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This closing couplet ends the Hanuman Chalisa with a single, personal request. After forty
+  verses of praise, the poem turns into a prayer. Hanuman is addressed as the son of the Wind, as
+  the one who takes away troubles, and as the very form of good fortune and blessing. Then comes the
+  request itself: that he come and live in the heart of the person praying, and not alone, but
+  together with Rama, Lakshmana and Sita. He is also called a king among the gods. The image is
+  simple and close. The poem does not ask for wealth or victory here. It asks for a presence within,
+  as though the heart were a home being offered. Whatever your own tradition, you can read it as a
+  wish to carry what you most revere inside you."
+licence: CC-BY-SA-4.0

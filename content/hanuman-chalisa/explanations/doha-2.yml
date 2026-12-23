@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied with this reading, so the explanation is based directly on the Awadhi original and the transliteration. Please check it against an approved translation before publishing. In particular, 'tanu' literally means 'body', and I have read 'buddhihīna tanu' as the speaker 
+reading: hanuman-chalisa-doha-2
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This short verse comes just before the forty main verses of the Hanuman Chalisa, and it is a
+  prayer that starts from humility. The speaker admits to being short on understanding and, knowing
+  this, turns his mind to Hanuman, addressed here as the son of the Wind. He then asks for three
+  things: strength, good sense and knowledge. He also asks for two things to be taken away: his
+  troubles and his inner flaws. The order matters. The speaker does not claim to be worthy or wise
+  before asking for help; the request begins with an honest admission of limits. You might read it
+  as a way of preparing to recite the rest of the hymn, or more simply as a reminder that owning up
+  to what you lack can be the first step towards growing."
+licence: CC-BY-SA-4.0

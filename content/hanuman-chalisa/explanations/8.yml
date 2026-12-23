@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading (the translations array is empty), so the explanation is based directly on the Awadhi text and its transliteration and cannot be checked against a cited translation. The note on the two possible readings of 'manabasiya' is my own reading of the word
+reading: hanuman-chalisa-8
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse describes Hanuman through what he loves. He is called a rasiya, someone who truly
+  savours something, and what he savours is listening to the stories of his Lord's deeds. The second
+  line names Rama, Lakshmana (here in the form Lakhan) and Sita, and speaks of a dwelling in the
+  heart. The compact wording can be taken two ways: that these three live in Hanuman's heart, or
+  that Hanuman lives in theirs. Either way, the picture is of closeness that goes beyond duty.
+  Hanuman is praised elsewhere for strength and courage, but here the focus is on something quieter:
+  taking joy in listening, and keeping those you love at the centre of your mind. You might ask
+  yourself what you never tire of hearing about, and what that says about where your heart rests."
+licence: CC-BY-SA-4.0

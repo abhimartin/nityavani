@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests on my own reading of the Awadhi text rather than on a translation readers can check. Please verify it against an approved translation. The verse names neither Hanuman nor the Lord; I took Hanuman as the subject from the hym
+reading: hanuman-chalisa-19
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse from the Hanuman Chalisa recalls a single vivid moment. Holding the Lord's ring in
+  his mouth, Hanuman leapt across the ocean, and the verse adds that there is nothing surprising in
+  this. The picture is simple: a messenger carrying something precious that belongs to his master,
+  keeping it safe in the closest place he can, and then crossing a sea that seems impossible to
+  cross. The last words are the heart of the line. The verse does not explain why the leap is no
+  wonder, and leaves you to think about it. One natural way to read it is that someone who carries
+  the Lord's own token carries the Lord's strength with him, so the feat follows naturally. You
+  might also hear it as praise of Hanuman himself, for whom even this was not too much."
+licence: CC-BY-SA-4.0

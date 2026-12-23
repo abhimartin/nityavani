@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading (the translations array is empty), so the explanation rests on my own reading of the Awadhi text and transliteration rather than on a checkable translation. Please review closely. In particular, 'paratāpa' could be rendered as glory, majesty or powe
+reading: hanuman-chalisa-29
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse speaks directly to Hanuman, as the whole hymn does. It says that his glory, or
+  power, runs through all four ages (the word used is jug, the great spans into which time is
+  divided), so it is not limited to one era or one story. It then says this glory is well known and
+  is a light for the world. The picture is of a greatness that does not fade with time and that
+  brightens things for everyone, like a lamp in a dark room. For a reader, the point may be simple:
+  the singer is saying that what they turn to in Hanuman is as present now as it ever was. Whether
+  you take that as devotion or as poetry, the verse is about a goodness that lasts and is seen by
+  all."
+licence: CC-BY-SA-4.0

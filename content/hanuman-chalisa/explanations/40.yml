@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests on my own reading of the Awadhi verse and has no translation to be checked against. Please review closely, and note the app will have no human translation to show alongside it. The verse is also ambiguous about who 'nātha' 
+reading: hanuman-chalisa-40
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This is the closing verse of the hymn, and here the poet steps forward and signs his name.
+  Tulsidas describes himself as a servant of Hari, of God, for all time. Then he makes one simple
+  request: he asks the Lord to come and make a home in his heart. After forty verses of praise, he
+  does not ask for wealth, success or protection. He asks only for closeness, that the one he has
+  been praising will stay with him inwardly. The verse does not spell out exactly who is being
+  addressed as Lord. Since the whole hymn is spoken to Hanuman, you can read it as a request to him,
+  or as a prayer to Hari, whom the poet has just named. Either way, the hymn ends as a personal wish
+  that the reader is invited to share."
+licence: CC-BY-SA-4.0

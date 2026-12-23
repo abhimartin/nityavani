@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests on the Awadhi original and the transliteration alone. The glosses of siddhi, nidhi and Janaki as Sita, and the reading that Hanuman is the one addressed, are mine and cannot be checked against a cited translation. Please re
+reading: hanuman-chalisa-31
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse of the Hanuman Chalisa speaks to Hanuman as a giver. It says he can bestow the
+  eight siddhis and the nine nidhis, and that this ability came to him as a boon from Mother Janaki,
+  a name for Sita. Siddhi is a word for spiritual attainments or powers, and nidhi means treasures,
+  so together they stand for every kind of spiritual and worldly wealth. The verse does not list
+  them, and the point is not the list itself. Notice that the verse calls Hanuman a giver rather
+  than an owner: what he has received is his to pass on to others. Notice too that this capacity is
+  described as a blessing granted to him, not something he claimed for himself. You might read it as
+  a picture of how devoted service is answered with the power to help others."
+licence: CC-BY-SA-4.0

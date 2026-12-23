@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied with this reading, so the explanation is based on my own reading of the Awadhi verse rather than on a translation readers can check. A reviewer should confirm the meaning and add a translation before publishing.
+reading: hanuman-chalisa-16
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse speaks directly to Hanuman and recalls one of his good deeds. It says he did a
+  great kindness to Sugriva: he brought Sugriva together with Rama, and through that meeting Sugriva
+  came to hold a king's position. Notice what kind of help is being praised. Hanuman is not
+  described here as winning a throne by his own strength. He is remembered for making an
+  introduction, for connecting someone in need with the one who could help him. The verse suggests
+  that bringing people together can itself be a great act of service, and that its effects can be
+  far larger than the act seems. For many readers it is also a picture of Hanuman as a go-between,
+  the one who leads others to Rama."
+licence: CC-BY-SA-4.0

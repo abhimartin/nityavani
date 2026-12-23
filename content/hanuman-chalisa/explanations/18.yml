@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied with this reading, so the explanation is based on my own reading of the Awadhi text and transliteration and cannot be checked against a cited translation. Please verify the meaning, especially the distance phrase 'juga sahastra jojana', which I described only loosel
+reading: hanuman-chalisa-18
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse from the Hanuman Chalisa recalls one of Hanuman's most startling feats. It speaks
+  of the sun (bhanu) as lying an enormous distance away, a distance counted in thousands of yojanas,
+  an old measure of length, multiplied across ages. Yet the verse says Hanuman reached it and
+  swallowed it, taking it for a sweet fruit (madhura phala). The picture depends on contrast:
+  something impossibly far, huge and blazing is treated as lightly as fruit plucked from a tree.
+  Some readers may take this as a literal wonder and others as a poetic way of describing strength
+  and fearlessness beyond ordinary limits. Either way, the verse invites you to see Hanuman as one
+  for whom even the greatest distance or obstacle is small."
+licence: CC-BY-SA-4.0

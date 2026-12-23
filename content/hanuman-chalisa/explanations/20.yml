@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading (the translations list is empty). The explanation rests on my own reading of the Awadhi text and transliteration, not on a citable translation, so readers cannot check it against a source. Please review closely and consider adding a public-domain tr
+reading: hanuman-chalisa-20
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: This verse is addressed directly to Hanuman, and its two lines are built as a matching pair.
+  The first speaks of the hard tasks of the world, however many there may be; the word used,
+  durgama, suggests something difficult to get through. The second answers with its opposite,
+  sugama, easy to pass, and links that ease to Hanuman's grace or favour. The idea is that whatever
+  seems out of reach becomes manageable with his kindness. You might notice the verse does not say
+  difficulties vanish or that effort is unnecessary. It says the same tasks become easy. For someone
+  reciting it, this can be a way of facing a daunting job with less fear, trusting they are not
+  facing it alone.
+licence: CC-BY-SA-4.0

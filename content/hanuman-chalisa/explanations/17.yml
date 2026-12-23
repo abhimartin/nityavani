@@ -1,0 +1,16 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied with this reading, so the explanation is based directly on the Awadhi text and transliteration. Please check it against an approved translation before publishing, especially the reading of "mantra" as counsel or advice.
+reading: hanuman-chalisa-17
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse is addressed to Hanuman and recalls one example of his influence. It names
+  Vibhishana and says that he accepted Hanuman's \"mantra\", a word that here carries the sense of
+  counsel or guidance. It then gives the result: he became the lord of Lanka, and the verse adds
+  that the whole world knows this. The thought is simple. Someone listened to Hanuman's advice, took
+  it to heart, and their life changed in a way everyone could see. You might read it as praise of
+  Hanuman as a wise guide as well as a figure of strength. You might also take it as a reflection on
+  how much can depend on being willing to hear good advice and act on it."
+licence: CC-BY-SA-4.0

@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests on my own reading of the Awadhi text and transliteration rather than a citable translation. Please check it against a human translation before publishing, and add one for the app to display.
+reading: hanuman-chalisa-22
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse of the Hanuman Chalisa speaks directly to Hanuman, and it makes two linked points.
+  The first line says that those who take shelter with him find every kind of happiness. The second
+  calls him a protector and asks, in effect, who or what there is left to fear when he is the one
+  keeping watch. The feeling is of someone who has stopped trying to guard themselves on all sides
+  and has handed that worry over. Notice that the verse pairs joy with safety: it suggests that
+  being free of fear is part of what makes happiness possible. Whether you read it as devotion or
+  simply as poetry, it describes a familiar human experience, the relief of trusting something
+  stronger than yourself."
+licence: CC-BY-SA-4.0

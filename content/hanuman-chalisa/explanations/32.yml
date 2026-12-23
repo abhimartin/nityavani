@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading (the translations array is empty), so the explanation is based directly on the Awadhi text and transliteration. Reviewer should check my reading of "rasāyana" (elixir/tonic) and of "sadā raho" (statement vs. wish), and confirm that a human translati
+reading: hanuman-chalisa-32
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse speaks directly to Hanuman and says two things about him. First, he holds the
+  \"rasayana\" of Ram. A rasayana is an elixir or restorative tonic, so the picture is of Hanuman
+  carrying something healing and life-giving that is bound up with Ram. The verse does not spell out
+  what that is. It can be read as devotion to Ram, as Ram's name, or simply as closeness to him.
+  Second, Hanuman is always the servant of Raghupati, which is another name for Ram, meaning lord of
+  the Raghu family. The wording can be taken as a statement that he remains so forever, or as a wish
+  that he always will. Put together, the two lines suggest that Hanuman's great treasure and his
+  humble service belong together: what he has, he has because he serves."
+licence: CC-BY-SA-4.0

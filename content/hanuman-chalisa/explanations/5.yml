@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests directly on my reading of the Awadhi text and transliteration, and readers will have no translation to check it against. Please verify the sense of 'vajra' (I glossed it as a thunderbolt-like weapon), the gloss of the munja
+reading: hanuman-chalisa-5
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse paints a picture of Hanuman, the figure the whole hymn praises. It names two
+  things in his hand: a vajra, a word for a thunderbolt-like weapon that suggests unbreakable
+  strength, and a flag or banner. Then it turns to his shoulder, where he wears a sacred thread made
+  of munja, a kind of grass. The verbs describe these things as shining on him and adorning him, so
+  the mood is one of admiration. Put together, the image has two sides. The weapon and the banner
+  suggest power and victory, while the simple grass thread suggests discipline and a plain, devoted
+  life. You might read the verse as an invitation to hold both in mind at once: great strength,
+  carried by someone who lives humbly."
+licence: CC-BY-SA-4.0

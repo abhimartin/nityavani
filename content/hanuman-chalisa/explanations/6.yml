@@ -1,0 +1,16 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading (the translations array is empty), so the explanation rests on my own reading of the Awadhi text and transliteration. Please check it against a translation before publishing. In particular, 'suvana' in the first line can be taken as 'son' of Shankar
+reading: hanuman-chalisa-6
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse praises Hanuman by naming where he comes from and how the world responds to him.
+  The first line links him to two figures: Shankara, a name of Shiva, and Kesari, who is named as
+  his father. So in a single breath he is tied to both a divine source and a family. How exactly the
+  connection to Shiva is understood varies among readers, and the verse itself does not spell it
+  out. The second line turns to his qualities: a great radiance and a commanding power, so great
+  that the whole world bows to him. If you are reading the Chalisa in order, notice that the poem is
+  still introducing Hanuman here, telling you who he is before it tells you what he did."
+licence: CC-BY-SA-4.0
