@@ -5,10 +5,14 @@ ref: "13.23"
 order: 512
 original:
   source: besant-1922-sanskrit
-  text: परमात्मेति चाप्युक्तो देहेऽस्मिन्पुरुषः परः ॥ २३ ॥
+  text: |-
+    उपद्रष्टाऽनुमन्ता च भर्ता भोक्ता महेश्वरः ।
+    परमात्मेति चाप्युक्तो देहेऽस्मिन्पुरुषः परः ॥ २३ ॥
 transliteration:
   source: generated-iast
-  text: paramātmeti cāpyukto dehe'sminpuruṣaḥ paraḥ || 23 ||
+  text: |-
+    upadraṣṭā'numantā ca bhartā bhoktā maheśvaraḥ |
+    paramātmeti cāpyukto dehe'sminpuruṣaḥ paraḥ || 23 ||
 translations:
   - source: besant-1922
     text: Supervisor and permitter, supporter, enjoyer, the great Lord, and also the supreme Self; thus is styled in this body the supreme Spirit.

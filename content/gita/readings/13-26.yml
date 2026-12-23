@@ -5,10 +5,14 @@ ref: "13.26"
 order: 515
 original:
   source: besant-1922-sanskrit
-  text: तेऽपि चातितरन्त्येव मृत्युं श्रुतिपरायणाः ॥ २६ ॥
+  text: |-
+    अन्ये त्वेवमजानन्तः श्रुत्वाऽन्येभ्य उपासते ।
+    तेऽपि चातितरन्त्येव मृत्युं श्रुतिपरायणाः ॥ २६ ॥
 transliteration:
   source: generated-iast
-  text: te'pi cātitarantyeva mṛtyuṃ śrutiparāyaṇāḥ || 26 ||
+  text: |-
+    anye tvevamajānantaḥ śrutvā'nyebhya upāsate |
+    te'pi cātitarantyeva mṛtyuṃ śrutiparāyaṇāḥ || 26 ||
 translations:
   - source: besant-1922
     text: Others also, ignorant of this, having heard of it from others, worship; and these also cross beyond death, adhering to what they had heard.

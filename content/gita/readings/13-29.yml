@@ -5,10 +5,14 @@ ref: "13.29"
 order: 518
 original:
   source: besant-1922-sanskrit
-  text: न हिनस्त्यात्मनाऽऽत्मानं ततो याति परां गतिम् ॥ २९ ॥
+  text: |-
+    समं पश्यन्हि सर्वत्र समवस्थितमीश्वरम् ।
+    न हिनस्त्यात्मनाऽऽत्मानं ततो याति परां गतिम् ॥ २९ ॥
 transliteration:
   source: generated-iast
-  text: na hinastyātmanā''tmānaṃ tato yāti parāṃ gatim || 29 ||
+  text: |-
+    samaṃ paśyanhi sarvatra samavasthitamīśvaram |
+    na hinastyātmanā''tmānaṃ tato yāti parāṃ gatim || 29 ||
 translations:
   - source: besant-1922
     text: Seeing indeed everywhere the same Lord equally dwelling, he doth not destroy the Self, and thus treads the highest Path.

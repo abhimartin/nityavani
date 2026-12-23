@@ -5,10 +5,14 @@ ref: "13.15"
 order: 504
 original:
   source: besant-1922-sanskrit
-  text: असक्तं सर्वभृच्चैव निर्गुणं गुणभोक्तृ च ॥ १५ ॥
+  text: |-
+    सर्वेन्द्रियगुणाभासं सर्वेन्द्रियविवर्जितम् ।
+    असक्तं सर्वभृच्चैव निर्गुणं गुणभोक्तृ च ॥ १५ ॥
 transliteration:
   source: generated-iast
-  text: asaktaṃ sarvabhṛccaiva nirguṇaṃ guṇabhoktṛ ca || 15 ||
+  text: |-
+    sarvendriyaguṇābhāsaṃ sarvendriyavivarjitam |
+    asaktaṃ sarvabhṛccaiva nirguṇaṃ guṇabhoktṛ ca || 15 ||
 translations:
   - source: besant-1922
     text: Shining with all sense-faculties without any senses; unattached supporting everything and free from qualities enjoying qualities;

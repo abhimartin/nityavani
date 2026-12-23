@@ -5,10 +5,14 @@ ref: "13.30"
 order: 519
 original:
   source: besant-1922-sanskrit
-  text: यः पश्यति तथाऽऽत्मानमकर्तारं स पश्यति ॥ ३० ॥
+  text: |-
+    प्रकृत्यैव च कर्माणि क्रियमाणानि सर्वशः ।
+    यः पश्यति तथाऽऽत्मानमकर्तारं स पश्यति ॥ ३० ॥
 transliteration:
   source: generated-iast
-  text: yaḥ paśyati tathā''tmānamakartāraṃ sa paśyati || 30 ||
+  text: |-
+    prakṛtyaiva ca karmāṇi kriyamāṇāni sarvaśaḥ |
+    yaḥ paśyati tathā''tmānamakartāraṃ sa paśyati || 30 ||
 translations:
   - source: besant-1922
     text: He who seeth that Matter verily performeth all actions, and that the Self is actionless, he seeth.

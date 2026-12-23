@@ -5,10 +5,14 @@ ref: "13.33"
 order: 522
 original:
   source: besant-1922-sanskrit
-  text: सर्वत्रावस्थितो देहे तथाऽऽमा नोपलिप्यते ॥ ३३ ॥
+  text: |-
+    यथा सर्वगतं सौक्ष्म्यादाकाशं नोपलिप्यते ।
+    सर्वत्रावस्थितो देहे तथाऽऽमा नोपलिप्यते ॥ ३३ ॥
 transliteration:
   source: generated-iast
-  text: sarvatrāvasthito dehe tathā''mā nopalipyate || 33 ||
+  text: |-
+    yathā sarvagataṃ saukṣmyādākāśaṃ nopalipyate |
+    sarvatrāvasthito dehe tathā''mā nopalipyate || 33 ||
 translations:
   - source: besant-1922
     text: As the omnipresent ether is not affected, by reason of its subtlety, so seated everywhere in the body the Self is not affected.

@@ -5,10 +5,14 @@ ref: "13.32"
 order: 521
 original:
   source: besant-1922-sanskrit
-  text: शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते ॥ ३२ ॥
+  text: |-
+    अनादित्वान्निर्गुणत्वात्परमात्माऽयमव्ययः ।
+    शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते ॥ ३२ ॥
 transliteration:
   source: generated-iast
-  text: śarīrastho'pi kaunteya na karoti na lipyate || 32 ||
+  text: |-
+    anāditvānnirguṇatvātparamātmā'yamavyayaḥ |
+    śarīrastho'pi kaunteya na karoti na lipyate || 32 ||
 translations:
   - source: besant-1922
     text: Being beginningless and without qualities, the imperishable supreme Self, though seated in the body, O Kaunteya, worketh not nor is affected.

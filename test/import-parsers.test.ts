@@ -54,6 +54,18 @@ describe('Besant 4th edition (en.wikisource)', () => {
   it('reads Devanagari numerals', () => {
     expect(devaToInt('४७')).toBe(47);
   });
+
+  // Discourse 13 on Wikisource (only that one) marks a verse up as a loose first line,
+  // a paragraphbreak div, then the second line in a <p>. Reading only the <p>s dropped
+  // the first half of 33 of its 35 verses, unnoticed until the drafting model flagged it.
+  it('keeps a loose first line that sits outside the <p> (Discourse 13 markup)', () => {
+    const [v] = parseBesantDiscourse(`<div class="prp-pages-output">
+<div class="wst-lang" lang="sa" dir="ltr"> अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम् ।<div class="paragraphbreak" style="margin-top:0.5em"></div> <p>एतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा ॥ १२ ॥ </p> </div>
+<p>Constancy in the wisdom of the Self. <span class="wst-floatright">(12)</span></p>
+</div>`);
+    expect(v!.sanskrit).toBe('अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम् ।\nएतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा ॥ १२ ॥');
+    expect(v!.uncertain).toBeUndefined();
+  });
 });
 
 describe('Bharati Tamil Gita (ta.wikisource)', () => {

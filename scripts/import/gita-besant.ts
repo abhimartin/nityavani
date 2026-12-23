@@ -50,9 +50,7 @@ function tokens(root: Element): Tok[] {
     const cls = el.getAttribute('class') ?? '';
     if (el.tagName === 'STYLE' || el.tagName === 'LINK' || el.tagName === 'SUP' || /\bpagenum\b|ws-noexport|mw-editsection/.test(cls)) return;
     if (el.getAttribute('lang') === 'sa' && /[ऀ-ॿ]/.test(el.textContent ?? '')) {
-      const paras = [...el.querySelectorAll('p')];
-      const raw = paras.length ? paras.map((p) => textOf(p)) : [textOf(el)];
-      out.push({ t: 'sa', lines: raw.flatMap((l) => l.split('\n')).map(squash).filter(Boolean) });
+      out.push({ t: 'sa', lines: saLines(el).flatMap((l) => l.split('\n')).map(squash).filter(Boolean) });
       return;
     }
     if (/\bwst-floatright\b/.test(cls)) {
@@ -71,6 +69,43 @@ function tokens(root: Element): Tok[] {
   };
   walk(root);
   return out;
+}
+
+/**
+ * The printed lines of a Sanskrit block, in document order. Most discourses wrap every
+ * line in a <p>, but Discourse 13 leaves the first line as loose text before a
+ * paragraphbreak div and wraps only the second. Reading only the <p>s silently dropped
+ * that first half from 33 verses; so each <p> and each run of loose text is a line, and
+ * footnotes and page anchors are skipped as in `textOf`.
+ */
+function saLines(el: Element): string[] {
+  const lines: string[] = [];
+  let loose = '';
+  const flush = () => {
+    if (loose.trim()) lines.push(loose);
+    loose = '';
+  };
+  const walk = (node: Node): void => {
+    if (node.nodeType === 3) {
+      loose += node.textContent ?? '';
+      return;
+    }
+    if (node.nodeType !== 1) return;
+    const child = node as Element;
+    const cls = child.getAttribute('class') ?? '';
+    if (/^(SUP|STYLE|LINK)$/.test(child.tagName) || /\bpagenum\b|ws-noexport/.test(cls)) return;
+    if (child.tagName === 'P') {
+      flush();
+      lines.push(textOf(child));
+      return;
+    }
+    if (/^(DIV|BR)$/.test(child.tagName)) flush();
+    for (const c of [...child.childNodes]) walk(c);
+    if (/^(DIV|BR)$/.test(child.tagName)) flush();
+  };
+  for (const c of [...el.childNodes]) walk(c);
+  flush();
+  return lines;
 }
 
 /** Text of an element without footnotes or page anchors. */

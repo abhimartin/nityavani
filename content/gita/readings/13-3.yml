@@ -5,10 +5,14 @@ ref: "13.3"
 order: 492
 original:
   source: besant-1922-sanskrit
-  text: क्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत्तज्ज्ञानं मतं मम ॥ ३ ॥
+  text: |-
+    क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु भारत ।
+    क्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत्तज्ज्ञानं मतं मम ॥ ३ ॥
 transliteration:
   source: generated-iast
-  text: kṣetrakṣetrajñayorjñānaṃ yattajjñānaṃ mataṃ mama || 3 ||
+  text: |-
+    kṣetrajñaṃ cāpi māṃ viddhi sarvakṣetreṣu bhārata |
+    kṣetrakṣetrajñayorjñānaṃ yattajjñānaṃ mataṃ mama || 3 ||
 translations:
   - source: besant-1922
     text: Understand Me as the Knower of the Field in all Fields, O Bhârata. Wisdom as to the Field and the Knower of the Field, that in My opinion is the wisdom.

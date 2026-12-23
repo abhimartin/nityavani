@@ -5,10 +5,14 @@ ref: "13.19"
 order: 508
 original:
   source: besant-1922-sanskrit
-  text: मद्भक्त एतद्विज्ञाय मद्भावायोपपद्यते ॥ १९ ॥
+  text: |-
+    इति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तं समासतः ।
+    मद्भक्त एतद्विज्ञाय मद्भावायोपपद्यते ॥ १९ ॥
 transliteration:
   source: generated-iast
-  text: madbhakta etadvijñāya madbhāvāyopapadyate || 19 ||
+  text: |-
+    iti kṣetraṃ tathā jñānaṃ jñeyaṃ coktaṃ samāsataḥ |
+    madbhakta etadvijñāya madbhāvāyopapadyate || 19 ||
 translations:
   - source: besant-1922
     text: Thus the Field, Wisdom and the Object of Wisdom, have been briefly told. My devotee, thus knowing, enters into My Being.

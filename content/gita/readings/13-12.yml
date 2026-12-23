@@ -5,10 +5,14 @@ ref: "13.12"
 order: 501
 original:
   source: besant-1922-sanskrit
-  text: एतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा ॥ १२ ॥
+  text: |-
+    अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम् ।
+    एतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा ॥ १२ ॥
 transliteration:
   source: generated-iast
-  text: etajjñānamiti proktamajñānaṃ yadato'nyathā || 12 ||
+  text: |-
+    adhyātmajñānanityatvaṃ tattvajñānārthadarśanam |
+    etajjñānamiti proktamajñānaṃ yadato'nyathā || 12 ||
 translations:
   - source: besant-1922
     text: Constancy in the wisdom of the Self, understanding of the object of essential wisdom; that is declared to be the Wisdom; all against it is ignorance.

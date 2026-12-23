@@ -5,10 +5,14 @@ ref: "13.8"
 order: 497
 original:
   source: besant-1922-sanskrit
-  text: आचार्योपासनं शौचं स्थैर्यमात्मविनिग्रहः ॥ ८ ॥
+  text: |-
+    अमानित्वमदम्भित्वमहिंसा क्षान्तिरार्जवम् ।
+    आचार्योपासनं शौचं स्थैर्यमात्मविनिग्रहः ॥ ८ ॥
 transliteration:
   source: generated-iast
-  text: ācāryopāsanaṃ śaucaṃ sthairyamātmavinigrahaḥ || 8 ||
+  text: |-
+    amānitvamadambhitvamahiṃsā kṣāntirārjavam |
+    ācāryopāsanaṃ śaucaṃ sthairyamātmavinigrahaḥ || 8 ||
 translations:
   - source: besant-1922
     text: Humility, unpretentiousness, harmlessness, forgiveness, rectitude, service of the teacher, purity, steadfastness, self-control.

@@ -5,10 +5,14 @@ ref: "13.17"
 order: 506
 original:
   source: besant-1922-sanskrit
-  text: भूतभर्तृ च तज्ज्ञेयं ग्रसिष्णु प्रभविष्णु च ॥ १७ ॥
+  text: |-
+    अविभक्तं च भूतेषु विभक्तमिव च स्थितम् ।
+    भूतभर्तृ च तज्ज्ञेयं ग्रसिष्णु प्रभविष्णु च ॥ १७ ॥
 transliteration:
   source: generated-iast
-  text: bhūtabhartṛ ca tajjñeyaṃ grasiṣṇu prabhaviṣṇu ca || 17 ||
+  text: |-
+    avibhaktaṃ ca bhūteṣu vibhaktamiva ca sthitam |
+    bhūtabhartṛ ca tajjñeyaṃ grasiṣṇu prabhaviṣṇu ca || 17 ||
 translations:
   - source: besant-1922
     text: Not divided amid beings, and yet seated distributively; that is to be known as the supporter of beings; He devours and He generates.

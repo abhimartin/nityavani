@@ -5,10 +5,14 @@ ref: "13.22"
 order: 511
 original:
   source: besant-1922-sanskrit
-  text: कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु ॥ २२ ॥
+  text: |-
+    पुरुषः प्रकृतिस्थो हि भुङ्‌क्ते प्रकृतिजान्गुणान् ।
+    कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु ॥ २२ ॥
 transliteration:
   source: generated-iast
-  text: kāraṇaṃ guṇasaṅgo'sya sadasadyonijanmasu || 22 ||
+  text: |-
+    puruṣaḥ prakṛtistho hi bhuṅkte prakṛtijānguṇān |
+    kāraṇaṃ guṇasaṅgo'sya sadasadyonijanmasu || 22 ||
 translations:
   - source: besant-1922
     text: Spirit seated in Matter useth the qualities born of Matter; attachment to the qualities is the cause of his births in good and evil wombs.
