@@ -1,0 +1,27 @@
+id: gita-3-3
+track: gita
+slug: 3-3
+ref: "3.3"
+order: 122
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    लोकेऽस्मिन्द्विविधा निष्ठा पुरा प्रोक्ता मयाऽनघ ।
+    ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिनाम् ॥ ३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    loke'smindvividhā niṣṭhā purā proktā mayā'nagha |
+    jñānayogena sāṅkhyānāṃ karmayogena yoginām || 3 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      In this world there is a twofold path, as I before said, O sinless one: that of yoga by knowledge, of the Sâñkhyas; and that of yoga by action, of the Yogis.
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீபகவான் சொல்லுகிறான்:
+      பாபமொன்றுமில்லாத அர்ஜுனா, இவ்வுலகத்தில் இரண்டுவித நிஷ்டை முன்னர் என்னால் கூறப்பட்டது, ஸாங்கியர்களின் ஞானயோகத்தால் எய்துவது, யோகிகளின் கர்ம யோகத்தால் எய்துவது என.
+  - source: gita-press-hindi

@@ -1,0 +1,21 @@
+id: gita-2-66
+track: gita
+slug: 2-66
+ref: "2.66"
+order: 113
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना ।
+    न चाभावयतः शान्तिरशान्तस्य कुतः सुखम् ॥ ६६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    nāsti buddhirayuktasya na cāyuktasya bhāvanā |
+    na cābhāvayataḥ śāntiraśāntasya kutaḥ sukham || 66 ||
+translations:
+  - source: besant-1922
+    text: There is no Pure Reason for the non-harmonised, nor for the non-harmonised is there concentration; for him without concentration there is no peace, and for the unpeaceful how can there be happiness?
+  - source: bharati-tamil-gita
+    text: யோகமில்லாதவனுக்குப் புத்தியில்லை. யோகமில்லாதவனுக்கு மனோ பாவனையில்லை. மனோ பாவனையில்லாதவனுக்குச் சாந்தியில்லை. சாந்தியில்லாதவனுக்கு இன்பமேது?
+  - source: gita-press-hindi

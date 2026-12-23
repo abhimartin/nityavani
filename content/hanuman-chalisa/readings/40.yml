@@ -1,0 +1,16 @@
+id: hanuman-chalisa-40
+track: hanuman-chalisa
+slug: "40"
+ref: Chaupai 40
+order: 42
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    तुलसीदास सदा हरि चेरा ।
+    कीजै नाथ हृदय मँह डेरा ॥४०॥
+transliteration:
+  source: generated-iast
+  text: |-
+    tulasīdāsa sadā hari cerā |
+    kījai nātha hṛdaya mam̐ha ḍerā ||40||
+translations: []

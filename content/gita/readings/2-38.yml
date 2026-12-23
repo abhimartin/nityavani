@@ -1,0 +1,21 @@
+id: gita-2-38
+track: gita
+slug: 2-38
+ref: "2.38"
+order: 85
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ ।
+    ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥ ३८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sukhaduḥkhe same kṛtvā lābhālābhau jayājayau |
+    tato yuddhāya yujyasva naivaṃ pāpamavāpsyasi || 38 ||
+translations:
+  - source: besant-1922
+    text: Taking as equal pleasure and pain, gain and loss, victory and defeat, gird thee for the battle; thus thou shalt not incur sin.
+  - source: bharati-tamil-gita
+    text: இன்பம், துன்பம், இழவு, பேறு, வெற்றி, தோல்வி இவற்றை நிகரெனக்கொண்டு, நீ போர்க்கொருப்படுக. இவ்வண்ணம் புரிந்தால் பாவமெய்தாய்.
+  - source: gita-press-hindi

@@ -1,0 +1,16 @@
+id: thirukkural-103
+track: thirukkural
+slug: "103"
+ref: Kural 103
+order: 103
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    பயன்தூக்கார் செய்த உதவி நயன்தூக்கின்
+    நன்மை கடலின் பெரிது.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Kindness shown by those who weigh not what the return may be:
+      When you ponder right its merit, 'Tis vaster than the sea.
+      If we weigh the excellence of a benefit which is conferred without weighing the return, it is larger than the sea.

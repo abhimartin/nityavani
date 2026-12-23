@@ -1,0 +1,16 @@
+id: hanuman-chalisa-15
+track: hanuman-chalisa
+slug: "15"
+ref: Chaupai 15
+order: 17
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    जम कुबेर दिगपाल जहाँ ते ।
+    कवि कोविद कहि सके कहाँ ते ॥१५॥
+transliteration:
+  source: generated-iast
+  text: |-
+    jama kubera digapāla jahām̐ te |
+    kavi kovida kahi sake kahām̐ te ||15||
+translations: []

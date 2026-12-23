@@ -1,0 +1,21 @@
+id: gita-1-9
+track: gita
+slug: 1-9
+ref: "1.9"
+order: 9
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः ।
+    नानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः ॥ ९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    anye ca bahavaḥ śūrā madarthe tyaktajīvitāḥ |
+    nānāśastrapraharaṇāḥ sarve yuddhaviśāradāḥ || 9 ||
+translations:
+  - source: besant-1922
+    text: And many others, heroes, for my sake renouncing their lives, with divers weapons and missiles, and all well-skilled in war.
+  - source: bharati-tamil-gita
+    text: இன்னும் வேறு பல சூரர்; என் பொருட்டு வாழ்க்கையை துறந்தோர்; பலவிதமான ஆயுதங்களும் அம்புகளுமுடையோர்; எல்லோருமே போரில் நிபுணர்.
+  - source: gita-press-hindi

@@ -1,0 +1,21 @@
+id: gita-5-7
+track: gita
+slug: 5-7
+ref: "5.7"
+order: 211
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    योगयुक्तो विशुद्धात्मा विजितात्मा जितेन्द्रियः ।
+    सर्वभूतात्मभूतात्मा कुर्वन्नपि न लिप्यते ॥ ७ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yogayukto viśuddhātmā vijitātmā jitendriyaḥ |
+    sarvabhūtātmabhūtātmā kurvannapi na lipyate || 7 ||
+translations:
+  - source: besant-1922
+    text: He who is harmonised by yoga, the self purified, Self-ruled, the senses subdued, whose Self is the Self of all beings, although acting he is not affected.
+  - source: bharati-tamil-gita
+    text: யோகத்திலே மருவித் தூய்மை யுற்றோன், தன்னை தான் வென்றோன். இந்திரியங்களின் மீது வெற்றி கொண்டோன், எல்லா உயிர்களுந்தானேயானவன், அவன் தொழில் கொண்டிருப்பினும், அதில் ஒட்டுவதில்லை.
+  - source: gita-press-hindi

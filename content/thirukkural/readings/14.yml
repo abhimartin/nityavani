@@ -1,0 +1,16 @@
+id: thirukkural-14
+track: thirukkural
+slug: "14"
+ref: Kural 14
+order: 14
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    ஏரின் உழாஅர் உழவர் புயல்என்னும்
+    வாரி வளங்குன்றிக் கால்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If clouds their wealth of waters fail on earth to pour,
+      The ploughers plough with oxen's sturdy team no more.
+      If the abundance of wealth imparting rain diminish, the labour of the plough must cease.

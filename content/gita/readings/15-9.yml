@@ -1,0 +1,21 @@
+id: gita-15-9
+track: gita
+slug: 15-9
+ref: "15.9"
+order: 560
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रोत्रं चक्षुः स्पर्शनं च रसनं घ्राणमेव च ।
+    अधिष्ठाय मनश्चायं विषयानुपसेवते ॥ ९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrotraṃ cakṣuḥ sparśanaṃ ca rasanaṃ ghrāṇameva ca |
+    adhiṣṭhāya manaścāyaṃ viṣayānupasevate || 9 ||
+translations:
+  - source: besant-1922
+    text: Enshrined in the ear, the eye, the touch, the taste and the smell, and in the mind also, He enjoyeth the objects of the senses
+  - source: bharati-tamil-gita
+    text: கேட்டல், காண்டல், தீண்டுதல், சுவை, மோப்பு, மனம் -- இவற்றில் நிலைகொண்டு ஜீவன் விஷயங்களைத் தொடர்ந்து நடக்கிறான்.
+  - source: gita-press-hindi

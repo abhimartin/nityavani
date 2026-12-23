@@ -1,0 +1,21 @@
+id: gita-10-8
+track: gita
+slug: 10-8
+ref: "10.8"
+order: 380
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते ।
+    इति मत्वा भजन्ते मां बुधा भावसमन्विताः ॥ ८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    ahaṃ sarvasya prabhavo mattaḥ sarvaṃ pravartate |
+    iti matvā bhajante māṃ budhā bhāvasamanvitāḥ || 8 ||
+translations:
+  - source: besant-1922
+    text: I am the Generator of all; all evolves from Me; understanding thus, the wise adore Me in rapt emotion.
+  - source: bharati-tamil-gita
+    text: நான் அனைத்திற்கும் தொடக்கம். என்னிடமிருந்தே எல்லாம் இயலும். இங்ஙன முணர்ந்த புலவர் என்னை அன்புடன் தொழுவார்.
+  - source: gita-press-hindi

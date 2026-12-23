@@ -1,0 +1,21 @@
+id: gita-2-39
+track: gita
+slug: 2-39
+ref: "2.39"
+order: 86
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    एषा तेऽभिहिता साङ्ख्ये बुद्धिर्योगे त्विमां शृणु ।
+    बुद्ध्या युक्तो यया पार्थ कर्मबन्धं प्रहास्यसि ॥ ३९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    eṣā te'bhihitā sāṅkhye buddhiryoge tvimāṃ śṛṇu |
+    buddhyā yukto yayā pārtha karmabandhaṃ prahāsyasi || 39 ||
+translations:
+  - source: besant-1922
+    text: This teaching set forth to thee is in accordance with the Sâñkhya; hear it now according to the Yoga, imbued with which teaching, O Pârtha, thou shalt cast away the bonds of action.
+  - source: bharati-tamil-gita
+    text: இங்ஙனம் உனக்கு ஸாங்கிய வழிப்படி புத்தி சொன்னேன். இனி யோக வழியால் சொல்லுகிறேன்; கேள். இந்தப் புத்தி கொண்டவன் கர்மத் தளைகளைச் சிதறி விடுவான்.
+  - source: gita-press-hindi

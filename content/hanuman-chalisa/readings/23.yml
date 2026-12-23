@@ -1,0 +1,16 @@
+id: hanuman-chalisa-23
+track: hanuman-chalisa
+slug: "23"
+ref: Chaupai 23
+order: 25
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    आपन तेज सम्हारो आपै ।
+    तीनहूं लोक हाँक ते काँपै ॥२३॥
+transliteration:
+  source: generated-iast
+  text: |-
+    āpana teja samhāro āpai |
+    tīnahūṃ loka hām̐ka te kām̐pai ||23||
+translations: []

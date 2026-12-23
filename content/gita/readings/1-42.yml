@@ -1,0 +1,21 @@
+id: gita-1-42
+track: gita
+slug: 1-42
+ref: "1.42"
+order: 42
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    सङ्करो नरकायैव कुलघ्नानां कुलस्य च ।
+    पतन्ति पितरो ह्येषां लुप्तपिण्डोदकक्रियाः ॥ ४२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    saṅkaro narakāyaiva kulaghnānāṃ kulasya ca |
+    patanti pitaro hyeṣāṃ luptapiṇḍodakakriyāḥ || 42 ||
+translations:
+  - source: besant-1922
+    text: This confusion draggeth to hell the slayers of the family, and the family; for their ancestors fall, deprived of rice-balls and libations.
+  - source: bharati-tamil-gita
+    text: அக்குழப்பத்தால் குலத்தார்க்கும் அதனை அழித்தார்க்கும் நரகமேற்படுகிறது. இவர்களுடைய பிதிர்க்கள் பிண்டமும் நீருமின்றி வீழ்ச்சி பெறுகிறார்கள்.
+  - source: gita-press-hindi

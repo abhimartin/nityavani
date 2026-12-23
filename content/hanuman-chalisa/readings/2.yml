@@ -1,0 +1,16 @@
+id: hanuman-chalisa-2
+track: hanuman-chalisa
+slug: "2"
+ref: Chaupai 2
+order: 4
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    राम दूत अतुलित बल धामा ।
+    अंजनि पुत्र पवनसुत नामा ॥२॥
+transliteration:
+  source: generated-iast
+  text: |-
+    rāma dūta atulita bala dhāmā |
+    aṃjani putra pavanasuta nāmā ||2||
+translations: []

@@ -1,0 +1,21 @@
+id: gita-2-62
+track: gita
+slug: 2-62
+ref: "2.62"
+order: 109
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते ।
+    सङ्गात्सञ्जायते कामः कामात्क्रोधोऽभिजायते ॥ ६२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    dhyāyato viṣayānpuṃsaḥ saṅgasteṣūpajāyate |
+    saṅgātsañjāyate kāmaḥ kāmātkrodho'bhijāyate || 62 ||
+translations:
+  - source: besant-1922
+    text: Man, musing on the objects of sense, conceiveth an attachment to these; from attachment ariseth desire; from desire anger cometh forth;
+  - source: bharati-tamil-gita
+    text: மனிதன் விஷயங்களைக் கருதும்போது அவற்றில் பற்றுதலுண்டாகிறது. பற்றுதலால் விருப்பமுண்டாகிறது. விருப்பத்தால் சினம் பிறக்கிறது.
+  - source: gita-press-hindi

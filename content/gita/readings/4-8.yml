@@ -1,0 +1,21 @@
+id: gita-4-8
+track: gita
+slug: 4-8
+ref: "4.8"
+order: 170
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    परित्राणाय साधूनां विनाशाय च दुष्कृताम् ।
+    धर्मसंस्थापनार्थाय सम्भवामि युगे युगे ॥ ८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    paritrāṇāya sādhūnāṃ vināśāya ca duṣkṛtām |
+    dharmasaṃsthāpanārthāya sambhavāmi yuge yuge || 8 ||
+translations:
+  - source: besant-1922
+    text: For the protection of the good, for the destruction of evil-doers, for the sake of firmly establishing righteousness, I am born from age to age.
+  - source: bharati-tamil-gita
+    text: நல்லோரைக் காக்கவும், தீயன் செய்வோரை அழிக்கவும், அறத்தை நிலைநிறுத்தவும் நான் யுகந்தோறும் பிறக்கிறேன்.
+  - source: gita-press-hindi

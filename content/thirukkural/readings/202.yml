@@ -1,0 +1,16 @@
+id: thirukkural-202
+track: thirukkural
+slug: "202"
+ref: Kural 202
+order: 202
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    தீயவை தீய பயத்தலால் தீயவை
+    தீயினும் அஞ்சப் படும்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Since evils new from evils ever grow,
+      Evil than fire works out more dreaded woe.
+      Because evil produces evil, therefore should evil be feared more than fire.

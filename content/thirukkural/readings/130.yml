@@ -1,0 +1,16 @@
+id: thirukkural-130
+track: thirukkural
+slug: "130"
+ref: Kural 130
+order: 130
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    கதங்காத்துக் கற்றடங்கல் ஆற்றுவான் செவ்வி
+    அறம்பார்க்கும் ஆற்றின் நுழைந்து.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Who learns restraint, and guards his soul from wrath,
+      Virtue, a timely aid, attends his path.
+      Virtue, seeking for an opportunity, will come into the path of that man who, possessed of learning and self-control, guards himself against anger.

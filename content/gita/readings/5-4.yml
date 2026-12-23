@@ -1,0 +1,21 @@
+id: gita-5-4
+track: gita
+slug: 5-4
+ref: "5.4"
+order: 208
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    साङ्ख्ययोगौ पृथग्बालाः प्रवदन्ति न पण्डिताः ।
+    एकमप्यास्थितः सम्यगुभयोर्विन्दते फलम् ॥ ४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sāṅkhyayogau pṛthagbālāḥ pravadanti na paṇḍitāḥ |
+    ekamapyāsthitaḥ samyagubhayorvindate phalam || 4 ||
+translations:
+  - source: besant-1922
+    text: Children, not sages, speak of the Sânkhya and the Yoga as different; he who is duly established in one obtaineth the fruits of both.
+  - source: bharati-tamil-gita
+    text: சாங்கியத்தையும் யோகத்தையும் வெவ்வேறென்று சொல்வோர் குழந்தைகள்; பண்டிதர்கள் அங்ஙனம் கூறார். இவற்றுள் யாதேனுமொன்றில் நன்கு நிலைபெற்றோன் இரண்டின் பயனையும் எய்துகிறான்.
+  - source: gita-press-hindi

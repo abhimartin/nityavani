@@ -1,0 +1,16 @@
+id: thirukkural-104
+track: thirukkural
+slug: "104"
+ref: Kural 104
+order: 104
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    தினைத்துணை நன்றி செயினும் பனைத்துணையாக்
+    கொள்வர் பயன்தெரி வார்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Each benefit to those of actions' fruit who rightly deem,
+      Though small as millet-seed, as palm-tree vast will seem.
+      Though the benefit conferred be as small as a millet seed, those who know its advantage will consider it as large as a palmyra fruit.

@@ -1,0 +1,16 @@
+id: hanuman-chalisa-6
+track: hanuman-chalisa
+slug: "6"
+ref: Chaupai 6
+order: 8
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    शंकर सुवन केसरी नंदन ।
+    तेज प्रताप महा जग वंदन ॥६॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śaṃkara suvana kesarī naṃdana |
+    teja pratāpa mahā jaga vaṃdana ||6||
+translations: []

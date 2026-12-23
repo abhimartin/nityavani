@@ -1,0 +1,21 @@
+id: gita-1-5
+track: gita
+slug: 1-5
+ref: "1.5"
+order: 5
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    धृष्टकेतुश्चेकितानः काशिराजश्च वीर्यवान् ।
+    पुरुजित्कुन्तिभोजश्च शैब्यश्च नरपुङ्गवः ॥ ५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    dhṛṣṭaketuścekitānaḥ kāśirājaśca vīryavān |
+    purujitkuntibhojaśca śaibyaśca narapuṅgavaḥ || 5 ||
+translations:
+  - source: besant-1922
+    text: Drishtaketu, Chekitâna and the valiant King of Kâshi, Purujit and Kuntibhoja, and Shaivya, bull among men;
+  - source: bharati-tamil-gita
+    text: திருஷ்டகேது; சேகிதானன்; வீரியமுடைய காசிராஜன்; புருஜித்; குந்தி போஜன்; மனிதரேறாகிய சைவியன்;
+  - source: gita-press-hindi

@@ -1,0 +1,21 @@
+id: gita-1-41
+track: gita
+slug: 1-41
+ref: "1.41"
+order: 41
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अधर्माभिभवात्कृष्ण प्रदुष्यन्ति कुलस्त्रियः ।
+    स्त्रीषु दुष्टासु वार्ष्णेय जायते वर्णसङ्करः ॥ ४१ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    adharmābhibhavātkṛṣṇa praduṣyanti kulastriyaḥ |
+    strīṣu duṣṭāsu vārṣṇeya jāyate varṇasaṅkaraḥ || 41 ||
+translations:
+  - source: besant-1922
+    text: Owing to predominance of lawlessness, O Krishna, the women of the family become corrupt; women corrupted, O Vârshneya, there ariseth caste confusion;
+  - source: bharati-tamil-gita
+    text: கண்ணா! அதர்மம் சூழ்வதனால் குல ஸ்திரீகள் கெட்டுப் போகிறார்கள். விருஷ்ணி குலத் தோன்றலே! மாதர் கெடுவதனால் வர்ணக் குழப்பமுண்டாகிறது.
+  - source: gita-press-hindi

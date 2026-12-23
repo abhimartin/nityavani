@@ -1,0 +1,21 @@
+id: gita-3-34
+track: gita
+slug: 3-34
+ref: "3.34"
+order: 153
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ ।
+    तयोर्न वशमागच्छेत्तौ ह्यस्य परिपन्थिनौ ॥ ३४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    indriyasyendriyasyārthe rāgadveṣau vyavasthitau |
+    tayorna vaśamāgacchettau hyasya paripanthinau || 34 ||
+translations:
+  - source: besant-1922
+    text: Affection and aversion for the objects of sense abide in the senses; let none come under the dominion of these two; they are obstructors of the path.
+  - source: bharati-tamil-gita
+    text: இந்திரியத்துக்கு இந்திரிய விஷயத்தில் விருப்பு வெறுப்புக்கள் ஏற்பட்டிருக்கின்றன. இவ்விரண்டுக்கும் ஒருவன் வசப்படலாகாது. இவை இவனுக்கு வழித் தடைகளாம்.
+  - source: gita-press-hindi

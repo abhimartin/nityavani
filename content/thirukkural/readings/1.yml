@@ -1,0 +1,17 @@
+id: thirukkural-1
+track: thirukkural
+slug: "1"
+ref: Kural 1
+order: 1
+title: "Chapter 1: கடவுள் வாழ்த்து"
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அகர முதல எழுத்தெல்லாம் ஆதி
+    பகவன் முதற்றே உலகு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      A, as its first of letters, every speech maintains;
+      The "Primal Deity" is first through all the world's domains.
+      As all letters have the letter A for their first, so the world has the eternal God for its first.

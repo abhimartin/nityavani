@@ -1,0 +1,16 @@
+id: thirukkural-314
+track: thirukkural
+slug: "314"
+ref: Kural 314
+order: 314
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    இன்னாசெய் தாரை ஒறுத்தல் அவர்நாண
+    நன்னயஞ் செய்து விடல்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      To punish wrong, with kindly benefits the doers ply;
+      Thus shame their souls; but pass the ill unheeded by.
+      The (proper) punishment to those who have done evil (to you), is to put them to shame by showing them kindness, in return and to forget both the evil and the good done on both sides.

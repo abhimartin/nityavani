@@ -1,0 +1,21 @@
+id: gita-17-23
+track: gita
+slug: 17-23
+ref: "17.23"
+order: 618
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    ओं तत्सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः ।
+    ब्राह्मणास्तेन वेदाश्च यज्ञाश्च विहिताः पुरा ॥ २३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    oṃ tatsaditi nirdeśo brahmaṇastrividhaḥ smṛtaḥ |
+    brāhmaṇāstena vedāśca yajñāśca vihitāḥ purā || 23 ||
+translations:
+  - source: besant-1922
+    text: '"Aum Tat Sat," this has been considered to be the threefold designation of the Eternal. By that were ordained of old Brâhmanas, Vedas and sacrifices.'
+  - source: bharati-tamil-gita
+    text: "'ஓம் தத் ஸத்' என்ற மும்மைப் பெயர் பிரம்மத்தைக் குறிப்பதென்பர். அதனால், முன்பு பிரமாணங்களும், வேதங்களும், வேள்விகளும் வகுக்கப்பட்டன."
+  - source: gita-press-hindi

@@ -1,0 +1,16 @@
+id: thirukkural-89
+track: thirukkural
+slug: "89"
+ref: Kural 89
+order: 89
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    உடைமையுள் இன்மை விருந்தோம்பல் ஓம்பா
+    மடமை மடவார்கண் உண்டு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      To turn from guests is penury, though worldly goods abound;
+      'Tis senseless folly, only with the senseless found.
+      That stupidity which excercises no hospitality is poverty in the midst of wealth. It is the property of the stupid.

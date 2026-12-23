@@ -1,0 +1,21 @@
+id: gita-4-11
+track: gita
+slug: 4-11
+ref: "4.11"
+order: 173
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम् ।
+    मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः ॥ ११ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    ye yathā māṃ prapadyante tāṃstathaiva bhajāmyaham |
+    mama vartmānuvartante manuṣyāḥ pārtha sarvaśaḥ || 11 ||
+translations:
+  - source: besant-1922
+    text: However men approach Me, even so do I welcome them, for the path men take from every side is Mine, O Pârtha.
+  - source: bharati-tamil-gita
+    text: யாவர் என்னை எங்ஙனம் வேண்டுகிறார்களோ அவர்களை நான் அங்ஙனமே சார்கிறேன். பார்த்தா! மனிதர் யாங்கணும் என் வழியையே பின்பற்றுகிறார்கள்.
+  - source: gita-press-hindi

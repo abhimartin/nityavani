@@ -1,0 +1,16 @@
+id: hanuman-chalisa-doha-2
+track: hanuman-chalisa
+slug: doha-2
+ref: Opening doha 2
+order: 2
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    बुद्धिहीन तनु जानिके, सुमिरौ पवन कुमार ।
+    बल बुद्धि विद्या देहु मोहि, हरहु कलेश विकार ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    buddhihīna tanu jānike, sumirau pavana kumāra |
+    bala buddhi vidyā dehu mohi, harahu kaleśa vikāra ||
+translations: []

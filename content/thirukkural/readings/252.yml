@@ -1,0 +1,16 @@
+id: thirukkural-252
+track: thirukkural
+slug: "252"
+ref: Kural 252
+order: 252
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    பொருளாட்சி போற்றாதார்க்கு இல்லை அருளாட்சி
+    ஆங்கில்லை ஊன்தின் பவர்க்கு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      No use of wealth have they who guard not their estate;
+      No use of grace have they with flesh who hunger sate.
+      As those possess no property who do not take care of it, so those possess no kindness who feed on flesh.

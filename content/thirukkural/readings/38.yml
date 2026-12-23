@@ -1,0 +1,16 @@
+id: thirukkural-38
+track: thirukkural
+slug: "38"
+ref: Kural 38
+order: 38
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    வீழ்நாள் படாஅமை நன்றாற்றின் அஃதொருவன்
+    வாழ்நாள் வழியடைக்கும் கல்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If no day passing idly, good to do each day you toil,
+      A stone it will be to block the way of future days of moil.
+      If one allows no day to pass without some good being done, his conduct will be a stone to block up the passage to other births.

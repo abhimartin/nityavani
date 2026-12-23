@@ -1,0 +1,21 @@
+id: gita-1-22
+track: gita
+slug: 1-22
+ref: "1.22"
+order: 22
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यावदेतान्निरीक्षेऽहं योद्‌धुकामानवस्थितान् ।
+    कैर्मया सह योद्धव्यमस्मिन्रणसमुद्यमे ॥ २२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yāvadetānnirīkṣe'haṃ yoddhukāmānavasthitān |
+    kairmayā saha yoddhavyamasminraṇasamudyame || 22 ||
+translations:
+  - source: besant-1922
+    text: That I may behold these standing, longing for battle, with whom I must strive in this outbreaking war,
+  - source: bharati-tamil-gita
+    text: '"சமரை விரும்பி நிற்கும் இவர்களை நான் பார்க்க வேண்டும். இந்தப் போர்த் தொடக்கத்தில் என்னோடு போர் செய்யக் கடவோர் யார்?'
+  - source: gita-press-hindi

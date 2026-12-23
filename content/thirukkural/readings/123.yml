@@ -1,0 +1,16 @@
+id: thirukkural-123
+track: thirukkural
+slug: "123"
+ref: Kural 123
+order: 123
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    செறிவறிந்து சீர்மை பயக்கும் அறிவறிந்து
+    ஆற்றின் அடங்கப் பெறின்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If versed in wisdom's lore by virtue's law you self restrain.
+      Your self-repression known will yield you glory's gain.
+      Knowing that self-control is knowledge, if a man should control himself, in the prescribed course, such self-control will bring him distinction among the wise.

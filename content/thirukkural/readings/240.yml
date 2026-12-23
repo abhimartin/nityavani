@@ -1,0 +1,16 @@
+id: thirukkural-240
+track: thirukkural
+slug: "240"
+ref: Kural 240
+order: 240
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    வசையொழிய வாழ்வாரே வாழ்வார் இசையொழிய
+    வாழ்வாரே வாழா தவர்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Who live without reproach, them living men we deem;
+      Who live without renown, live not, though living men they seem.
+      Those live who live without disgrace. Those who live without fame live not.

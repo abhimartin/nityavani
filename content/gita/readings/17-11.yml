@@ -1,0 +1,21 @@
+id: gita-17-11
+track: gita
+slug: 17-11
+ref: "17.11"
+order: 606
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अफलाकाङ्क्षिभिर्यज्ञो विधिदृष्टोय इज्यते ।
+    यष्टव्यमेवेति मनः समाधाय स सात्त्विकः ॥ ११ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    aphalākāṅkṣibhiryajño vidhidṛṣṭoya ijyate |
+    yaṣṭavyameveti manaḥ samādhāya sa sāttvikaḥ || 11 ||
+translations:
+  - source: besant-1922
+    text: The sacrifice which is offered by men without desire for fruit, as enjoined by the ordinances, under the firm belief that sacrifice is a duty, that is pure.
+  - source: bharati-tamil-gita
+    text: பயனை விரும்பாதவர்களாய், வேள்வி புரிதல் கடமையென்று மனந்தேறி, விதிகள் சொல்லியபடி இயற்றுவாரின் வேள்வி சத்துவ குணமுடைத்து.
+  - source: gita-press-hindi

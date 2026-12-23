@@ -1,0 +1,21 @@
+id: gita-2-60
+track: gita
+slug: 2-60
+ref: "2.60"
+order: 107
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यततो ह्यपि कौन्तेय पुरुषस्य विपश्चितः ।
+    इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः ॥ ६० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yatato hyapi kaunteya puruṣasya vipaścitaḥ |
+    indriyāṇi pramāthīni haranti prasabhaṃ manaḥ || 60 ||
+translations:
+  - source: besant-1922
+    text: O son of Kuntî, the excited senses of even a wise man, though he be striving, impetuously carry away his mind.
+  - source: bharati-tamil-gita
+    text: குந்தியின் மகனே! (தவ) முயற்சியுடைய புருஷனிடத்திலேகூட இந்திரியங்கள் வரம்பு கடந்து செல்லும்போது தம்முடன் மனத்தையும் வலிய வாரிச் செல்கின்றன.
+  - source: gita-press-hindi

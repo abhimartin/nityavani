@@ -1,0 +1,21 @@
+id: gita-18-19
+track: gita
+slug: 18-19
+ref: "18.19"
+order: 642
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    ज्ञानं कर्म च कर्ता च त्रिधैव गुणभेदतः ।
+    प्रोच्यते गुणसङ्ख्याने यथावच्छृणु तान्यपि ॥ १९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    jñānaṃ karma ca kartā ca tridhaiva guṇabhedataḥ |
+    procyate guṇasaṅkhyāne yathāvacchṛṇu tānyapi || 19 ||
+translations:
+  - source: besant-1922
+    text: Knowledge, action and actor in the category of qualities are also said to be severally threefold, from the difference of qualities; hear thou duly these also.
+  - source: bharati-tamil-gita
+    text: குணங்களை யெண்ணுமிடத்தே, ஞானம், கர்மம், கர்த்தா, இவை குணபேதங்களால் இம்மூன்று வகைப்படும். அவற்றை உள்ளபடி கேள்.
+  - source: gita-press-hindi

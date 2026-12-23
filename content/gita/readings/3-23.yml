@@ -1,0 +1,21 @@
+id: gita-3-23
+track: gita
+slug: 3-23
+ref: "3.23"
+order: 142
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यदि ह्यहं न वर्तेयं जातु कर्मण्यतन्द्रितः ।
+    मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः ॥ २३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yadi hyahaṃ na varteyaṃ jātu karmaṇyatandritaḥ |
+    mama vartmānuvartante manuṣyāḥ pārtha sarvaśaḥ || 23 ||
+translations:
+  - source: besant-1922
+    text: For if I mingled not ever in action unwearied, men all around would follow My path, O son of Prithâ.
+  - source: bharati-tamil-gita
+    text: நான் சோம்பரில்லாமல் எப்போதும் தொழில் செய்து கொண்டிராவிடின், பார்த்தா, எல்லாப் பக்கங்களிலும் மனிதர் என் வழியையே பின்பற்றுவார்கள்.
+  - source: gita-press-hindi

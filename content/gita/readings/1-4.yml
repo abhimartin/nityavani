@@ -1,0 +1,21 @@
+id: gita-1-4
+track: gita
+slug: 1-4
+ref: "1.4"
+order: 4
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अत्र शूरा महेष्वासा भीमार्जुनसमा युधि ।
+    युयुधानो विराटश्च द्रुपदश्च महारथः ॥ ४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    atra śūrā maheṣvāsā bhīmārjunasamā yudhi |
+    yuyudhāno virāṭaśca drupadaśca mahārathaḥ || 4 ||
+translations:
+  - source: besant-1922
+    text: "Heroes are these, mighty bowmen, to Bhîma and Arjuna equal in battle: Yuyudhâna, Virâta, and Drupada of the great car."
+  - source: bharati-tamil-gita
+    text: இங்கு சூரரும் பெரிய வில்லாளிகளும் போரில் வீமனையும் பார்த்தனையும் நிகர்த்தவருமாகிய பலர் இருக்கிறார்கள் -- யுயுதானன்; விராடன்; மகாரதனாகிய துருபதன்;
+  - source: gita-press-hindi

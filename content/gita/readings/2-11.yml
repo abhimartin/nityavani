@@ -1,0 +1,27 @@
+id: gita-2-11
+track: gita
+slug: 2-11
+ref: "2.11"
+order: 58
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे ।
+    गतासूनगतासूंश्च नानुशोचन्ति पण्डिताः ॥ ११ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    aśocyānanvaśocastvaṃ prajñāvādāṃśca bhāṣase |
+    gatāsūnagatāsūṃśca nānuśocanti paṇḍitāḥ || 11 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      Thou grievest for those that should not be grieved for, yet speakest words of wisdom. The wise grieve neither for the living nor for the dead.
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீபகவான் சொல்லுகிறான்:
+      "துயர்ப்படத் தகாதார் பொருட்டுத் துயர்ப்படுகின்றாய்! ஞான வுரைகளு முரைக்கின்றாய்! இறந்தார்க் கேனும் இருந்தார்க் கேனுந் துயர் கொளார் அறிஞர்."
+  - source: gita-press-hindi

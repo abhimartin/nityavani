@@ -1,0 +1,16 @@
+id: thirukkural-302
+track: thirukkural
+slug: "302"
+ref: Kural 302
+order: 302
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    செல்லா இடத்துச் சினந்தீது செல்லிடத்தும்
+    இல்அதனின் தீய பிற.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Where power is none to wreak thy wrath, wrath importent is ill;
+      Where thou hast power thy will to work, 'tis greater, evil still.
+      Anger is bad, even when it cannot injure; when it can injure; there is no greater evil.

@@ -1,0 +1,21 @@
+id: gita-1-6
+track: gita
+slug: 1-6
+ref: "1.6"
+order: 6
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    युधामन्युश्च विक्रान्त उत्तमौजाश्च वीर्यवान् ।
+    सौभद्रो द्रौपदेयाश्च सर्व एव महारथाः ॥ ६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yudhāmanyuśca vikrānta uttamaujāśca vīryavān |
+    saubhadro draupadeyāśca sarva eva mahārathāḥ || 6 ||
+translations:
+  - source: besant-1922
+    text: Yudhâmanyu the strong, and Uttamaujas the brave; Saubhadra and the Draupadeyas, all of great cars.
+  - source: bharati-tamil-gita
+    text: வலிமை மிக்க யுதாமந்யு; உத்தமெளஜா என்ற வீரன்; சுபத்திரை மகன்; திரெளபதி மக்கள்; எல்லோருமே மகா ரதர்.
+  - source: gita-press-hindi

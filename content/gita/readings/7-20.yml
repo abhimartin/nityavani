@@ -1,0 +1,21 @@
+id: gita-7-20
+track: gita
+slug: 7-20
+ref: "7.20"
+order: 300
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    कामैस्तैस्तैर्हृतज्ञानाः प्रपद्यन्तेऽन्यदेवताः ।
+    तं तं नियममास्थाय प्रकृत्या नियताः स्वया ॥ २० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    kāmaistaistairhṛtajñānāḥ prapadyante'nyadevatāḥ |
+    taṃ taṃ niyamamāsthāya prakṛtyā niyatāḥ svayā || 20 ||
+translations:
+  - source: besant-1922
+    text: They whose wisdom hath been rent away by desires go forth to other Shining Ones, resorting to various external observances, according to their own natures.
+  - source: bharati-tamil-gita
+    text: வெவ்வேறு விருப்பங்களால் கவரப்பட்ட அறிவினையுடையோர், தத்தம் இயற்கையால் கட்டுண்டு, வெவ்வேறு நியமங்களில் நிற்பாராய் அன்னிய தேவதைகளை வழிபடுகின்றனர்.
+  - source: gita-press-hindi

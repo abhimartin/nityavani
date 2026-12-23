@@ -1,0 +1,27 @@
+id: gita-4-4
+track: gita
+slug: 4-4
+ref: "4.4"
+order: 166
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अर्जुन उवाच ।
+    अपरं भवतो जन्म परं जन्म विवस्वतः ।
+    कथमेतद्विजानीयां त्वमादौ प्रोक्तवानिति ॥ ४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    arjuna uvāca |
+    aparaṃ bhavato janma paraṃ janma vivasvataḥ |
+    kathametadvijānīyāṃ tvamādau proktavāniti || 4 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Arjuna said:
+      Later was Thy birth, earlier the birth of Vivasvân; how then am I to understand that Thou declaredst it in the beginning?
+  - source: bharati-tamil-gita
+    text: |-
+      அர்ஜுனன் சொல்லுகிறான்:
+      உன் பிறப்புப் பிந்தியது; விவஸ்வானுடைய பிறப்பு முந்தியது. நீ இதை ஆதியில் சொன்னவனென்று நான் தெரிந்து கொள்வதெப்படி?
+  - source: gita-press-hindi

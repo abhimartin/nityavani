@@ -1,0 +1,16 @@
+id: thirukkural-193
+track: thirukkural
+slug: "193"
+ref: Kural 193
+order: 193
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    நயனிலன் என்பது சொல்லும் பயனில
+    பாரித் துரைக்கும் உரை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Diffusive speech of useless words proclaims
+      A man who never righteous wisdom gains.
+      That conversation in which a man utters forth useless things will say of him "he is without virtue."

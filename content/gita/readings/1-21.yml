@@ -1,0 +1,26 @@
+id: gita-1-21
+track: gita
+slug: 1-21
+ref: "1.21"
+order: 21
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    हृषीकेशं तदा वाक्यमिदमाह महीपते ।
+    अर्जुन उवाच ।
+    सेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ॥ २१ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    hṛṣīkeśaṃ tadā vākyamidamāha mahīpate |
+    arjuna uvāca |
+    senayorubhayormadhye rathaṃ sthāpaya me'cyuta || 21 ||
+translations:
+  - source: besant-1922
+    text: |-
+      And spake this word to Hrishîkesha, O Lord of Earth:
+      Arjuna said:
+      In the midst, between the two armies, stay my chariot, O Achyuta,
+  - source: bharati-tamil-gita
+    text: '"அச்சுதா! படைகளிரண்டுக்கும் நடுவே என் தேரைக் கொண்டு நிறுத்துக!" என்று. (கேளாய் திருதராஷ்டிர ராஜனே!)'
+  - source: gita-press-hindi

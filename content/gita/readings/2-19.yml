@@ -1,0 +1,21 @@
+id: gita-2-19
+track: gita
+slug: 2-19
+ref: "2.19"
+order: 66
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    य एनं वेत्ति हन्तारं यश्चैनं मन्यते हतम् ।
+    उभौ तौ न विजानीतो नायं हन्ति न हन्यते ॥ १९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    ya enaṃ vetti hantāraṃ yaścainaṃ manyate hatam |
+    ubhau tau na vijānīto nāyaṃ hanti na hanyate || 19 ||
+translations:
+  - source: besant-1922
+    text: He who regardeth this as a slayer, and he who thinketh he is slain, both of them are ignorant. He slayeth not, nor is he slain.
+  - source: bharati-tamil-gita
+    text: இவன் கொல்வானென்று நினைப்போனும், கொல்லப்படுவானென்று நினைப்போனும் -- இருவரும் அறியாதார். இவன் கொல்லுவதுமில்லை, கொலையுண்பதுமில்லை.
+  - source: gita-press-hindi

@@ -1,0 +1,16 @@
+id: hanuman-chalisa-8
+track: hanuman-chalisa
+slug: "8"
+ref: Chaupai 8
+order: 10
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    प्रभु चरित्र सुनिबे को रसिया ।
+    राम लखन सीता मनबसिया ॥८॥
+transliteration:
+  source: generated-iast
+  text: |-
+    prabhu caritra sunibe ko rasiyā |
+    rāma lakhana sītā manabasiyā ||8||
+translations: []

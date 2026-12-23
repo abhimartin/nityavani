@@ -1,0 +1,27 @@
+id: gita-18-2
+track: gita
+slug: 18-2
+ref: "18.2"
+order: 625
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    काम्यानां कर्मणां न्यासं संन्यासं कवयो विदुः ।
+    सर्वकर्मफलत्यागं प्राहुस्त्यागं विचक्षणाः ॥ २ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    kāmyānāṃ karmaṇāṃ nyāsaṃ saṃnyāsaṃ kavayo viduḥ |
+    sarvakarmaphalatyāgaṃ prāhustyāgaṃ vicakṣaṇāḥ || 2 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      Sages have known as renunciation the renouncing of works with desire; the relinquishing of the fruit of all actions is called relinquishment by the wise.
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீபகவான் சொல்லுகிறான்:
+      விருப்பத்தால் செய்யப்படும் செய்கைகளைத் துறப்பது சந்நியாசமென்று புலவர் தெரிந்துளர். எல்லாவிதச் செயல்களின் பலன்களையுந் துறந்து விடுதல் தியாகமென்று ஞானிகள் கூறுவர்.
+  - source: gita-press-hindi

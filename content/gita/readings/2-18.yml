@@ -1,0 +1,21 @@
+id: gita-2-18
+track: gita
+slug: 2-18
+ref: "2.18"
+order: 65
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अन्तवन्त इमे देहा नित्यस्योक्ताः शरीरिणः ।
+    अनाशिनोऽप्रमेयस्य तस्माद्युध्यस्व भारत ॥ १८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    antavanta ime dehā nityasyoktāḥ śarīriṇaḥ |
+    anāśino'prameyasya tasmādyudhyasva bhārata || 18 ||
+translations:
+  - source: besant-1922
+    text: These bodies of the embodied One, who is eternal, indestructible and immeasurable, are known as finite. Therefore fight, O Bhârata.
+  - source: bharati-tamil-gita
+    text: ஆத்மா நித்தியன்; அழிவற்றான்; அளவிடத்தகாதான் எனினும் அவனுடைய வடிவங்கள் கிறுதியுடையன என்பர். ஆதலால் பாரதா, போர் செய்.
+  - source: gita-press-hindi

@@ -1,0 +1,21 @@
+id: gita-6-2
+track: gita
+slug: 6-2
+ref: "6.2"
+order: 235
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यं संन्यासमिति प्राहुर्योगं तं विद्धि पाण्डव ।
+    न ह्यसंन्यस्तसङ्कल्पो योगी भवति कश्चन ॥ २ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yaṃ saṃnyāsamiti prāhuryogaṃ taṃ viddhi pāṇḍava |
+    na hyasaṃnyastasaṅkalpo yogī bhavati kaścana || 2 ||
+translations:
+  - source: besant-1922
+    text: That which is called renunciation, know thou that as yoga, O Pândava; nor doth any one become a Yogî with the formative will unrenounced.
+  - source: bharati-tamil-gita
+    text: பாண்டவா! எதனை சந்நியாசமென்கிறார்களோ, அதுவே யோகமென்றறி. தன் கோட்பாடுகளைத் துறக்காத எவனும் யோகியாக மாட்டான்.
+  - source: gita-press-hindi

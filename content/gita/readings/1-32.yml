@@ -1,0 +1,21 @@
+id: gita-1-32
+track: gita
+slug: 1-32
+ref: "1.32"
+order: 32
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    न काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च ।
+    किं नो राज्येन गोविन्द किं भोगैर्जीवितेन वा ॥ ३२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    na kāṅkṣe vijayaṃ kṛṣṇa na ca rājyaṃ sukhāni ca |
+    kiṃ no rājyena govinda kiṃ bhogairjīvitena vā || 32 ||
+translations:
+  - source: besant-1922
+    text: For I desire not victory, O Krishna, nor kingdom, nor pleasures; what is kingdom to us, O Govinda, what enjoyment or even life?
+  - source: bharati-tamil-gita
+    text: கண்ணா! நான் வெற்றியை விரும்புகிறேன்; ராஜ்யத்தையும், இன்பங்களையும் வேண்டுகிறேன். கோவிந்தா! நமக்கு ராஜ்யத்தால் ஆவதென்ன? இன்பங்களால் ஆவதென்ன? உயிர் வாழ்க்கையாலேனு மாவதென்னே?
+  - source: gita-press-hindi

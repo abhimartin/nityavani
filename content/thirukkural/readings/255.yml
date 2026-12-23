@@ -1,0 +1,16 @@
+id: thirukkural-255
+track: thirukkural
+slug: "255"
+ref: Kural 255
+order: 255
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண
+    அண்ணாத்தல் செய்யாது அளறு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If flesh you eat not, life's abodes unharmed remain;
+      Who eats, hell swallows him, and renders not again.
+      Not to eat flesh contributes to the continuance of life; therefore if a man eat flesh, hell will not open its mouth (to let him escape out, after he has once fallen in).

@@ -1,0 +1,16 @@
+id: thirukkural-37
+track: thirukkural
+slug: "37"
+ref: Kural 37
+order: 37
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அறத்தாறு இதுவென வேண்டா சிவிகை
+    பொறுத்தானோடு ஊர்ந்தான் இடை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Needs not in words to dwell on virtue's fruits: compare
+      The man in litter borne with them that toiling bear!
+      The fruit of virtue need not be described in books; it may be inferred from seeing the bearer of a palanquin and the rider therein.

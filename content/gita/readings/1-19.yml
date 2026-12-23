@@ -1,0 +1,21 @@
+id: gita-1-19
+track: gita
+slug: 1-19
+ref: "1.19"
+order: 19
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत् ।
+    नभश्च पृथिवीं चैव तुमुलो व्यनुनादयन् ॥ १९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sa ghoṣo dhārtarāṣṭrāṇāṃ hṛdayāni vyadārayat |
+    nabhaśca pṛthivīṃ caiva tumulo vyanunādayan || 19 ||
+translations:
+  - source: besant-1922
+    text: That tumultuous uproar rent the hearts of the sons of Dhritarâshtra, filling the earth and sky with sound.
+  - source: bharati-tamil-gita
+    text: அந்தப் பெருமுழக்கம் வானையும் மண்ணையும் உடனொலிக்கச் செய்வதாய் திருதராஷ்டிரக் கூட்டத்தாரின் நெஞ்சுகளைப் பிளந்தது.
+  - source: gita-press-hindi

@@ -1,0 +1,16 @@
+id: hanuman-chalisa-20
+track: hanuman-chalisa
+slug: "20"
+ref: Chaupai 20
+order: 22
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    दुर्गम काज जगत के जेते ।
+    सुगम अनुग्रह तुम्हरे तेते ॥२०॥
+transliteration:
+  source: generated-iast
+  text: |-
+    durgama kāja jagata ke jete |
+    sugama anugraha tumhare tete ||20||
+translations: []

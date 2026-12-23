@@ -1,0 +1,16 @@
+id: thirukkural-4
+track: thirukkural
+slug: "4"
+ref: Kural 4
+order: 4
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    வேண்டுதல் வேண்டாமை இலானடி சேர்ந்தார்க்கு
+    யாண்டும் இடும்பை இல.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      His foot, 'Whom want affects not, irks not grief,' who gain
+      Shall not, through every time, of any woes complain.
+      To those who meditate the feet of Him who is void of desire or aversion, evil shall never come.

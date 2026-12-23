@@ -1,0 +1,21 @@
+id: gita-5-11
+track: gita
+slug: 5-11
+ref: "5.11"
+order: 215
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    कायेन मनसा बुद्ध्या केवलैरिन्द्रियैरपि ।
+    योगिनः कर्म कुर्वन्ति सङ्गं त्यक्त्वाऽऽत्मशुद्धये ॥ ११ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    kāyena manasā buddhyā kevalairindriyairapi |
+    yoginaḥ karma kurvanti saṅgaṃ tyaktvā''tmaśuddhaye || 11 ||
+translations:
+  - source: besant-1922
+    text: Yogis, having abandoned attachment, perform action only by the body, by the mind, by the Reason, and even by the senses, for the purification of the self.
+  - source: bharati-tamil-gita
+    text: யோகிகள் பற்றுதலைக் களைந்து, ஆத்ம சுத்தியின் பொருட்டாக உடம்பாலும், மனத்தாலும், புத்தியாலும் அன்றி வெறும் இந்திரியங்களாலும் தொழில் செய்வார்.
+  - source: gita-press-hindi

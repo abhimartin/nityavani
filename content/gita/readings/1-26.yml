@@ -1,0 +1,21 @@
+id: gita-1-26
+track: gita
+slug: 1-26
+ref: "1.26"
+order: 26
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    तत्रापश्यत्स्थितान्पार्थः पितॄनथ पितामहान् ।
+    आचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा ॥ २६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    tatrāpaśyatsthitānpārthaḥ pitṝnatha pitāmahān |
+    ācāryānmātulānbhrātṝnputrānpautrānsakhīṃstathā || 26 ||
+translations:
+  - source: besant-1922
+    text: Then saw Pârtha standing there, uncles and grandfathers, teachers, mother's brothers, cousins, sons and grandsons, comrades,
+  - source: bharati-tamil-gita
+    text: அங்கு பார்த்தன் தன்னுடைய தந்தையரும், பாட்டன்மாரும், குருக்களும், மாதுலரும், அண்ணன் தம்பிகளும், மக்களும், பேரரும், தோழர்களும் நிற்பது கண்டான்.
+  - source: gita-press-hindi

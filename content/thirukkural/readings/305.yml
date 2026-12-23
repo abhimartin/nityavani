@@ -1,0 +1,16 @@
+id: thirukkural-305
+track: thirukkural
+slug: "305"
+ref: Kural 305
+order: 305
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    தன்னைத்தான் காக்கின் சினங்காக்க காவாக்கால்
+    தன்னையே கொல்லுஞ் சினம்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If thou would'st guard thyself, guard against wrath alway;
+      'Gainst wrath who guards not, him his wrath shall slay.
+      If a man would guard himself, let him guard against anger; if he do not guard it, anger will kill him.

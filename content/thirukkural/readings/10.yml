@@ -1,0 +1,16 @@
+id: thirukkural-10
+track: thirukkural
+slug: "10"
+ref: Kural 10
+order: 10
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    பிறவிப் பெருங்கடல் நீந்துவர் நீந்தார்
+    இறைவன் அடிசேரா தார்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      They swim the sea of births, the 'Monarch's' foot who gain;
+      None others reach the shore of being's mighty main.
+      None can swim the great sea of births but those who are united to the feet of God.

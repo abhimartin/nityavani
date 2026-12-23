@@ -1,0 +1,16 @@
+id: thirukkural-138
+track: thirukkural
+slug: "138"
+ref: Kural 138
+order: 138
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    நன்றிக்கு வித்தாகும் நல்லொழுக்கம் தீயொழுக்கம்
+    என்றும் இடும்பை தரும்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      'Decorum true' observed a seed of good will be;
+      'Decorum's breach' will sorrow yield eternally.
+      Propriety of conduct is the seed of virtue; impropriety will ever cause sorrow.

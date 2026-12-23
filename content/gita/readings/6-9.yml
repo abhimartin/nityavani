@@ -1,0 +1,21 @@
+id: gita-6-9
+track: gita
+slug: 6-9
+ref: "6.9"
+order: 242
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु ।
+    साधुष्वपि च पापेषु समबुद्धिर्विशिष्यते ॥ ९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    suhṛnmitrāryudāsīnamadhyasthadveṣyabandhuṣu |
+    sādhuṣvapi ca pāpeṣu samabuddhirviśiṣyate || 9 ||
+translations:
+  - source: besant-1922
+    text: He who regards impartially lovers, friends, and foes, strangers, neutrals, foreigners and relatives, also the righteous and unrighteous, he excelleth.
+  - source: bharati-tamil-gita
+    text: அன்பர், நட்பார், பகைவர், ஏதிலர், நடுவர், எதிரிகள், சுற்றத்தார், நல்லோர், தீயோர் எல்லோரிடத்தும் சமபுத்தியுடையான் மேலோனாவான்.
+  - source: gita-press-hindi

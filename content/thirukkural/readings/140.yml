@@ -1,0 +1,16 @@
+id: thirukkural-140
+track: thirukkural
+slug: "140"
+ref: Kural 140
+order: 140
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    உலகத்தோடு ஒட்ட ஒழுகல் பலகற்றும்
+    கல்லார் அறிவிலா தார்
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Who know not with the world in harmony to dwell,
+      May many things have learned, but nothing well.
+      Those who know not how to act agreeably to the world, though they have learnt many things, are still ignorant.

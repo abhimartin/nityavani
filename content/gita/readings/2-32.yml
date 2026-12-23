@@ -1,0 +1,21 @@
+id: gita-2-32
+track: gita
+slug: 2-32
+ref: "2.32"
+order: 79
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यदृच्छया चोपपन्नं स्वर्गद्वारमपावृतम् ।
+    सुखिनः क्षत्रियाः पार्थ लभन्ते युद्धमीदृशम् ॥ ३२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yadṛcchayā copapannaṃ svargadvāramapāvṛtam |
+    sukhinaḥ kṣatriyāḥ pārtha labhante yuddhamīdṛśam || 32 ||
+translations:
+  - source: besant-1922
+    text: Happy the Kshattriyas, O Pârtha, who obtain such a fight, offered unsought as an open door to heaven.
+  - source: bharati-tamil-gita
+    text: தானே வந்தெய்வது, திறந்து கிடக்கும் பொன்னுலகவாயில் போன்றது. இத்தகைய போர் கிடைக்கப் பெறும் மன்னர் இன்பமுடையார்!
+  - source: gita-press-hindi

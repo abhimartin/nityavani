@@ -1,0 +1,16 @@
+id: thirukkural-32
+track: thirukkural
+slug: "32"
+ref: Kural 32
+order: 32
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அறத்தினூஉங்கு ஆக்கமும் இல்லை அதனை
+    மறத்தலின் ஊங்கில்லை கேடு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      No greater gain than virtue aught can cause;
+      No greater loss than life oblivious of her laws.
+      There can be no greater source of good than (the practice of) virtue; there can be no greater source of evil than the forgetfulness of it.

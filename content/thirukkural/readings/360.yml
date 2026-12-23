@@ -1,0 +1,16 @@
+id: thirukkural-360
+track: thirukkural
+slug: "360"
+ref: Kural 360
+order: 360
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    காமம் வெகுளி மயக்கம் இவைமூன்றன்
+    நாமம் கெடக்கெடும் நோய்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      When lust and wrath and error's triple tyranny is o'er,
+      Their very names for aye extinct, then pain shall be no more.
+      If the very names of these three things, desire, anger, and confusion of mind, be destroyed, then will also perish the evils (which flow from them).

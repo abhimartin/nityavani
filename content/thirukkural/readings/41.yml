@@ -1,0 +1,17 @@
+id: thirukkural-41
+track: thirukkural
+slug: "41"
+ref: Kural 41
+order: 41
+title: "Chapter 5: இல் வாழ்க்கை"
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    இல்வாழ்வான் என்பான் இயல்புடைய மூவர்க்கும்
+    நல்லாற்றின் நின்ற துணை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The men of household virtue, firm in way of good, sustain
+      The other orders three that rule professed maintain.
+      He will be called a (true) householder, who is a firm support to the virtuous of the three orders in their good path.

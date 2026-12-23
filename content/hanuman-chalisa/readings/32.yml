@@ -1,0 +1,16 @@
+id: hanuman-chalisa-32
+track: hanuman-chalisa
+slug: "32"
+ref: Chaupai 32
+order: 34
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    राम रसायन तुम्हरे पासा ।
+    सदा रहो रघुपति के दासा ॥३२॥
+transliteration:
+  source: generated-iast
+  text: |-
+    rāma rasāyana tumhare pāsā |
+    sadā raho raghupati ke dāsā ||32||
+translations: []

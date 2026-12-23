@@ -1,0 +1,21 @@
+id: gita-1-8
+track: gita
+slug: 1-8
+ref: "1.8"
+order: 8
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    भवान्भीष्मश्च कर्णश्च कृपश्च समितिञ्जयः ।
+    अश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च ॥ ८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    bhavānbhīṣmaśca karṇaśca kṛpaśca samitiñjayaḥ |
+    aśvatthāmā vikarṇaśca saumadattistathaiva ca || 8 ||
+translations:
+  - source: besant-1922
+    text: Thou, Lord, and Bhîshma, and Karna and Kripa, conquering in battle; Ashvatthâmâ, Vikarna, and Saumadatti also;
+  - source: bharati-tamil-gita
+    text: நீ; பீஷ்மன், கர்ணன்; பொருநர் கூட்டத்தை வெல்வோனாகிய கிருபன்; அசுவத்தாமன்; விகர்ணன், சோமத்தன் மகன்;
+  - source: gita-press-hindi

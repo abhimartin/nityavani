@@ -1,0 +1,16 @@
+id: thirukkural-29
+track: thirukkural
+slug: "29"
+ref: Kural 29
+order: 29
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    குணமென்னும் குன்றேறி நின்றார் வெகுளி
+    கணமேயும் காத்தல் அரிது.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The wrath 'tis hard e'en for an instant to endure,
+      Of those who virtue's hill have scaled, and stand secure.
+      The anger of those who have ascended the mountain of goodness, though it continue but for a moment, cannot be resisted.

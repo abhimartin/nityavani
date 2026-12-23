@@ -1,0 +1,21 @@
+id: gita-1-31
+track: gita
+slug: 1-31
+ref: "1.31"
+order: 31
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    निमित्तानि च पश्यामि विपरीतानि केशव ।
+    न च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे ॥ ३१ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    nimittāni ca paśyāmi viparītāni keśava |
+    na ca śreyo'nupaśyāmi hatvā svajanamāhave || 31 ||
+translations:
+  - source: besant-1922
+    text: And I see adverse omens, O Keshava. Nor do I foresee any advantage from slaying kinsmen in battle.
+  - source: bharati-tamil-gita
+    text: கேசவா! விபரீதமான சகுனங்கள் பல காண்கிறேன். போரிலே சுற்றத்தார்களை மடிப்பதில் எனக்கு நன்மை தோன்றவில்லை.
+  - source: gita-press-hindi

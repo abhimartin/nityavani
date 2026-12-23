@@ -19,7 +19,8 @@
     "check:copy": "node scripts/check-copy.ts",
     "check:original-lock": "node scripts/check-original-lock.ts",
     "check:pr-policy": "node scripts/check-pr-policy.ts",
-    "draft-explanations": "node scripts/draft-explanations.ts"
+    "draft-explanations": "node scripts/draft-explanations.ts",
+    "import": "node scripts/import/all.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

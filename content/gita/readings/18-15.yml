@@ -1,0 +1,21 @@
+id: gita-18-15
+track: gita
+slug: 18-15
+ref: "18.15"
+order: 638
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    शरीरवाङ्‌मनोभिर्यत्कर्म प्रारभते नरः ।
+    न्याय्यं वा विपरीतं वा पञ्चैते तस्य हेतवः ॥ १५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śarīravāṅmanobhiryatkarma prārabhate naraḥ |
+    nyāyyaṃ vā viparītaṃ vā pañcaite tasya hetavaḥ || 15 ||
+translations:
+  - source: besant-1922
+    text: Whatever action a man performeth by his body, speech and mind, whether right or the reverse, these five are the cause thereof.
+  - source: bharati-tamil-gita
+    text: மனிதன் உடம்பாலும், வாக்காலும், மனத்தாலும் எந்தச் செயலைத் தொடங்கினாலும், அது நியாயமாயினும், விபரீதமாயினும், இவ்வைந்துமே அச்செயலின் ஏதுக்களாம்.
+  - source: gita-press-hindi

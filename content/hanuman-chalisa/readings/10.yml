@@ -1,0 +1,16 @@
+id: hanuman-chalisa-10
+track: hanuman-chalisa
+slug: "10"
+ref: Chaupai 10
+order: 12
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    भीम रूप धरि असुर संहारे ।
+    रामचंद्र के काज सवाँरे ॥१०॥
+transliteration:
+  source: generated-iast
+  text: |-
+    bhīma rūpa dhari asura saṃhāre |
+    rāmacaṃdra ke kāja savām̐re ||10||
+translations: []

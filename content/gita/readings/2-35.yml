@@ -1,0 +1,21 @@
+id: gita-2-35
+track: gita
+slug: 2-35
+ref: "2.35"
+order: 82
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    भयाद्रणादुपरतं मंस्यन्ते त्वां महारथाः ।
+    येषां च त्वं बहुमतो भूत्वा यास्यसि लाघवम् ॥ ३५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    bhayādraṇāduparataṃ maṃsyante tvāṃ mahārathāḥ |
+    yeṣāṃ ca tvaṃ bahumato bhūtvā yāsyasi lāghavam || 35 ||
+translations:
+  - source: besant-1922
+    text: The great car-warriors will think thee fled from the battle from fear, and thou, that wast highly thought of by them, wilt be lightly held.
+  - source: bharati-tamil-gita
+    text: நீ அச்சத்தால் போரை விட்டு விலகியதாக மகாரதர் கருதுவார்கள். அவர்களுடைய நன்மதிப்பைப் பெற்ற நீ இதனால் சிறுமையடைவாய்.
+  - source: gita-press-hindi

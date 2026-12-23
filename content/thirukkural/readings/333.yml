@@ -1,0 +1,16 @@
+id: thirukkural-333
+track: thirukkural
+slug: "333"
+ref: Kural 333
+order: 333
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அற்கா இயல்பிற்றுச் செல்வம் அதுபெற்றால்
+    அற்குப ஆங்கே செயல்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Unenduring is all wealth; if you wealth enjoy,
+      Enduring works in working wealth straightway employ.
+      Wealth is perishable; let those who obtain it immediately practise those (virtues) which are imperishable.

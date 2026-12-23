@@ -1,0 +1,18 @@
+id: upanishads-isha-7
+track: upanishads
+slug: isha-7
+ref: Isha 7
+order: 7
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    यस्मिन्सर्वाणि भूतान्यात्मैवाभूद्विजानतः ।
+    तत्र को मोहः कः शोक एकत्वमनुपश्यतः ॥ ७ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yasminsarvāṇi bhūtānyātmaivābhūdvijānataḥ |
+    tatra ko mohaḥ kaḥ śoka ekatvamanupaśyataḥ || 7 ||
+translations:
+  - source: paramananda-1919
+    text: He who perceives all beings as the Self for him how can there be delusion or grief, when he sees this oneness (everywhere)?

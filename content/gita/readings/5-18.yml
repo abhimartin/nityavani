@@ -1,0 +1,21 @@
+id: gita-5-18
+track: gita
+slug: 5-18
+ref: "5.18"
+order: 222
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि ।
+    शुनि चैव श्वपाके च पण्डिताः समदर्शिनः ॥ १८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    vidyāvinayasampanne brāhmaṇe gavi hastini |
+    śuni caiva śvapāke ca paṇḍitāḥ samadarśinaḥ || 18 ||
+translations:
+  - source: besant-1922
+    text: Sages look equally on a Brâhmana adorned with learning and humility, a cow, an elephant, and even a dog and an outcaste.
+  - source: bharati-tamil-gita
+    text: கல்வியும் விநயமும் நன்கு கற்ற பிராமணனிடத்திலும், பசுவினத்தும், யானையினிடத்தும், நாயினிடத்தும், நாயைத் தின்னும் புலையனித்தும் பண்டிதர் சமப் பார்வையுடையோர்.
+  - source: gita-press-hindi

@@ -1,0 +1,21 @@
+id: gita-1-36
+track: gita
+slug: 1-36
+ref: "1.36"
+order: 36
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    निहत्य धार्तराष्ट्रान्नः का प्रीतिः स्याज्जनार्दन ।
+    पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः ॥ ३६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    nihatya dhārtarāṣṭrānnaḥ kā prītiḥ syājjanārdana |
+    pāpamevāśrayedasmānhatvaitānātatāyinaḥ || 36 ||
+translations:
+  - source: besant-1922
+    text: Slaying these sons of Dhritarâshtra, what pleasure can be ours, O Janârdana? Killing these desperadoes, sin will but take hold of us.
+  - source: bharati-tamil-gita
+    text: ஜநார்தன! திருதராஷ்டிரக் கூட்டத்தாரைக் கொன்று நாம் என்ன இன்பத்தையடையப் போகிறோம்? இந்தப் பாதகரைக் கொல்வதனால் நம்மைப் பாவமே சாரும்.
+  - source: gita-press-hindi

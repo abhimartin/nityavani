@@ -1,0 +1,16 @@
+id: thirukkural-63
+track: thirukkural
+slug: "63"
+ref: Kural 63
+order: 63
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    தம்பொருள் என்பதம் மக்கள் அவர்பொருள்
+    தம்தம் வினையான் வரும்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      'Man's children are his fortune,' say the wise;
+      From each one's deeds his varied fortunes rise.
+      Men will call their sons their wealth, because it flows to them through the deeds which they (sons) perform on their behalf.

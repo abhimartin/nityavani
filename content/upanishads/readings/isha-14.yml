@@ -1,0 +1,18 @@
+id: upanishads-isha-14
+track: upanishads
+slug: isha-14
+ref: Isha 14
+order: 14
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    सम्भूतिं च विनाशं च यस्तद्वेदोभयँ सह ।
+    विनाशेन मृत्युं तीर्त्वा सम्भूत्याऽमृतमश्नुते ॥ १४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sambhūtiṃ ca vināśaṃ ca yastadvedobhayam̐ saha |
+    vināśena mṛtyuṃ tīrtvā sambhūtyā'mṛtamaśnute || 14 ||
+translations:
+  - source: paramananda-1919
+    text: He who knows at the same time both the Unmanifested (the cause of manifestation) and the destructible or manifested, he crosses over death through knowledge of the destructible and attains immortality through knowledge of the First Cause (Unmanifested).

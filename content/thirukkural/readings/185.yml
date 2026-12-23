@@ -1,0 +1,16 @@
+id: thirukkural-185
+track: thirukkural
+slug: "185"
+ref: Kural 185
+order: 185
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அறஞ்சொல்லும் நெஞ்சத்தான் அன்மை புறஞ்சொல்லும்
+    புன்மையாற் காணப் படும்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The slanderous meanness that an absent friend defames,
+      'This man in words owns virtue, not in heart,' proclaims.
+      The emptiness of that man's mind who (merely) praises virtue will be seen from the meanness of reviling another behind his back.

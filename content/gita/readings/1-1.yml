@@ -1,0 +1,28 @@
+id: gita-1-1
+track: gita
+slug: 1-1
+ref: "1.1"
+order: 1
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    धृतराष्ट्र उवाच ।
+    धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः ।
+    मामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    dhṛtarāṣṭra uvāca |
+    dharmakṣetre kurukṣetre samavetā yuyutsavaḥ |
+    māmakāḥ pāṇḍavāścaiva kimakurvata sañjaya || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Dhritarâshtra said:
+      On the holy plain, on the field of Kuru, gathered together, eager for battle, what did they, O Sanjaya, my people and the Pândavas?
+  - source: bharati-tamil-gita
+    text: |-
+      திருதராஷ்டிரன் சொல்லுகிறான்:
+      சஞ்ஜயா, அறநிலமாகிய குரு நிலத்தில் போர்செய்ய விரும்பித் திரண்ட நம்மவர்களும் பாண்டவரும் என்ன செய்தனர்?
+  - source: gita-press-hindi
+title: "Chapter 1: Arjuna Vishada Yoga"

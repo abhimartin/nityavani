@@ -1,0 +1,18 @@
+id: upanishads-isha-15
+track: upanishads
+slug: isha-15
+ref: Isha 15
+order: 15
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम् ।
+    तत्त्वं पूषन्नपावृणु सत्यधर्माय दृष्टये ॥ १५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    hiraṇmayena pātreṇa satyasyāpihitaṃ mukham |
+    tattvaṃ pūṣannapāvṛṇu satyadharmāya dṛṣṭaye || 15 ||
+translations:
+  - source: paramananda-1919
+    text: The face of Truth is hidden by a golden disk. O Pushan (Effulgent Being)! Uncover (Thy face) that I, the worshipper of Truth, may behold Thee.

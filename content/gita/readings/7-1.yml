@@ -1,0 +1,28 @@
+id: gita-7-1
+track: gita
+slug: 7-1
+ref: "7.1"
+order: 281
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    मय्यासक्तमनाः पार्थ योगं युञ्जन्मदाश्रयः ।
+    असंशयं समग्रं मां यथा ज्ञास्यसि तच्छृणु ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    mayyāsaktamanāḥ pārtha yogaṃ yuñjanmadāśrayaḥ |
+    asaṃśayaṃ samagraṃ māṃ yathā jñāsyasi tacchṛṇu || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      With the mind clinging to me, O Pârtha, performing yoga, refuged in Me, how thou shalt without doubt know Me to the uttermost, that hear thou.
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீ பகவான் சொல்லுகிறான்:
+      பார்த்தா!, என்பால் இசைந்த மனத்தினனாய், என்னைச் சார்ந்து, யோகத்திலே அமர்ந்தானாய், என்னை முழுதும் உணருமாறு சொல்லக் கேளாய்.
+  - source: gita-press-hindi
+title: "Chapter 7: Jnana Vijnana Yoga"

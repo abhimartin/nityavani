@@ -1,0 +1,28 @@
+id: gita-3-1
+track: gita
+slug: 3-1
+ref: "3.1"
+order: 120
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अर्जुन उवाच ।
+    ज्यायसी चेत्कर्मणस्ते मता बुद्धिर्जनार्दन ।
+    तत्किं कर्मणि घोरे मां नियोजयसि केशव ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    arjuna uvāca |
+    jyāyasī cetkarmaṇaste matā buddhirjanārdana |
+    tatkiṃ karmaṇi ghore māṃ niyojayasi keśava || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Arjuna said:
+      If it be thought by Thee that knowledge is superior to action, O Janârdana, why dost Thou, O Keshava, enjoin on me this terrible action?
+  - source: bharati-tamil-gita
+    text: |-
+      அர்ஜுனன் சொல்லுகிறான்:
+      ஜநார்த்தன! செய்கையைக் காட்டிலும் புத்தியே சிறந்ததென்பது நின் கொள்கையாயின் இந்தக் கொடிய செய்கையில் என்னைப் புகுத்துவதென்னே, கேசவா?
+  - source: gita-press-hindi
+title: "Chapter 3: Karma Yoga"

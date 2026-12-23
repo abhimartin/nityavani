@@ -1,0 +1,16 @@
+id: thirukkural-205
+track: thirukkural
+slug: "205"
+ref: Kural 205
+order: 205
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    இலன்என்று தீயவை செய்யற்க செய்யின்
+    இலனாகும் மற்றும் பெயர்த்து.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Make not thy poverty a plea for ill;
+      Thy evil deeds will make thee poorer still.
+      Commit not evil, saying, "I am poor": if you do, you will become poorer still.

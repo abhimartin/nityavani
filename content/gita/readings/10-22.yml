@@ -1,0 +1,21 @@
+id: gita-10-22
+track: gita
+slug: 10-22
+ref: "10.22"
+order: 394
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    वेदानां सामवेदोऽस्मि देवानामस्मि वासवः ।
+    इन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना ॥ २२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    vedānāṃ sāmavedo'smi devānāmasmi vāsavaḥ |
+    indriyāṇāṃ manaścāsmi bhūtānāmasmi cetanā || 22 ||
+translations:
+  - source: besant-1922
+    text: Of the Vedas I am the Sâma-Veda; I am Vâsava of the Shining Ones; and of the senses I am the mind; I am of living beings the intelligence.
+  - source: bharati-tamil-gita
+    text: வேதங்களில் யான் சாமவேதம்; தேவரில் இந்திரன்; புலன்களில் மனம் யான்; உயிர்களிடத்தே உணர்வு நான்.
+  - source: gita-press-hindi

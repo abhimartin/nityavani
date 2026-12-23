@@ -1,0 +1,16 @@
+id: thirukkural-234
+track: thirukkural
+slug: "234"
+ref: Kural 234
+order: 234
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    நிலவரை நீள்புகழ் ஆற்றின் புலவரைப்
+    போற்றாது புத்தேள் உலகு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If men do virtuous deeds by world-wide ample glory crowned,
+      The heavens will cease to laud the sage for other gifts renowned.
+      If one has acquired extensive fame within the limits of this earth, the world of the Gods will no longer praise those sages who have attained that world.

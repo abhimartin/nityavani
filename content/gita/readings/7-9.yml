@@ -1,0 +1,21 @@
+id: gita-7-9
+track: gita
+slug: 7-9
+ref: "7.9"
+order: 289
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    पुण्यो गन्धः पृथिव्यां च तेजश्चास्मि विभावसौ ।
+    जीवनं सर्वभूतेषु तपश्चास्मि तपस्विषु ॥ ९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    puṇyo gandhaḥ pṛthivyāṃ ca tejaścāsmi vibhāvasau |
+    jīvanaṃ sarvabhūteṣu tapaścāsmi tapasviṣu || 9 ||
+translations:
+  - source: besant-1922
+    text: The pure fragrance of earths and the brilliance in fire am I; the life in all beings am I, and the austerity in ascetics.
+  - source: bharati-tamil-gita
+    text: மண்ணில் தூய நாற்றமும், தீயில் சுடரும் யான். எல்லா உயிர்களிலும் உயிர்ப்பு நான், தவஞ்செய்வோரின் தவம் யான்.
+  - source: gita-press-hindi

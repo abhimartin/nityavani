@@ -1,0 +1,16 @@
+id: thirukkural-303
+track: thirukkural
+slug: "303"
+ref: Kural 303
+order: 303
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    மறத்தல் வெகுளியை யார்மாட்டும் தீய
+    பிறத்தல் அதனான் வரும்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If any rouse thy wrath, the trespass straight forget;
+      For wrath an endless train of evils will beget.
+      Forget anger towards every one, as fountains of evil spring from it.

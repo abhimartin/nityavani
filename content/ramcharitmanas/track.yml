@@ -1,0 +1,10 @@
+id: ramcharitmanas
+title: Ramcharitmanas
+native_title: श्रीरामचरितमानस
+description: Tulsidas's Awadhi retelling of the Ramayana, read as curated passages. This first set follows Hanuman's journey to Lanka in the Sundar Kand.
+unit: passage
+languages:
+  - en
+default_language: en
+position: 5
+notes: About 10,900 verses in all, so the track is curated passages, one doha unit per reading. Sundar Kand doha units 1-20 so far.

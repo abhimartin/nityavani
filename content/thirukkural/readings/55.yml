@@ -1,0 +1,16 @@
+id: thirukkural-55
+track: thirukkural
+slug: "55"
+ref: Kural 55
+order: 55
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள்
+    பெய்யெனப் பெய்யும் மழை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      No God adoring, low she bends before her lord;
+      Then rising, serves: the rain falls instant at her word!
+      If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.

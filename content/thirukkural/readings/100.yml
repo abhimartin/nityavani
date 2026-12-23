@@ -1,0 +1,16 @@
+id: thirukkural-100
+track: thirukkural
+slug: "100"
+ref: Kural 100
+order: 100
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    இனிய உளவாக இன்னாத கூறல்
+    கனிஇருப்பக் காய்கவர்ந் தற்று.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      When pleasant words are easy, bitter words to use,
+      Is, leaving sweet ripe fruit, the sour unripe to choose.
+      To say disagreeable things when agreeable are at hand is like eating unripe fruit when there is ripe.

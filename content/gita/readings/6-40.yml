@@ -1,0 +1,27 @@
+id: gita-6-40
+track: gita
+slug: 6-40
+ref: "6.40"
+order: 273
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते ।
+    न हि कल्याणकृत्कश्चिद्‌दुर्गतिं तात गच्छति ॥ ४० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    pārtha naiveha nāmutra vināśastasya vidyate |
+    na hi kalyāṇakṛtkaściddurgatiṃ tāta gacchati || 40 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      O son of Prithâ, neither in this world nor in the life to come is there destruction for him; never doth any who worketh righteousness, O beloved, tread the path of woe.
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீபகவான் சொல்லுகிறான்:
+      பார்த்தா! அவனுக்கு இவ்வுலகிலும், மேலுலகத்திலும் அழிவில்லை; மகனே! நன்மை செய்வோன் எவனும் கெட்ட கதியடைய மாட்டான்.
+  - source: gita-press-hindi

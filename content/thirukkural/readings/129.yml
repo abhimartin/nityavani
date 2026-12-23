@@ -1,0 +1,16 @@
+id: thirukkural-129
+track: thirukkural
+slug: "129"
+ref: Kural 129
+order: 129
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    தீயினாற் சுட்டபுண் உள்ளாறும் ஆறாதே
+    நாவினாற் சுட்ட வடு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      In flesh by fire inflamed, nature may thoroughly heal the sore;
+      In soul by tongue inflamed, the ulcer healeth never more.
+      The wound which has been burnt in by fire may heal, but a wound burnt in by the tongue will never heal.

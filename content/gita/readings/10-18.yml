@@ -1,0 +1,21 @@
+id: gita-10-18
+track: gita
+slug: 10-18
+ref: "10.18"
+order: 390
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    विस्तरेणात्मनो योगं विभूतिं च जनार्दन ।
+    भूयः कथय तृप्तिर्हि शृण्वतो नास्ति मेऽमृतम् ॥ १८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    vistareṇātmano yogaṃ vibhūtiṃ ca janārdana |
+    bhūyaḥ kathaya tṛptirhi śṛṇvato nāsti me'mṛtam || 18 ||
+translations:
+  - source: besant-1922
+    text: In detail tell me again of Thy yoga and glory, O Janardana; for me there is never satiety in hearing thy life-giving words.
+  - source: bharati-tamil-gita
+    text: ஜனார்த்தனா! நின் யோகத்தையும், பெருமையையும் விரித்து மற்றொரு முறை சொல்க. அமிர்தம் போன்ற நின் சொற்கள் எனக்குத் தெவிட்டவில்லை.
+  - source: gita-press-hindi

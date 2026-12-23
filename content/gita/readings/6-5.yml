@@ -1,0 +1,21 @@
+id: gita-6-5
+track: gita
+slug: 6-5
+ref: "6.5"
+order: 238
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    उद्धरेदात्मनाऽऽत्मानं नात्मानमवसादयेत् ।
+    आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥ ५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    uddharedātmanā''tmānaṃ nātmānamavasādayet |
+    ātmaiva hyātmano bandhurātmaiva ripurātmanaḥ || 5 ||
+translations:
+  - source: besant-1922
+    text: Let him raise the self by the Self and not let the self become depressed; for verily is the Self the friend of the self, and also the Self the self's enemy;
+  - source: bharati-tamil-gita
+    text: தன்னைத் தான் உயர்த்திக் கொள்க; தன்னைத் தன்னாலிழிவுறுத்த வேண்டா; தனக்குத் தானே நண்பன்; தனக்குத் தானே பகைவன்.
+  - source: gita-press-hindi

@@ -1,0 +1,21 @@
+id: gita-2-36
+track: gita
+slug: 2-36
+ref: "2.36"
+order: 83
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अवाच्यवादांश्च बहून्वदिष्यन्ति तवाहिताः ।
+    निन्दन्तस्तव सामर्थ्यं ततो दुःखतरं नु किम् ॥ ३६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    avācyavādāṃśca bahūnvadiṣyanti tavāhitāḥ |
+    nindantastava sāmarthyaṃ tato duḥkhataraṃ nu kim || 36 ||
+translations:
+  - source: besant-1922
+    text: Many unseemly words will be spoken by thine enemies, slandering thy strength; what more painful than that?
+  - source: bharati-tamil-gita
+    text: உனக்கு வேண்டாதார் சொல்லதகாத வார்த்தைகள் பல சொல்லுவார்கள். உன் திறமையைப் பழிப்பார்கள். இதைக் காட்டிலும் அதிகமான துன்பமெது?
+  - source: gita-press-hindi

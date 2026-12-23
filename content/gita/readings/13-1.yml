@@ -1,0 +1,28 @@
+id: gita-13-1
+track: gita
+slug: 13-1
+ref: "13.1"
+order: 490
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अर्जुन उवाच ।
+    प्रकृतिं पुरुषं चैव क्षेत्रं क्षेत्रज्ञमेव च ।
+    एतद्वेदितुमिच्छामि ज्ञानं ज्ञेयं च केशव ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    arjuna uvāca |
+    prakṛtiṃ puruṣaṃ caiva kṣetraṃ kṣetrajñameva ca |
+    etadveditumicchāmi jñānaṃ jñeyaṃ ca keśava || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Arjuna said:
+      Matter and Spirit, even the Field and the Knower of the Field, wisdom and that which ought to be known, these I fain would learn, O Keshava.
+  - source: bharati-tamil-gita
+    text: |-
+      அர்ஜுனன் சொல்லுகிறான்:
+      பிரகிருதி, புருஷன், க்ஷேத்திரம், க்ஷேத்திரக்ஞன், ஞானம், ஞேயம் என்னுமிவற்றை அறிய விரும்புகிறேன்.
+  - source: gita-press-hindi
+title: "Chapter 13: Kshetra Kshetrajna Vibhaga Yoga"

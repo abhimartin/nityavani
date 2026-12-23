@@ -1,0 +1,28 @@
+id: gita-4-1
+track: gita
+slug: 4-1
+ref: "4.1"
+order: 163
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    इमं विवस्वते योगं प्रोक्तवानहमव्ययम् ।
+    विवस्वान्मनवे प्राह मनुरिक्ष्वाकवेऽब्रवीत् ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    imaṃ vivasvate yogaṃ proktavānahamavyayam |
+    vivasvānmanave prāha manurikṣvākave'bravīt || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      This imperishable yoga I declared to Vivasvân; Vivasvân taught it to Manu; Manu to Ikshvâku told it.
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீபகவான் சொல்லுகிறான்:
+      இந்த அழிவற்ற யோகத்தை நான் முன்னர் விவஸ்வானுக்குச் சொன்னேன். விவஸ்வான் மனுவுக்குச் சொன்னான். மனு இக்ஷவாகு ராஜனுக்குக் கூறினான்.
+  - source: gita-press-hindi
+title: "Chapter 4: Jnana Karma Sannyasa Yoga"

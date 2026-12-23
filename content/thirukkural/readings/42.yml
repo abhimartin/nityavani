@@ -1,0 +1,16 @@
+id: thirukkural-42
+track: thirukkural
+slug: "42"
+ref: Kural 42
+order: 42
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    துறந்தார்க்கும் துவ்வா தவர்க்கும் இறந்தார்க்கும்
+    இல்வாழ்வான் என்பான் துணை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      To anchorites, to indigent, to those who've passed away,
+      The man for household virtue famed is needful held and stay.
+      He will be said to flourish in domestic virtue who aids the forsaken, the poor, and the dead.

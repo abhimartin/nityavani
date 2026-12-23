@@ -1,0 +1,16 @@
+id: thirukkural-48
+track: thirukkural
+slug: "48"
+ref: Kural 48
+order: 48
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    ஆற்றின் ஒழுக்கி அறனிழுக்கா இல்வாழ்க்கை
+    நோற்பாரின் நோன்மை உடைத்து.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Others it sets upon their way, itself from virtue ne'er declines;
+      Than stern ascetics' pains such life domestic brighter shines.
+      The householder who, not swerving from virtue, helps the ascetic in his way, endures more than those who endure penance.

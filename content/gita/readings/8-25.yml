@@ -1,0 +1,21 @@
+id: gita-8-25
+track: gita
+slug: 8-25
+ref: "8.25"
+order: 335
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम् ।
+    तत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते ॥ २५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    dhūmo rātristathā kṛṣṇaḥ ṣaṇmāsā dakṣiṇāyanam |
+    tatra cāndramasaṃ jyotiryogī prāpya nivartate || 25 ||
+translations:
+  - source: besant-1922
+    text: Smoke, night-time, the dark fortnight also, the six months of the southern path—then the Yogî, obtaining the moonlight, returneth.
+  - source: bharati-tamil-gita
+    text: புகை, இரவு, கிருஷ்ண பக்ஷம், தக்ஷிணாயனத்தின் ஆறு மாதங்கள்; இவற்றில் இறக்கும் யோகி சந்திரனொளியைப் பெற்றிருந்து மீளுகிறான்.
+  - source: gita-press-hindi

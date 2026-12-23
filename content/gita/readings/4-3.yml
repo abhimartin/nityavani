@@ -1,0 +1,21 @@
+id: gita-4-3
+track: gita
+slug: 4-3
+ref: "4.3"
+order: 165
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    स एवाऽयं मया तेऽद्य योगः प्रोक्तः पुरातनः ।
+    भक्तोऽसि मे सखा चेति रहस्यं ह्येतदुत्तमम् ॥ ३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sa evā'yaṃ mayā te'dya yogaḥ proktaḥ purātanaḥ |
+    bhakto'si me sakhā ceti rahasyaṃ hyetaduttamam || 3 ||
+translations:
+  - source: besant-1922
+    text: This same ancient yoga hath been to-day declared to thee by Me, for thou art My devotee and My friend; it is the supreme Secret.
+  - source: bharati-tamil-gita
+    text: அந்தப் பழைய யோகத்தையே இன்று நான் உனக்குச் சொன்னேன், நீ என் பக்தனும் தோழனுமென்பது கருதி, இது மிகவும் உயர்ந்த ரகசியம்.
+  - source: gita-press-hindi

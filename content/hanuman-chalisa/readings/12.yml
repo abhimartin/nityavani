@@ -1,0 +1,16 @@
+id: hanuman-chalisa-12
+track: hanuman-chalisa
+slug: "12"
+ref: Chaupai 12
+order: 14
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    रघुपति कीन्ही बहुत बड़ाई ।
+    तुम मम प्रिय भरतहि सम भाई ॥१२॥
+transliteration:
+  source: generated-iast
+  text: |-
+    raghupati kīnhī bahuta baṛāī |
+    tuma mama priya bharatahi sama bhāī ||12||
+translations: []

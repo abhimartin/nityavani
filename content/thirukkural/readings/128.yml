@@ -1,0 +1,16 @@
+id: thirukkural-128
+track: thirukkural
+slug: "128"
+ref: Kural 128
+order: 128
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    ஒன்றானுந் தீச்சொல் பொருட்பயன் உண்டாயின்
+    நன்றாகா தாகி விடும்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Though some small gain of good it seem to bring,
+      The evil word is parent still of evil thing.
+      If a man's speech be productive of a single evil, all the good by him will be turned into evil.

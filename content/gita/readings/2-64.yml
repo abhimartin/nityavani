@@ -1,0 +1,21 @@
+id: gita-2-64
+track: gita
+slug: 2-64
+ref: "2.64"
+order: 111
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    रागद्वेषवियुक्तैस्तुं विषयानिन्द्रियैश्चरन् ।
+    आत्मवश्यैर्विधेयात्मा प्रसादमधिगच्छति ॥ ६४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    rāgadveṣaviyuktaistuṃ viṣayānindriyaiścaran |
+    ātmavaśyairvidheyātmā prasādamadhigacchati || 64 ||
+translations:
+  - source: besant-1922
+    text: But the disciplined self, moving among sense-objects with senses free from attraction and repulsion, mastered by the Self, goeth to peace.
+  - source: bharati-tamil-gita
+    text: விழைதலும் பகைத்தலுமின்றி தனக்கு வசப்பட்ட புலன்களுடன் விஷயங்களிலே ஊடாடுவோனாய் தன் விதிக்குத் தான் உட்பட்ட மனிதனின் ஆறுதலடைகிறான்.
+  - source: gita-press-hindi

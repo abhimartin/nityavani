@@ -1,0 +1,16 @@
+id: hanuman-chalisa-4
+track: hanuman-chalisa
+slug: "4"
+ref: Chaupai 4
+order: 6
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    कंचन बरन बिराज सुबेसा ।
+    कानन कुंडल कुँचित केसा ॥४॥
+transliteration:
+  source: generated-iast
+  text: |-
+    kaṃcana barana birāja subesā |
+    kānana kuṃḍala kum̐cita kesā ||4||
+translations: []

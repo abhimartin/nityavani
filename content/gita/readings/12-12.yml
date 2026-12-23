@@ -1,0 +1,21 @@
+id: gita-12-12
+track: gita
+slug: 12-12
+ref: "12.12"
+order: 481
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रेयो हि ज्ञानमभ्यासाज्ज्ञानाद्ध्यानं विशिष्यते ।
+    ध्यानात्कर्मफलत्यागस्त्यागाच्छान्तिरनन्तरम् ॥ १२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śreyo hi jñānamabhyāsājjñānāddhyānaṃ viśiṣyate |
+    dhyānātkarmaphalatyāgastyāgācchāntiranantaram || 12 ||
+translations:
+  - source: besant-1922
+    text: Better indeed is wisdom than constant-practice; than wisdom, meditation is better; than meditation, renunciation of the fruit of action; on renunciation follows peace.
+  - source: bharati-tamil-gita
+    text: பழக்கத்தைக் காட்டிலும் ஞானம் சிறந்தது. ஞானத்தைக் காட்டிலும் தியானம் சிறந்தது. தியானத்தைக் காட்டிலும் செய்கைப் பயன்களைத் துறந்து விடுதல் மேம்பட்டது. அத்துறவைக் காட்டிலும் சாந்தி உயர்ந்தது.
+  - source: gita-press-hindi

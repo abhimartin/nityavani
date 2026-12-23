@@ -1,0 +1,16 @@
+id: thirukkural-224
+track: thirukkural
+slug: "224"
+ref: Kural 224
+order: 224
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    இன்னாது இரக்கப் படுதல் இரந்தவர்
+    இன்முகங் காணும் அளவு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The suppliants' cry for aid yields scant delight,
+      Until you see his face with grateful gladness bright.
+      To see men begging from us in disagreeable, until we see their pleasant countenance.

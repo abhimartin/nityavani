@@ -1,0 +1,16 @@
+id: hanuman-chalisa-5
+track: hanuman-chalisa
+slug: "5"
+ref: Chaupai 5
+order: 7
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    हाथ वज्र औ ध्वजा बिराजे ।
+    काँधे मूँज जनेऊ साजे ॥५॥
+transliteration:
+  source: generated-iast
+  text: |-
+    hātha vajra au dhvajā birāje |
+    kām̐dhe mūm̐ja janeū sāje ||5||
+translations: []

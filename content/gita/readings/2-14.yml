@@ -1,0 +1,21 @@
+id: gita-2-14
+track: gita
+slug: 2-14
+ref: "2.14"
+order: 61
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः ।
+    आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥ १४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    mātrāsparśāstu kaunteya śītoṣṇasukhaduḥkhadāḥ |
+    āgamāpāyino'nityāstāṃstitikṣasva bhārata || 14 ||
+translations:
+  - source: besant-1922
+    text: The contacts of matter, O son of Kuntî, giving cold and heat, pleasure and pain, they come and go, impermanent; endure them bravely, O Bhârata.
+  - source: bharati-tamil-gita
+    text: குந்தியின் மகனே, குளிரையும், வெப்பத்தையும், இன்பத்தையும், துன்பத்தையும் தரும் இயற்கையின் தீண்டுதல்கள் தோன்றி மறையும் இயல்புடையன, என்றுமிருப்பனவல்ல. பாரதா! அவற்றைப் பொறுத்துக்கொள்.
+  - source: gita-press-hindi

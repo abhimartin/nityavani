@@ -1,0 +1,21 @@
+id: gita-3-13
+track: gita
+slug: 3-13
+ref: "3.13"
+order: 132
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः ।
+    भुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात् ॥ १३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yajñaśiṣṭāśinaḥ santo mucyante sarvakilbiṣaiḥ |
+    bhuñjate te tvaghaṃ pāpā ye pacantyātmakāraṇāt || 13 ||
+translations:
+  - source: besant-1922
+    text: The righteous, who eat the remains of the sacrifice, are freed from all sins; but the impious, who dress food for their own sakes, they verily eat sin.
+  - source: bharati-tamil-gita
+    text: வேள்வியின் மிச்சத்தை யுண்ணும் நல்லோர் எல்லாப் பாபங்களினின்றும் விடுபடுகிறார்கள். தம்பொருட்டென்று மாத்திரமே உணவு சமைக்கும் பாவிகள் பாவத்தை உண்ணுகிறார்கள்.
+  - source: gita-press-hindi

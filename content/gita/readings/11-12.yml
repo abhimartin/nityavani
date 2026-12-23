@@ -1,0 +1,21 @@
+id: gita-11-12
+track: gita
+slug: 11-12
+ref: "11.12"
+order: 426
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    दिवि सूर्यसहस्रस्य भवेद्युगपदुत्थिता ।
+    यदि भाः सदृशी सा स्याद्भासस्तस्य महात्मनः ॥ १२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    divi sūryasahasrasya bhavedyugapadutthitā |
+    yadi bhāḥ sadṛśī sā syādbhāsastasya mahātmanaḥ || 12 ||
+translations:
+  - source: besant-1922
+    text: If the splendour of a thousand suns were to blaze out together in the sky, that might resemble the glory of that Mahâtman.
+  - source: bharati-tamil-gita
+    text: வானத்தில் ஒருங்கே ஆயிரம் இரவிகள் எழுவாராயின் அங்கு தோன்றும் ஒளியை அந்த மகாத்மாவின் ஒளிக்கு நிகராகக் கூறலாம்.
+  - source: gita-press-hindi

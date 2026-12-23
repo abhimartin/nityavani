@@ -1,0 +1,16 @@
+id: thirukkural-166
+track: thirukkural
+slug: "166"
+ref: Kural 166
+order: 166
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    கொடுப்பது அழுக்கறுப்பான் சுற்றம் உடுப்பதூஉம்
+    உண்பதூஉம் இன்றிக் கெடும்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Who scans good gifts to others given with envious eye,
+      His kin, with none to clothe or feed them, surely die.
+      He who is envious at a gift (made to another) will with his relations utterly perish destitute of food and rainment.

@@ -1,0 +1,10 @@
+id: upanishads
+title: Upanishads
+native_title: उपनिषद्
+description: "The philosophical heart of the Vedas: the Isha Upanishad in full, then key passages from the Katha Upanishad on the Self."
+unit: passage
+languages:
+  - en
+default_language: en
+position: 4
+notes: Curated passages. Kena is held back until its verse numbering can be reconciled (9 verses in the Sanskrit first section, 8 in Paramananda).

@@ -1,0 +1,16 @@
+id: thirukkural-99
+track: thirukkural
+slug: "99"
+ref: Kural 99
+order: 99
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    இன்சொல் இனிதீன்றல் காண்பான் எவன்கொலோ
+    வன்சொல் வழங்கு வது.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Who sees the pleasure kindly speech affords,
+      Why makes he use of harsh, repellant words?
+      Why does he use harsh words, who sees the pleasure which sweet speech yields ?

@@ -1,0 +1,28 @@
+id: gita-17-1
+track: gita
+slug: 17-1
+ref: "17.1"
+order: 596
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अर्जुन उवाच ।
+    ये शास्त्रविधिमुत्सृज्य यजन्ते श्रद्धयाऽन्विताः ।
+    तेषां निष्ठा तु का कृष्ण सत्त्वमाहो रजस्तमः ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    arjuna uvāca |
+    ye śāstravidhimutsṛjya yajante śraddhayā'nvitāḥ |
+    teṣāṃ niṣṭhā tu kā kṛṣṇa sattvamāho rajastamaḥ || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Arjuna said:
+      Those that sacrifice full of faith, but casting aside the ordinances of the Scriptures, what is verily their condition, O Krishna? Is it one of Purity, Passion, or Darkness?
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீஅர்ஜுனன் சொல்லுகிறான்:
+      கண்ணா! சாஸ்திர விதியை மீறி, ஆனாலும் நம்பிக்கையுடன், வேள்வி செய்வோருக்கு என்ன நிலை கிடைக்கிறது? ஒளி நிலையா? கிளர்ச்சி நிலையா? அல்லது இருள் நிலையா? (சத்துவமா, ரஜசா, தமசா?)
+  - source: gita-press-hindi
+title: "Chapter 17: Shraddhatraya Vibhaga Yoga"

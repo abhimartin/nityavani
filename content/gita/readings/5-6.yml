@@ -1,0 +1,21 @@
+id: gita-5-6
+track: gita
+slug: 5-6
+ref: "5.6"
+order: 210
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः ।
+    योगयुक्तो मुनिर्ब्रह्म न चिरेणाधिगच्छति ॥ ६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    saṃnyāsastu mahābāho duḥkhamāptumayogataḥ |
+    yogayukto munirbrahma na cireṇādhigacchati || 6 ||
+translations:
+  - source: besant-1922
+    text: But without yoga, O mighty-armed, renunciation is hard to attain to; the yoga-harmonised Muni swiftly goeth to the Eternal.
+  - source: bharati-tamil-gita
+    text: பெருந் தோளாய், யோகமில்லாதவன் சந்நியாசம் பெறுதல் கஷ்டம். யோகத்தில் பொருந்திய முனி விரைவில் பிரம்மத்தை அடைகிறான்.
+  - source: gita-press-hindi

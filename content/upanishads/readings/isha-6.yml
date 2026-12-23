@@ -1,0 +1,18 @@
+id: upanishads-isha-6
+track: upanishads
+slug: isha-6
+ref: Isha 6
+order: 6
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति ।
+    सर्वभूतेषु चात्मानं ततो न विजुगुप्सते ॥ ६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yastu sarvāṇi bhūtānyātmanyevānupaśyati |
+    sarvabhūteṣu cātmānaṃ tato na vijugupsate || 6 ||
+translations:
+  - source: paramananda-1919
+    text: He who sees all beings in the Self and the Self in all beings, he never turns away from It (the Self).

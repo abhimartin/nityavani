@@ -1,0 +1,16 @@
+id: thirukkural-76
+track: thirukkural
+slug: "76"
+ref: Kural 76
+order: 76
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அறத்திற்கே அன்புசார் பென்ப அறியார்
+    மறத்திற்கும் அஃதே துணை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The unwise deem love virtue only can sustain,
+      It also helps the man who evil would restrain.
+      The ignorant say that love is an ally to virtue only, but it is also a help to get out of vice.

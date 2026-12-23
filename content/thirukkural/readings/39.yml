@@ -1,0 +1,16 @@
+id: thirukkural-39
+track: thirukkural
+slug: "39"
+ref: Kural 39
+order: 39
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அறத்தான் வருவதே இன்பம்மற் றெல்லாம்
+    புறத்த புகழும் இல.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      What from virtue floweth, yieldeth dear delight;
+      All else extern, is void of glory's light.
+      Only that pleasure which flows from domestic virtue is pleasure; all else is not pleasure, and it is without praise.

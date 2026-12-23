@@ -1,0 +1,21 @@
+id: gita-8-12
+track: gita
+slug: 8-12
+ref: "8.12"
+order: 322
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च ।
+    मूर्ध्न्याधायात्मनः प्राणमास्थितो योगधारणाम् ॥ १२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sarvadvārāṇi saṃyamya mano hṛdi nirudhya ca |
+    mūrdhnyādhāyātmanaḥ prāṇamāsthito yogadhāraṇām || 12 ||
+translations:
+  - source: besant-1922
+    text: All the gates closed, the mind confined in the heart, the life-breath fixed in his own head, concentrated by yoga,
+  - source: bharati-tamil-gita
+    text: எல்லா வாயில்களையும் நன்கு கட்டி, மனதை உள்ளத்தில் நிறுத்தி, உயிரைத் தலையின் உச்சியில் நிலையுறுத்தி யோக தாரணையில் உறுதிபெற்று,
+  - source: gita-press-hindi

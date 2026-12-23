@@ -1,0 +1,21 @@
+id: gita-2-21
+track: gita
+slug: 2-21
+ref: "2.21"
+order: 68
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    वेदाऽविनाशिनं नित्यं य एनमजमव्ययम् ।
+    कथं स पुरुषः पार्थ कं घातयति हन्ति कम् ॥ २१ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    vedā'vināśinaṃ nityaṃ ya enamajamavyayam |
+    kathaṃ sa puruṣaḥ pārtha kaṃ ghātayati hanti kam || 21 ||
+translations:
+  - source: besant-1922
+    text: Who knoweth him indestructible, perpetual, unborn, undiminishing, how can that man slay, O Pârtha, or cause to be slain?
+  - source: bharati-tamil-gita
+    text: இப்பொருள் அழிவற்றது, பிறப்பற்றது, என்றுமுளது -- இங்ஙனமுணர்வான் கொல்வதெவனை? அவன் கொல்விப்பது எவனை?
+  - source: gita-press-hindi

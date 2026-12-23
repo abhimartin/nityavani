@@ -1,0 +1,28 @@
+id: gita-18-1
+track: gita
+slug: 18-1
+ref: "18.1"
+order: 624
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अर्जुन उवाच ।
+    संन्यासस्य महाबाहो तत्त्वमिच्छामि वेदितुम् ।
+    त्यागस्य च हृषीकेश पृथक्केशिनिषूदन ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    arjuna uvāca |
+    saṃnyāsasya mahābāho tattvamicchāmi veditum |
+    tyāgasya ca hṛṣīkeśa pṛthakkeśiniṣūdana || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Arjuna said:
+      I desire, O mighty-armed, to know severally the essence of renunciation, O Hrishîkesha, and of relinquishment, O Keshinishûdana.
+  - source: bharati-tamil-gita
+    text: |-
+      அர்ஜுனன் சொல்லுகிறான்:
+      உயர் புயத்தோய்! கண்ணா! கேசியைக் கொன்றாய், *சந்நியாசத்தின் இயல்பையும், ^தியாகத்தின் இயல்பையும் பிரித்துக் கேட்க விரும்புகிறேன். (*சந்நியாசம் = துறவு. ^தியாகம் = விடுதல்)
+  - source: gita-press-hindi
+title: "Chapter 18: Moksha Sannyasa Yoga"

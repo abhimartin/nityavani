@@ -1,0 +1,21 @@
+id: gita-2-42
+track: gita
+slug: 2-42
+ref: "2.42"
+order: 89
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यामिमां पुष्पितां वाचं प्रवदन्त्यविपश्चितः ।
+    वेदवादरताः पार्थ नान्यदस्तीति वादिनः ॥ ४२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yāmimāṃ puṣpitāṃ vācaṃ pravadantyavipaścitaḥ |
+    vedavādaratāḥ pārtha nānyadastīti vādinaḥ || 42 ||
+translations:
+  - source: besant-1922
+    text: 'Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas, O Pârtha, saying: "There is naught but this";'
+  - source: bharati-tamil-gita
+    text: வேதங்களின் வெளியுரையில் மகிழ்வார் சிலர், பூக்களைப் போன்ற (அலங்காரச்) சொற்கள் பேசுகிறார்கள். தமது கொள்கையொழிய மற்றது பிழையென்கிறார்கள்.
+  - source: gita-press-hindi

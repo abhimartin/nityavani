@@ -1,0 +1,16 @@
+id: thirukkural-213
+track: thirukkural
+slug: "213"
+ref: Kural 213
+order: 213
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    புத்தே ளுலகத்தும் ஈண்டும் பெறலரிதே
+    ஒப்புரவின் நல்ல பிற.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      To 'due beneficence' no equal good we know,
+      Amid the happy gods, or in this world below.
+      It is difficult to obtain another good equal to benevolence either in this world or in that of the gods.

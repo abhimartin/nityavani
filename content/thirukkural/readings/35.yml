@@ -1,0 +1,16 @@
+id: thirukkural-35
+track: thirukkural
+slug: "35"
+ref: Kural 35
+order: 35
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அழுக்காறு அவாவெகுளி இன்னாச்சொல் நான்கும்
+    இழுக்கா இயன்றது அறம்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      'Tis virtue when, his footsteps sliding not through envy, wrath,
+      Lust, evil speech-these four, man onwards moves in ordered path.
+      That conduct is virtue which is free from these four things, viz, malice, desire, anger and bitter speech.

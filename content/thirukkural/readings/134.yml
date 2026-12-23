@@ -1,0 +1,16 @@
+id: thirukkural-134
+track: thirukkural
+slug: "134"
+ref: Kural 134
+order: 134
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    மறப்பினும் ஓத்துக் கொளலாகும் பார்ப்பான்
+    பிறப்பொழுக்கங் குன்றக் கெடும்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Though he forget, the Brahman may regain his Vedic lore;
+      Failing in 'decorum due,' birthright's gone for evermore.
+      A Brahman though he should forget the Vedas may recover it by reading; but, if he fail in propriety of conduct even his high birth will be destroyed.

@@ -1,0 +1,27 @@
+id: gita-8-3
+track: gita
+slug: 8-3
+ref: "8.3"
+order: 313
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    अक्षरं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते ।
+    भूतभावोद्भवकरो विसर्गः कर्मसंज्ञितः ॥ ३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    akṣaraṃ brahma paramaṃ svabhāvo'dhyātmamucyate |
+    bhūtabhāvodbhavakaro visargaḥ karmasaṃjñitaḥ || 3 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      The indestructible, the supreme is the Eternal; His essential nature is called Self-knowledge; the emanation that causes the birth of beings is named Action;
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீ பகவான் சொல்லுகிறான்:
+      அழிவற்ற பரம்பொருளே பிரம்மம், அதனியல்பை அறிதல் ஆத்ம ஞானமெனப்படும். உயிர்த் தன்மையை விளைவிக்கும் இயற்கை கர்மமெனப்படுகிறது.
+  - source: gita-press-hindi

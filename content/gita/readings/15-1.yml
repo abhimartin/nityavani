@@ -1,0 +1,28 @@
+id: gita-15-1
+track: gita
+slug: 15-1
+ref: "15.1"
+order: 552
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    ऊर्ध्वमूलमधःशाखमश्वत्थं प्राहुरव्ययम् ।
+    छन्दांसि यस्य पर्णानि यस्तं वेद स वेदवित् ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    ūrdhvamūlamadhaḥśākhamaśvatthaṃ prāhuravyayam |
+    chandāṃsi yasya parṇāni yastaṃ veda sa vedavit || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      With roots above, branches below, the Asvattha is said to be indestructible; the leaves of it are hymns; he who knoweth it is a Veda-knower.
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீபகவான் சொல்லுகிறான்:
+      *அவ்யக்தம் மேலே வேர்களும் கீழே கிளைகளுமுடையதோர் அரச மரத்தைப் போன்றது என்பர், அதன் இலைகளே வேதங்கள்; அதை அறிவோனே வேதமறிவோன். *(அவ்யக்தம் = ஜகத்தின் தெளிவுபடாத உள்நிலை)
+  - source: gita-press-hindi
+title: "Chapter 15: Purushottama Yoga"

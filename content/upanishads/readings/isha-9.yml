@@ -1,0 +1,18 @@
+id: upanishads-isha-9
+track: upanishads
+slug: isha-9
+ref: Isha 9
+order: 9
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    अन्धं तमः प्रविशन्ति येऽविद्यामुपासते ।
+    ततो भूय इव ते तमो य उ विद्यायाँ रताः ॥ ९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    andhaṃ tamaḥ praviśanti ye'vidyāmupāsate |
+    tato bhūya iva te tamo ya u vidyāyām̐ ratāḥ || 9 ||
+translations:
+  - source: paramananda-1919
+    text: They enter into blind darkness who worship Avidya (ignorance and delusion); they fall, as it were, into greater darkness who worship Vidya (knowledge).

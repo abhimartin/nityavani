@@ -1,0 +1,16 @@
+id: thirukkural-307
+track: thirukkural
+slug: "307"
+ref: Kural 307
+order: 307
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    சினத்தைப் பொருளென்று கொண்டவன் கேடு
+    நிலத்தறைந்தான் கைபிழையா தற்று.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The hand that smites the earth unfailing feels the sting;
+      So perish they who nurse their wrath as noble thing.
+      Destruction will come upon him who ragards anger as a good thing, as surely as the hand of him who strikes the ground will not fail.

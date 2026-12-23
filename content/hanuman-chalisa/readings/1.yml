@@ -1,0 +1,17 @@
+id: hanuman-chalisa-1
+track: hanuman-chalisa
+slug: "1"
+ref: Chaupai 1
+order: 3
+title: Chaupais
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    जय हनुमान ज्ञान गुन सागर ।
+    जय कपीस तिहुँ लोक उजागर ॥१॥
+transliteration:
+  source: generated-iast
+  text: |-
+    jaya hanumāna jñāna guna sāgara |
+    jaya kapīsa tihum̐ loka ujāgara ||1||
+translations: []

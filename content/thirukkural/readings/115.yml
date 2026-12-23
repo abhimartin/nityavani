@@ -1,0 +1,16 @@
+id: thirukkural-115
+track: thirukkural
+slug: "115"
+ref: Kural 115
+order: 115
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    கேடும் பெருக்கமும் இல்லல்ல நெஞ்சத்துக்
+    கோடாமை சான்றோர்க் கணி.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The gain and loss in life are not mere accident;
+      Just mind inflexible is sages' ornament.
+      Loss and gain come not without cause; it is the ornament of the wise to preserve evenness of mind (under both).

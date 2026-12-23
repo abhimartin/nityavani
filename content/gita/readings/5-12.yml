@@ -1,0 +1,21 @@
+id: gita-5-12
+track: gita
+slug: 5-12
+ref: "5.12"
+order: 216
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    युक्तः कर्मफलं त्यक्त्वा शान्तिमाप्नोति नैष्ठिकीम् ।
+    अयुक्तः कामकारेण फले सक्तो निबध्यते ॥ १२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yuktaḥ karmaphalaṃ tyaktvā śāntimāpnoti naiṣṭhikīm |
+    ayuktaḥ kāmakāreṇa phale sakto nibadhyate || 12 ||
+translations:
+  - source: besant-1922
+    text: The harmonised man, having abandoned the fruit of action, attaineth to the eternal Peace; the non-harmonised, impelled by desire, attached to fruit, are bound.
+  - source: bharati-tamil-gita
+    text: யோகத்தில் பொருந்தியவன் கர்மப் பயனைத் துறந்து நிஷ்டைக்குரிய சாந்தியை அடைகிறான். யோகத்தில் இணங்காதோன் விருப்பத்துக்கு வசமாய்ப் பயனிலே பற்றுதல் கொண்டு தளைப்படுகிறான்.
+  - source: gita-press-hindi

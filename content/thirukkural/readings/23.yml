@@ -1,0 +1,16 @@
+id: thirukkural-23
+track: thirukkural
+slug: "23"
+ref: Kural 23
+order: 23
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    இருமை வகைதெரிந்து ஈண்டுஅறம் பூண்டார்
+    பெருமை பிறங்கிற்று உலகு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Their greatness earth transcends, who, way of both worlds weighed,
+      In this world take their stand, in virtue's robe arrayed.
+      The greatness of those who have discovered the properties of both states of being, and renounced the world, shines forth on earth (beyond all others).

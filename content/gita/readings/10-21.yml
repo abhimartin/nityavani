@@ -1,0 +1,21 @@
+id: gita-10-21
+track: gita
+slug: 10-21
+ref: "10.21"
+order: 393
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    आदित्यानामहं विष्णुर्ज्योतिषां रविरंशुमान् ।
+    मरीचिर्मरुतामस्मि नक्षत्राणामहं शशी ॥ २१ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    ādityānāmahaṃ viṣṇurjyotiṣāṃ raviraṃśumān |
+    marīcirmarutāmasmi nakṣatrāṇāmahaṃ śaśī || 21 ||
+translations:
+  - source: besant-1922
+    text: Of the Adityas I am Vishnu; of radiances the glorious sun; I am Marîchi of the Maruts; of the asterisms the Moon am I.
+  - source: bharati-tamil-gita
+    text: ஆதித்யர்களில் நான் விஷ்ணு; ஒளிகளில் நான் கதிர் சான்ற ஞாயிறு; காற்றுகளில் மரீசி; நக்ஷத்திரங்களில் சந்திரன்.
+  - source: gita-press-hindi

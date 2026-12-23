@@ -1,0 +1,16 @@
+id: thirukkural-19
+track: thirukkural
+slug: "19"
+ref: Kural 19
+order: 19
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    தானம் தவம்இரண்டும் தங்கா வியன்உலகம்
+    வானம் வழங்கா தெனின்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If heaven its watery treasures ceases to dispense,
+      Through the wide world cease gifts, and deeds of 'penitence'.
+      If rain fall not, penance and alms-deeds will not dwell within this spacious world.

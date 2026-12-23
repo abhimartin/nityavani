@@ -1,0 +1,21 @@
+id: gita-1-29
+track: gita
+slug: 1-29
+ref: "1.29"
+order: 29
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    सीदन्ति मम गात्राणि मुखं च परिशुष्यति ।
+    वेपथुश्च शरीरे मे रोमहर्षश्च जायते ॥ २९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sīdanti mama gātrāṇi mukhaṃ ca pariśuṣyati |
+    vepathuśca śarīre me romaharṣaśca jāyate || 29 ||
+translations:
+  - source: besant-1922
+    text: My limbs fail and my mouth is parched, my body quivers, and my hair stands on end,
+  - source: bharati-tamil-gita
+    text: என் அவயங்கள் சோர்கின்றன. என் வாய் உலர்கிறது. என்னுடம்பு நடுங்குகிறது. மயிர் சிலிர்க்கிறது.
+  - source: gita-press-hindi

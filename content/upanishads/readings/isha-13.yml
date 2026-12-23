@@ -1,0 +1,18 @@
+id: upanishads-isha-13
+track: upanishads
+slug: isha-13
+ref: Isha 13
+order: 13
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    अन्यदेवाहुः सम्भवादन्यदाहुरसम्भवात् ।
+    इति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे ॥ १३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    anyadevāhuḥ sambhavādanyadāhurasambhavāt |
+    iti śuśruma dhīrāṇāṃ ye nastadvicacakṣire || 13 ||
+translations:
+  - source: paramananda-1919
+    text: By the worship of the Unmanifested one end is attained; by the worship of the manifested, another. Thus we have heard from the wise men who taught us this.

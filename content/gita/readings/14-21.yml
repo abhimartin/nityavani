@@ -1,0 +1,27 @@
+id: gita-14-21
+track: gita
+slug: 14-21
+ref: "14.21"
+order: 545
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अर्जुन उवाच ।
+    कैर्लिङ्गैस्त्रीन्गुणानेतानतीतो भवति प्रभो ।
+    किमाचारः कथं चैतांस्त्रीन्गुणानतिवर्तते ॥ २१ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    arjuna uvāca |
+    kairliṅgaistrīnguṇānetānatīto bhavati prabho |
+    kimācāraḥ kathaṃ caitāṃstrīnguṇānativartate || 21 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Arjuna said:
+      What are the marks of him who hath crossed over the three qualities, O Lord? How acteth he, and how doth he go beyond these three qualities?
+  - source: bharati-tamil-gita
+    text: |-
+      அர்ஜுனன் சொல்லுகிறான்:
+      இறைவனே, மூன்று குணங்களையுங் கடந்தோன் என்ன அடையாளங்களுடையவன்? எங்ஙனம் ஒழுகுவான்? இந்த மூன்று குணங்களையும் அவன் எங்ஙனம் கடக்கிறான்?
+  - source: gita-press-hindi

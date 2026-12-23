@@ -1,0 +1,21 @@
+id: gita-5-23
+track: gita
+slug: 5-23
+ref: "5.23"
+order: 227
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    शक्नोतीहैव यः सोढुं प्राक् शरीरविमोक्षणात् ।
+    कामक्रोधोद्भवं वेगं स युक्तः स सुखी नरः ॥ २३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śaknotīhaiva yaḥ soḍhuṃ prāk śarīravimokṣaṇāt |
+    kāmakrodhodbhavaṃ vegaṃ sa yuktaḥ sa sukhī naraḥ || 23 ||
+translations:
+  - source: besant-1922
+    text: He who is able to endure here on earth, ere he be liberated from the body, the force born from desire and passion, he is harmonised, he is a happy man.
+  - source: bharati-tamil-gita
+    text: சரீரம் நீங்குமுன்னர், இவ்வுலகத்திலேயே விருப்பத்தாலும் சினத்தாலும் விளையும் வேகத்தை எவன் பொறுக்க வல்லானோ அந்த மனிதன் யோகி, அவன் இன்பமுடையோன்.
+  - source: gita-press-hindi

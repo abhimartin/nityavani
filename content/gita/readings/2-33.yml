@@ -1,0 +1,21 @@
+id: gita-2-33
+track: gita
+slug: 2-33
+ref: "2.33"
+order: 80
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अथ चेत्त्वमिमं धर्म्यं सङ्ग्रामं न करिष्यसि ।
+    ततः स्वधर्मं कीर्तिं च हित्वा पापमवाप्स्यसि ॥ ३३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    atha cettvamimaṃ dharmyaṃ saṅgrāmaṃ na kariṣyasi |
+    tataḥ svadharmaṃ kīrtiṃ ca hitvā pāpamavāpsyasi || 33 ||
+translations:
+  - source: besant-1922
+    text: But if thou wilt not carry on this righteous warfare, then casting away thine own duty and thine honour, thou wilt incur sin.
+  - source: bharati-tamil-gita
+    text: அன்றி நீ இந்தத் தர்ம யுத்தத்தை நடத்தாமல் விடுவாயானால், அதனால் ஸ்வதர்மத்தையும், கீர்த்தியையும் கொன்று பாவத்தை யடைவாய்.
+  - source: gita-press-hindi

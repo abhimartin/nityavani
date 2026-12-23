@@ -1,0 +1,16 @@
+id: thirukkural-306
+track: thirukkural
+slug: "306"
+ref: Kural 306
+order: 306
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    சினமென்னும் சேர்ந்தாரைக் கொல்லி இனமென்னும்
+    ஏமப் புணையைச் சுடும்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Wrath, the fire that slayeth whose draweth near,
+      Will burn the helpful 'raft' of kindred dear.
+      The fire of anger will burn up even the pleasant raft of friendship.

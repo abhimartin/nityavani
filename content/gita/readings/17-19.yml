@@ -1,0 +1,23 @@
+id: gita-17-19
+track: gita
+slug: 17-19
+ref: "17.19"
+order: 614
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    मूढग्राहेणात्मनो यत्पीडया क्रियते तपः ।
+    परस्योत्सादनार्थं वा तत्तामसमुदाहृतम् ॥ १९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    mūḍhagrāheṇātmano yatpīḍayā kriyate tapaḥ |
+    parasyotsādanārthaṃ vā tattāmasamudāhṛtam || 19 ||
+translations:
+  - source: besant-1922
+    text: That austerity done under a deluded understanding, with self-torture, or with the object of destroying another, that is declared of darkness.
+  - source: bharati-tamil-gita
+    text: மூடக் கொள்கையுடன் தன்னைத்தான் துன்பப்படுத்திக் கொண்டு செய்வதும், பிறரைக் கெடுக்குமாறு செய்வதுமாகிய தவம் தாமச மெனப்படும்.
+  - source: gita-press-hindi
+alignment: uncertain
+alignment_note: "Besant 4th ed.: Sanskrit verse 19 is followed by Besant's label (20). The English reads as this verse's content; check against the scan before approving."

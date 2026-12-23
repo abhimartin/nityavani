@@ -1,0 +1,21 @@
+id: gita-10-23
+track: gita
+slug: 10-23
+ref: "10.23"
+order: 395
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    रुद्राणां शङ्करश्चास्मि वित्तेशो यक्षरक्षसाम् ।
+    वसूनां पावकश्चास्मि मेरुः शिखरिणामहम् ॥ २३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    rudrāṇāṃ śaṅkaraścāsmi vitteśo yakṣarakṣasām |
+    vasūnāṃ pāvakaścāsmi meruḥ śikhariṇāmaham || 23 ||
+translations:
+  - source: besant-1922
+    text: And of the Rudras Shañkara am I; Vittesha of the Yakshas and Râkshasas; and of the Vasus I am Pâvaka; Meru of high mountains am I.
+  - source: bharati-tamil-gita
+    text: ருத்திரர்களில் நான் சங்கரன்; இயக்கர் அரக்கருள் யான் குபேரன்; வசுக்களில் நான் தீ; மலைகளில் மேரு.
+  - source: gita-press-hindi

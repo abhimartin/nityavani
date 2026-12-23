@@ -1,0 +1,21 @@
+id: gita-3-35
+track: gita
+slug: 3-35
+ref: "3.35"
+order: 154
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् ।
+    स्वधर्मे निधनं श्रेयः परधर्मो भयावहः ॥ ३५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śreyānsvadharmo viguṇaḥ paradharmātsvanuṣṭhitāt |
+    svadharme nidhanaṃ śreyaḥ paradharmo bhayāvahaḥ || 35 ||
+translations:
+  - source: besant-1922
+    text: Better one's own duty, though destitute of merit, than the duty of another, well discharged. Better death in the discharge of one's own duty; the duty of another is full of danger.
+  - source: bharati-tamil-gita
+    text: நன்றாகச் செய்யப்படும் பர தர்மத்தைக் காட்டிலும் குணமற்றதெனினும், ஸ்வதர்மமே சிறந்தது. ஸ்வதர்மத்தில் இறந்துவிடினும் நன்றேயாம். பர தர்மம் பயத்துக்கிடமானது.
+  - source: gita-press-hindi

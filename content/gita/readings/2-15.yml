@@ -1,0 +1,21 @@
+id: gita-2-15
+track: gita
+slug: 2-15
+ref: "2.15"
+order: 62
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यं हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ ।
+    समदुःखसुखं धीरं सोऽमृतत्वाय कल्पते ॥ १५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yaṃ hi na vyathayantyete puruṣaṃ puruṣarṣabha |
+    samaduḥkhasukhaṃ dhīraṃ so'mṛtatvāya kalpate || 15 ||
+translations:
+  - source: besant-1922
+    text: The man whom these torment not, O chief of men, balanced in pain and pleasure, steadfast, he is fitted for immortality.
+  - source: bharati-tamil-gita
+    text: யாவன் இவற்றால் துயர்ப்படான். இன்பமுந்துன்பமும் நிகரெனக் கொள்வான், அந்த தீரன் சாகாதிருக்கத் தகுவான்.
+  - source: gita-press-hindi

@@ -1,0 +1,21 @@
+id: gita-1-13
+track: gita
+slug: 1-13
+ref: "1.13"
+order: 13
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    ततः शङ्खाश्च भेर्यश्च पणवानकगोमुखाः ।
+    सहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत् ॥ १३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    tataḥ śaṅkhāśca bheryaśca paṇavānakagomukhāḥ |
+    sahasaivābhyahanyanta sa śabdastumulo'bhavat || 13 ||
+translations:
+  - source: besant-1922
+    text: Then conches and kettledrums, tabors and drums and cowhorns, suddenly blared forth, and the sound was tumultuous.
+  - source: bharati-tamil-gita
+    text: அப்பால், சங்குகளும், பேரிகைகளும், தம்பட்டங்களும், பறைகளும், கொம்புகளும் திடீரென ஒலித்தன. அஃது பேரோசையாயிற்று.
+  - source: gita-press-hindi

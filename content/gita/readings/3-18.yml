@@ -1,0 +1,21 @@
+id: gita-3-18
+track: gita
+slug: 3-18
+ref: "3.18"
+order: 137
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन ।
+    न चास्य सर्वभूतेषु कश्चिदर्थव्यपाश्रयः ॥ १८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    naiva tasya kṛtenārtho nākṛteneha kaścana |
+    na cāsya sarvabhūteṣu kaścidarthavyapāśrayaḥ || 18 ||
+translations:
+  - source: besant-1922
+    text: For him there is no interest in things done, in this world, nor any in things not done, nor doth any object of his depend on any being.
+  - source: bharati-tamil-gita
+    text: அவனுக்குச் செய்கையில் யாதொரு பயனுமில்லை; செயலின்றி இருப்பதிலும் அவனுக்குப் பயனில்லை; எவ்விதப் பயனையுங் கருதி அவன் எந்த உயிரையுஞ் சார்ந்து நிற்பதில்லை.
+  - source: gita-press-hindi

@@ -1,0 +1,21 @@
+id: gita-1-45
+track: gita
+slug: 1-45
+ref: "1.45"
+order: 45
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अहो बत महत्पापं कर्तुं व्यवसिता वयम् ।
+    यद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः ॥ ४५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    aho bata mahatpāpaṃ kartuṃ vyavasitā vayam |
+    yadrājyasukhalobhena hantuṃ svajanamudyatāḥ || 45 ||
+translations:
+  - source: besant-1922
+    text: Alas! in committing a great sin are we engaged, we who are endeavouring to kill our kindred from greed of the pleasures of kingship.
+  - source: bharati-tamil-gita
+    text: அந்தோ! அரசவின்பத்தை விழைந்து சுற்றத்தாரைக் கொல்ல முற்படும் நாம் பெரிய பாவஞ்செய்யத் தலைப் பட்டோம்.
+  - source: gita-press-hindi

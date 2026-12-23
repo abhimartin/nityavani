@@ -1,0 +1,21 @@
+id: gita-7-13
+track: gita
+slug: 7-13
+ref: "7.13"
+order: 293
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    त्रिभिर्गुणमयैर्भावैरेभिः सर्वमिदं जगत् ।
+    मोहितं नाभिजानाति मामेभ्यः परमव्ययम् ॥ १३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    tribhirguṇamayairbhāvairebhiḥ sarvamidaṃ jagat |
+    mohitaṃ nābhijānāti māmebhyaḥ paramavyayam || 13 ||
+translations:
+  - source: besant-1922
+    text: All this world, deluded by these natures made by the three qualities, knoweth not Me, above these, imperishable.
+  - source: bharati-tamil-gita
+    text: இந்த மூன்று குணங்களாகிய எண்ணங்களால் இவ்வுலக மெல்லாம் மயங்கிப் போய், இவற்றினும் மேலாம் அழியாத இயல்பு கொண்ட என்னை உணராதிருக்கிறது.
+  - source: gita-press-hindi

@@ -1,0 +1,16 @@
+id: thirukkural-323
+track: thirukkural
+slug: "323"
+ref: Kural 323
+order: 323
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    ஒன்றாக நல்லது கொல்லாமை மற்றதன்
+    பின்சாரப் பொய்யாமை நன்று.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Alone, first of goods things, is 'not to slay';
+      The second is, no untrue word to say.
+      Not to destroy life is an incomparably (great) good next to it in goodness ranks freedom from falsehood.

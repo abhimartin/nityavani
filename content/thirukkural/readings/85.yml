@@ -1,0 +1,16 @@
+id: thirukkural-85
+track: thirukkural
+slug: "85"
+ref: Kural 85
+order: 85
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    வித்தும் இடல்வேண்டும் கொல்லோ விருந்தோம்பி
+    மிச்சில் மிசைவான் புலம்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Who first regales his guest, and then himself supplies,
+      O'er all his fields, unsown, shall plenteous harvests rise.
+      Is it necessary to sow the field of the man who, having feasted his guests, eats what may remain ?

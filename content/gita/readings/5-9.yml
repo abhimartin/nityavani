@@ -1,0 +1,21 @@
+id: gita-5-9
+track: gita
+slug: 5-9
+ref: "5.9"
+order: 213
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    प्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि ।
+    इन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन् ॥ ९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    pralapanvisṛjangṛhṇannunmiṣannimiṣannapi |
+    indriyāṇīndriyārtheṣu vartanta iti dhārayan || 9 ||
+translations:
+  - source: besant-1922
+    text: 'Speaking, giving, grasping, opening and closing the eyes, he holdeth: "The senses move among the objects of the senses."'
+  - source: bharati-tamil-gita
+    text: புலம்பினும், விடினும், வாங்கினும், இமைகளைத் திறப்பினும், மூடினும், "இந்திரியங்கள் தம்முடைய விஷயங்களில் சலிக்கின்றன" என்று கருதியிருக்கக் கடவான்.
+  - source: gita-press-hindi

@@ -1,0 +1,21 @@
+id: gita-6-42
+track: gita
+slug: 6-42
+ref: "6.42"
+order: 275
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अथवा योगिनामेव कुले भवति धीमताम् ।
+    एतद्धि दुर्लभतरं लोके जन्म यदीदृशम् ॥ ४२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    athavā yogināmeva kule bhavati dhīmatām |
+    etaddhi durlabhataraṃ loke janma yadīdṛśam || 42 ||
+translations:
+  - source: besant-1922
+    text: Or he may even be born into a family of wise Yogîs; but such a birth as that is most difficult to obtain in this world.
+  - source: bharati-tamil-gita
+    text: அல்லது, புத்திமான்களாகிய யோகிகளில் குலத்திலேயே பிறக்கிறான். இவ்வுலகில் இது போன்ற பிறவி யெய்துதல் மிகவும் அரிது.
+  - source: gita-press-hindi

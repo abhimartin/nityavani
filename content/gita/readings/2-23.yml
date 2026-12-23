@@ -1,0 +1,21 @@
+id: gita-2-23
+track: gita
+slug: 2-23
+ref: "2.23"
+order: 70
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः ।
+    न चैनं क्लेदयन्त्यापो न शोषयति मारुतः ॥ २३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    nainaṃ chindanti śastrāṇi nainaṃ dahati pāvakaḥ |
+    na cainaṃ kledayantyāpo na śoṣayati mārutaḥ || 23 ||
+translations:
+  - source: besant-1922
+    text: Weapons cleave him not, nor fire burneth him, nor waters wet him, nor wind drieth him away.
+  - source: bharati-tamil-gita
+    text: இவனை ஆயுதங்கள் வெட்டமாட்டா; தீ எரிக்காது; நீர் இவனை நனைக்காது; காற்று உலர்த்தாது.
+  - source: gita-press-hindi

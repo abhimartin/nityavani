@@ -1,0 +1,16 @@
+id: thirukkural-223
+track: thirukkural
+slug: "223"
+ref: Kural 223
+order: 223
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    இலனென்னும் எவ்வம் உரையாமை ஈதல்
+    குலனுடையான் கண்ணே யுள.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      'I've nought' is ne'er the high-born man's reply;
+      He gives to those who raise themselves that cry.
+      (Even in a low state) not to adopt the mean expedient of saying "I have nothing," but to give, is the characteristic of the mad of noble birth.

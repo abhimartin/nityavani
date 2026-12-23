@@ -1,0 +1,16 @@
+id: thirukkural-86
+track: thirukkural
+slug: "86"
+ref: Kural 86
+order: 86
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    செல்விருந்து ஓம்பி வருவிருந்து பார்த்திருப்பான்
+    நல்வருந்து வானத் தவர்க்கு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The guest arrived he tends, the coming guest expects to see;
+      To those in heavenly homes that dwell a welcome guest is he.
+      He who, having entertained the guests that have come, looks out for others who may yet come, will be a welcome guest to the inhabitants of heaven.

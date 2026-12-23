@@ -1,0 +1,27 @@
+id: gita-3-36
+track: gita
+slug: 3-36
+ref: "3.36"
+order: 155
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अर्जुन उवाच ।
+    अथ केन प्रयुक्तोऽयं पापं चरति पूरुषः ।
+    अनिच्छन्नपि वार्ष्णेय बलादिव नियोजितः ॥ ३६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    arjuna uvāca |
+    atha kena prayukto'yaṃ pāpaṃ carati pūruṣaḥ |
+    anicchannapi vārṣṇeya balādiva niyojitaḥ || 36 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Arjuna said:
+      But dragged on by what does a man commit sin, reluctantly indeed, O Varshneya, as it were by force constrained?
+  - source: bharati-tamil-gita
+    text: |-
+      அர்ஜுனன் சொல்லுகிறான்:
+      விருஷ்ணி குலத் தோன்றலே! மனிதனுக்கு இச்சையில்லாதபோதும் அவனை வலியக் கொண்டு புகுத்துவது போல் தூண்டிப் பாவம் செய்விப்பது யாது?
+  - source: gita-press-hindi

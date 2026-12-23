@@ -1,0 +1,21 @@
+id: gita-4-18
+track: gita
+slug: 4-18
+ref: "4.18"
+order: 180
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    कर्मण्यकर्म यः पश्येदकर्मणि च कर्म यः ।
+    स बुद्धिमान्मनुष्येषु स युक्तः कृत्स्नकर्मकृत् ॥ १८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    karmaṇyakarma yaḥ paśyedakarmaṇi ca karma yaḥ |
+    sa buddhimānmanuṣyeṣu sa yuktaḥ kṛtsnakarmakṛt || 18 ||
+translations:
+  - source: besant-1922
+    text: He who seeth inaction in action, and action in inaction, he is wise among men, he is harmonious, even while performing all action.
+  - source: bharati-tamil-gita
+    text: செய்கையில் செயலின்மையும், செயலின்மையில் செய்கையும் எவன் காணுகிறானோ, அவனே மனிதரில் அறிவுடையோன்; அவன் எத்தொழில் செய்கையிலும் யோகத்திலிருப்பான்.
+  - source: gita-press-hindi

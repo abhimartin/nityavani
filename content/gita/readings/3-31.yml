@@ -1,0 +1,21 @@
+id: gita-3-31
+track: gita
+slug: 3-31
+ref: "3.31"
+order: 150
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    ये मे मतमिदं नित्यमनुतिष्ठन्ति मानवाः ।
+    श्रद्धावन्तोऽनसूयन्तो मुच्यन्ते तेऽपि कर्मभिः ॥ ३१ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    ye me matamidaṃ nityamanutiṣṭhanti mānavāḥ |
+    śraddhāvanto'nasūyanto mucyante te'pi karmabhiḥ || 31 ||
+translations:
+  - source: besant-1922
+    text: Who abide ever in this teaching of Mine full of faith and free from caviling, they too are released from actions.
+  - source: bharati-tamil-gita
+    text: என்னுடைய இந்த நித்தியமான கொள்கையை எந்த மனிதர் சிரத்தையுடையோராய்ப் பொறாமையின்றிப் பின்பற்றுகிறார்களோ, அவர்களும் தொழில்களிலிருந்து விடுபடுகிறார்கள்.
+  - source: gita-press-hindi

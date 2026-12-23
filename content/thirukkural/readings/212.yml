@@ -1,0 +1,16 @@
+id: thirukkural-212
+track: thirukkural
+slug: "212"
+ref: Kural 212
+order: 212
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    தாளாற்றித் தந்த பொருளெல்லாம் தக்கார்க்கு
+    வேளாண்மை செய்தற் பொருட்டு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The worthy say, when wealth rewards their toil-spent hours,
+      For uses of beneficence alone 'tis ours.
+      All the wealth acquired with perseverance by the worthy is for the exercise of benevolence.

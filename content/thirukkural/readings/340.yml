@@ -1,0 +1,16 @@
+id: thirukkural-340
+track: thirukkural
+slug: "340"
+ref: Kural 340
+order: 340
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    புக்கில் அமைந்தின்று கொல்லோ உடம்பினுள்
+    துச்சில் இருந்த உயிர்க்கு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The soul in fragile shed as lodger courts repose:-
+      Is it because no home's conclusive rest it knows?
+      It seems as if the soul, which takes a temporary shelter in a body, had not attained a home.

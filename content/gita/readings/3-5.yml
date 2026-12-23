@@ -1,0 +1,21 @@
+id: gita-3-5
+track: gita
+slug: 3-5
+ref: "3.5"
+order: 124
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    न हि कश्चित्क्षणमपि जातु तिष्ठत्यकर्मकृत् ।
+    कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः ॥ ५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    na hi kaścitkṣaṇamapi jātu tiṣṭhatyakarmakṛt |
+    kāryate hyavaśaḥ karma sarvaḥ prakṛtijairguṇaiḥ || 5 ||
+translations:
+  - source: besant-1922
+    text: Nor can anyone, even for an instant, remain really actionless; for helplessly is everyone driven to action by the qualities born of nature.
+  - source: bharati-tamil-gita
+    text: எவனும் ஒரு கணப்பொழுதேனும் செய்கையின்றிருப்பதில்லை. இயற்கையில் விளையும் குணங்களே எல்லா உயிர்களையும் அவசரமாகத் தொழில் புரிவிக்கின்றன.
+  - source: gita-press-hindi

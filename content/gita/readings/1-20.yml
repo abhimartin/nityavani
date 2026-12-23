@@ -1,0 +1,21 @@
+id: gita-1-20
+track: gita
+slug: 1-20
+ref: "1.20"
+order: 20
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अथ व्यवस्थितान्दृष्ट्वा धार्तराष्ट्रान्कपिध्वजः ।
+    प्रवृत्ते शस्त्रसम्पाते धनुरुद्यम्य पाण्डवः ॥ २० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    atha vyavasthitāndṛṣṭvā dhārtarāṣṭrānkapidhvajaḥ |
+    pravṛtte śastrasampāte dhanurudyamya pāṇḍavaḥ || 20 ||
+translations:
+  - source: besant-1922
+    text: Then, beholding the sons of Dhritarâshtra standing arrayed, and flight of missiles about to begin, he whose crest is an ape, the son of Pându, took up his bow,
+  - source: bharati-tamil-gita
+    text: "அப்பால், (இரு திறத்தும்) அம்புகள் பறக்கத் தலைப்பட்டன. அப்போது குரங்குக் கொடியுயர்த்தி பார்த்தன் திருதராஷ்டிரக் கூட்டத்தாரை நோக்கி வில்லை யேந்திக் கொண்டு, கண்ணனைப் பார்த்துச் சொல்லுகிறான். அர்ஜுனன் சொல்லுகிறான்:"
+  - source: gita-press-hindi

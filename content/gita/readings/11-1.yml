@@ -1,0 +1,28 @@
+id: gita-11-1
+track: gita
+slug: 11-1
+ref: "11.1"
+order: 415
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अर्जुन उवाच ।
+    मदनुग्रहाय परमं गुह्यमध्यात्मसंज्ञितम् ।
+    यत्त्वयोक्तं वचस्तेन मोहोऽयं विगतो मम ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    arjuna uvāca |
+    madanugrahāya paramaṃ guhyamadhyātmasaṃjñitam |
+    yattvayoktaṃ vacastena moho'yaṃ vigato mama || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Arjuna said:
+      This word of the supreme Secret concerning the Self, Thou hast spoken out of compassion; by this my delusion is taken away.
+  - source: bharati-tamil-gita
+    text: |-
+      அர்ஜுனன் சொல்லுகிறான்:
+      என் மீதருள் பூண்டு, எனக்கிரங்கி, ஆத்ம ஞானமென்ற பரம ரகசியத்தை நீ எனக்கு உரைத்தது கேட்டு, என் மயக்கம் தீர்ந்து போயிற்று.
+  - source: gita-press-hindi
+title: "Chapter 11: Vishvarupa Darshana Yoga"

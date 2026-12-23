@@ -1,0 +1,21 @@
+id: gita-9-7
+track: gita
+slug: 9-7
+ref: "9.7"
+order: 345
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    सर्वभूतानि कौन्तेय प्रकृतिं यान्ति मामिकाम् ।
+    कल्पक्षये पुनस्तानि कल्पादौ विसृजाम्यहम् ॥ ७ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sarvabhūtāni kaunteya prakṛtiṃ yānti māmikām |
+    kalpakṣaye punastāni kalpādau visṛjāmyaham || 7 ||
+translations:
+  - source: besant-1922
+    text: All beings, O Kaunteya, enter my lower nature at the end of a world-age; at the beginning of a world-age again I emanate them.
+  - source: bharati-tamil-gita
+    text: குந்தி மகனே, கற்ப நாசத்தால் எல்லா உயிர்களும் என் இயல்பை எய்துகின்றன. மறுபடி கற்பத் தொடக்கத்தில் நான் அவற்றைப் படைக்கிறேன்.
+  - source: gita-press-hindi

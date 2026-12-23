@@ -1,0 +1,16 @@
+id: thirukkural-24
+track: thirukkural
+slug: "24"
+ref: Kural 24
+order: 24
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    உரனென்னும் தோட்டியான் ஓரைந்தும் காப்பான்
+    வரனென்னும் வைப்பிற்கோர் வித்து.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      He, who with firmness, curb the five restrains,
+      Is seed for soil of yonder happy plains.
+      He who guides his five senses by the hook of wisdom will be a seed in the world of heaven.

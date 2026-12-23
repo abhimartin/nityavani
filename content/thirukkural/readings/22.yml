@@ -1,0 +1,16 @@
+id: thirukkural-22
+track: thirukkural
+slug: "22"
+ref: Kural 22
+order: 22
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    துறந்தார் பெருமை துணைக்கூறின் வையத்து
+    இறந்தாரை எண்ணிக்கொண் டற்று.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      As counting those that from the earth have passed away,
+      'Tis vain attempt the might of holy men to say.
+      To describe the measure of the greatness of those who have forsaken the two-fold desires, is like counting the dead.

@@ -1,0 +1,21 @@
+id: gita-3-7
+track: gita
+slug: 3-7
+ref: "3.7"
+order: 126
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन ।
+    कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते ॥ ७ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yastvindriyāṇi manasā niyamyārabhate'rjuna |
+    karmendriyaiḥ karmayogamasaktaḥ sa viśiṣyate || 7 ||
+translations:
+  - source: besant-1922
+    text: But who, controlling the senses by the mind, O Arjuna, with the organs of action without attachment, performeth yoga by action, he is worthy.
+  - source: bharati-tamil-gita
+    text: அர்ஜுனா! எவன் இந்திரியங்களை மனத்தால் கட்டுப்படுத்திக் கொண்டு, கர்மேந்திரியங்களால் கர்ம யோகம் பண்ணுகிறானோ, அவன் சிறந்தவன்.
+  - source: gita-press-hindi

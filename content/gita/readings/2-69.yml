@@ -1,0 +1,21 @@
+id: gita-2-69
+track: gita
+slug: 2-69
+ref: "2.69"
+order: 116
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    या निशा सर्वभूतानां तस्यां जागर्ति संयमी ।
+    यस्यां जाग्रति भूतानि सा निशा पश्यतो मुनेः ॥ ६९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yā niśā sarvabhūtānāṃ tasyāṃ jāgarti saṃyamī |
+    yasyāṃ jāgrati bhūtāni sā niśā paśyato muneḥ || 69 ||
+translations:
+  - source: besant-1922
+    text: That which is the night of all beings, for the disciplined man is the time of waking; when other beings are waking, then is it night for the sage who seeth.
+  - source: bharati-tamil-gita
+    text: எல்லா உயிர்களுக்கும் இரவாகிய நேரத்தில், (தன்னைக் கட்டிய) முனி விழித்திருக்கிறான். மற்ற உயிர்கள் விழித்திருக்கும் நேரமெதுவோ அதுவே முனிக்கிரவு.
+  - source: gita-press-hindi

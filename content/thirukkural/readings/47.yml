@@ -1,0 +1,16 @@
+id: thirukkural-47
+track: thirukkural
+slug: "47"
+ref: Kural 47
+order: 47
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    இயல்பினான் இல்வாழ்க்கை வாழ்பவன் என்பான்
+    முயல்வாருள் எல்லாம் தலை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      In nature's way who spends his calm domestic days,
+      'Mid all that strive for virtue's crown hath foremost place.
+      Among all those who labour (for future happiness) he is greatest who lives well in the household state.

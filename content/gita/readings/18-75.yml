@@ -1,0 +1,21 @@
+id: gita-18-75
+track: gita
+slug: 18-75
+ref: "18.75"
+order: 698
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    व्यासप्रसादाच्छ्रुतवानेतद् गुह्यमहं परम् ।
+    योगं योगेश्वरात्कृष्णात्साक्षात्कथयतः स्वयम् ॥ ७५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    vyāsaprasādācchrutavānetad guhyamahaṃ param |
+    yogaṃ yogeśvarātkṛṣṇātsākṣātkathayataḥ svayam || 75 ||
+translations:
+  - source: besant-1922
+    text: By the favour of Vyâsa I listened to this secret and supreme yoga from the Lord of Yoga, Krishna Himself, speaking before mine eyes.
+  - source: bharati-tamil-gita
+    text: யோகக் கடவுளாகிய கண்ணன் இந்தப் பரம ரகசியமான யோகத்தைத் தான் நேராகவே சொல்லும்போது நான் அதை வியாசனருளால் கேட்டேன்.
+  - source: gita-press-hindi

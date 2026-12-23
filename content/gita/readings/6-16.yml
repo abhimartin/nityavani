@@ -1,0 +1,21 @@
+id: gita-6-16
+track: gita
+slug: 6-16
+ref: "6.16"
+order: 249
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः ।
+    न चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन ॥ १६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    nātyaśnatastu yogo'sti na caikāntamanaśnataḥ |
+    na cātisvapnaśīlasya jāgrato naiva cārjuna || 16 ||
+translations:
+  - source: besant-1922
+    text: Verily yoga is not for him who eateth too much, nor who abstaineth to excess, nor who is too much addicted to sleep, nor even to wakefulness, O Arjuna.
+  - source: bharati-tamil-gita
+    text: மிகைபட உண்போனுக்கு யோகமில்லை; உணவற்றோனுக்கு ஏகாந்தநிலை எய்தாது. மிகுதியாக உறங்குவோனுக்குமில்லை; அர்ஜுனா! மிகுதியாக விழிப்போனுக்கும் அஃதில்லை.
+  - source: gita-press-hindi

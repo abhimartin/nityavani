@@ -1,0 +1,29 @@
+id: gita-11-22
+track: gita
+slug: 11-22
+ref: "11.22"
+order: 436
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    रुद्रादित्या वसवो ये च साध्याः
+    विश्वेऽश्विनौ मरुतश्चोष्मपाश्च ।
+    गन्धर्वयक्षासुरसिद्धसङ्घाः
+    वीक्षन्ते त्वां विस्मिताश्चैव सर्वे ॥ २२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    rudrādityā vasavo ye ca sādhyāḥ
+    viśve'śvinau marutaścoṣmapāśca |
+    gandharvayakṣāsurasiddhasaṅghāḥ
+    vīkṣante tvāṃ vismitāścaiva sarve || 22 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Rudras, Vasus, Sâdhyas and Adityas,
+      Vishvas, the Ashvins, Maruts, Ushmapas,
+      Gandharvas, Yakshas, Siddhas, Asuras,
+      In wondering multitudes beholding Thee.
+  - source: bharati-tamil-gita
+    text: "*ருத்திரர், ஆதித்யர், வசுக்கள், சாத்யர், விசுவே தேவர், அசுவினி தேவர், மருத்துக்கள், ஊஷ்மபர், கந்தர்வர், யக்ஷர், அசுரர், சித்தர், இக்கூட்டத்தார்களெல்லாரும் நின்னை வியப்புடன் நோக்குகின்றனர். (*இங்கே கூறப்படும் ருத்திரர் முதலானோர் தேவ வகுப்புகளாவார்)"
+  - source: gita-press-hindi

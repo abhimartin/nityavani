@@ -1,0 +1,16 @@
+id: hanuman-chalisa-24
+track: hanuman-chalisa
+slug: "24"
+ref: Chaupai 24
+order: 26
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    भूत पिशाच निकट नहि आवै ।
+    महावीर जब नाम सुनावै ॥२४॥
+transliteration:
+  source: generated-iast
+  text: |-
+    bhūta piśāca nikaṭa nahi āvai |
+    mahāvīra jaba nāma sunāvai ||24||
+translations: []

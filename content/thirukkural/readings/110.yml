@@ -1,0 +1,16 @@
+id: thirukkural-110
+track: thirukkural
+slug: "110"
+ref: Kural 110
+order: 110
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    எந்நன்றி கொன்றார்க்கும் உய்வுண்டாம் உய்வில்லை
+    செய்ந்நன்றி கொன்ற மகற்கு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Who every good have killed, may yet destruction flee;
+      Who 'benefit' has killed, that man shall ne'er 'scape free!
+      He who has killed every virtue may yet escape; there is no escape for him who has killed a benefit.

@@ -1,0 +1,16 @@
+id: thirukkural-334
+track: thirukkural
+slug: "334"
+ref: Kural 334
+order: 334
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    நாளென ஒன்றுபோற் காட்டி உயிர்ஈரும்
+    வாளது உணர்வார்ப் பெறின்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      As 'day' it vaunts itself; well understood, 'tis knife',
+      That daily cuts away a portion from thy life.
+      Time, which shows itself (to the ignorant) as if it were something (real) is in the estimation of the wise (only) a saw which cuts down life.

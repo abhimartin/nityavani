@@ -1,0 +1,16 @@
+id: thirukkural-192
+track: thirukkural
+slug: "192"
+ref: Kural 192
+order: 192
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    பயனில பல்லார்முன் சொல்லல் நயனில
+    நட்டார்கண் செய்தலிற் றீது.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Words without sense, where many wise men hear, to pour
+      Than deeds to friends ungracious done offendeth more.
+      To speak useless things in the presence of many is a greater evil than to do unkind things towards friends.

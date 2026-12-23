@@ -1,0 +1,16 @@
+id: thirukkural-30
+track: thirukkural
+slug: "30"
+ref: Kural 30
+order: 30
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அந்தணர் என்போர் அறவோர்மற் றெவ்வுயிர்க்கும்
+    செந்தண்மை பூண்டொழுக லான்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Towards all that breathe, with seemly graciousness adorned they live;
+      And thus to virtue's sons the name of 'Anthanar' men give,
+      The virtuous are truly called Anthanar; because in their conduct towards all creatures they are clothed in kindness.

@@ -1,0 +1,21 @@
+id: gita-1-17
+track: gita
+slug: 1-17
+ref: "1.17"
+order: 17
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    काश्यश्च परमेष्वासः शिखण्डी च महारथः ।
+    धृष्टद्युम्नो विराटश्च सात्यकिश्चापराजितः ॥ १७ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    kāśyaśca parameṣvāsaḥ śikhaṇḍī ca mahārathaḥ |
+    dhṛṣṭadyumno virāṭaśca sātyakiścāparājitaḥ || 17 ||
+translations:
+  - source: besant-1922
+    text: And Kâshya, of the great bow and Shikhandî, the mighty car-warrior, Drishtadyumna and Virâta and Sâtyaki, the unconquered.
+  - source: bharati-tamil-gita
+    text: வில்லாளிகளில் மிகச் சிறந்த காசிராஜனும், மகாரதனாகிய சிகண்டியும், திருஷ்டத்யும்நனும், விராடனும், வெல்லப்படாத ஸாத்யகியும்,
+  - source: gita-press-hindi

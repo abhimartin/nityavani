@@ -1,0 +1,16 @@
+id: thirukkural-6
+track: thirukkural
+slug: "6"
+ref: Kural 6
+order: 6
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    பொறிவாயில் ஐந்தவித்தான் பொய்தீர் ஒழுக்க
+    நெறிநின்றார் நீடுவாழ் வார்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Long live they blest, who 've stood in path from falsehood freed;
+      His, 'Who quenched lusts that from the sense-gates five proceed'.
+      Those shall long proposer who abide in the faultless way of Him who has destroyed the five desires of the senses.

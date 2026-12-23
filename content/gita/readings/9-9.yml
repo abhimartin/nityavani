@@ -1,0 +1,21 @@
+id: gita-9-9
+track: gita
+slug: 9-9
+ref: "9.9"
+order: 347
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    न च मां तानि कर्माणि निबध्नन्ति धनञ्जय ।
+    उदासीनवदासीनमसक्तं तेषु कर्मसु ॥ ९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    na ca māṃ tāni karmāṇi nibadhnanti dhanañjaya |
+    udāsīnavadāsīnamasaktaṃ teṣu karmasu || 9 ||
+translations:
+  - source: besant-1922
+    text: Nor do these works bind me, O Dhananjaya, enthroned on high unattached to actions.
+  - source: bharati-tamil-gita
+    text: தனஞ்சயா! என்னை அத்தொழில்கள் தளையுறுத்தா, அவ்வினைகளிடையே நான் மேற்பட்டவன்போல் அமர்ந்திருக்கிறேன்.
+  - source: gita-press-hindi

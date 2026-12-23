@@ -1,0 +1,21 @@
+id: gita-3-12
+track: gita
+slug: 3-12
+ref: "3.12"
+order: 131
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    इष्टान्भोगान्हि वो देवा दास्यन्ते यज्ञभाविताः ।
+    तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः ॥ १२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    iṣṭānbhogānhi vo devā dāsyante yajñabhāvitāḥ |
+    tairdattānapradāyaibhyo yo bhuṅkte stena eva saḥ || 12 ||
+translations:
+  - source: besant-1922
+    text: '"For, nourished by sacrifice, the Shining Ones shall bestow on you the enjoyments you desire." A thief verily is he who enjoyeth what is given by Them without returning Them aught.'
+  - source: bharati-tamil-gita
+    text: வேள்வியில் பாவனை செய்யப்பட்ட தேவர் உங்களுக்கு விரும்பிய போகங்களையெல்லாம் தருவர். அவர்களுக்குக் கைம்மாறு செலுத்தாமல் அவர்கள் கொடுப்பதை உண்போன் கள்வனேயாவான்.
+  - source: gita-press-hindi

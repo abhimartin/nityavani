@@ -1,0 +1,21 @@
+id: gita-2-56
+track: gita
+slug: 2-56
+ref: "2.56"
+order: 103
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः ।
+    वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ॥ ५६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    duḥkheṣvanudvignamanāḥ sukheṣu vigataspṛhaḥ |
+    vītarāgabhayakrodhaḥ sthitadhīrmunirucyate || 56 ||
+translations:
+  - source: besant-1922
+    text: He whose mind is free from anxiety amid pains, indifferent amid pleasures, loosed from passion, fear and anger, is called a sage of stable mind.
+  - source: bharati-tamil-gita
+    text: '"துன்பங்களிலே மனங்கெடா தவனாய், இன்பங்களிலே ஆவலற் றவனாய் அச்சமும் சினமுந் தவிர்த்தவனாயின் அம்முனி, மதியிலே யுறுதி வாய்ந்தவ னென்ப."'
+  - source: gita-press-hindi

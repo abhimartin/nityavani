@@ -1,0 +1,16 @@
+id: thirukkural-70
+track: thirukkural
+slug: "70"
+ref: Kural 70
+order: 70
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    மகன்தந்தைக்கு ஆற்றும் உதவி இவன்தந்தை
+    என்நோற்றான் கொல்எனும் சொல்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      To sire, what best requital can by grateful child be done?
+      To make men say, 'What merit gained the father such a son?'
+      (So to act) that it may be said "by what great penance did his father beget him," is the benefit which a son should render to his father.

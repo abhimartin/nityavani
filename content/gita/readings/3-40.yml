@@ -1,0 +1,21 @@
+id: gita-3-40
+track: gita
+slug: 3-40
+ref: "3.40"
+order: 159
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    इन्द्रियाणि मनो बुद्धिरस्याधिष्ठानमुच्यते ।
+    एतैर्विमोहयत्येष ज्ञानमावृत्य देहिनम् ॥ ४० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    indriyāṇi mano buddhirasyādhiṣṭhānamucyate |
+    etairvimohayatyeṣa jñānamāvṛtya dehinam || 40 ||
+translations:
+  - source: besant-1922
+    text: The senses, the mind and the Reason are said to be its seat; by these enveloping wisdom, it bewilders the dweller in the body.
+  - source: bharati-tamil-gita
+    text: இந்திரியங்களும், மனமும், புத்தியும் இதற்கு நிலைக்களன் என்பர். இவற்றால் இது ஞானத்தைச் சூழ்ந்து மனிதனை மயங்குவிக்கிறது.
+  - source: gita-press-hindi

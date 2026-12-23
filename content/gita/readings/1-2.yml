@@ -1,0 +1,27 @@
+id: gita-1-2
+track: gita
+slug: 1-2
+ref: "1.2"
+order: 2
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    सञ्जय उवाच ।
+    दृष्ट्वा तु पाण्डवानीकं व्यूढं दुर्योधनस्तदा ।
+    आचार्यमुपसङ्गम्य राजा वचनमब्रवीत् ॥ २ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sañjaya uvāca |
+    dṛṣṭvā tu pāṇḍavānīkaṃ vyūḍhaṃ duryodhanastadā |
+    ācāryamupasaṅgamya rājā vacanamabravīt || 2 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Sanjaya said:
+      Having seen arrayed the army of the Pândavas, the Prince Duryodhana approached his teacher, and spake these words:
+  - source: bharati-tamil-gita
+    text: |-
+      சஞ்ஜயன் சொல்லுகிறான்:
+      அப்போது துரியோதனராஜன் அணிவகுத்து நின்ற பாண்டவர் படையைப் பார்த்துவிட்டு, ஆசாரிய (துரோண)னிடம் போய் (பின் வரும்) வார்த்தை சொல்லலாயினன்.
+  - source: gita-press-hindi

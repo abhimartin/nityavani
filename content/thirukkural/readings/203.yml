@@ -1,0 +1,16 @@
+id: thirukkural-203
+track: thirukkural
+slug: "203"
+ref: Kural 203
+order: 203
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அறிவினுள் எல்லாந் தலையென்ப தீய
+    செறுவார்க்கும் செய்யா விடல்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Even to those that hate make no return of ill;
+      So shalt thou wisdom's highest law, 'tis said, fulfil.
+      To do no evil to enemies will be called the chief of all virtues.

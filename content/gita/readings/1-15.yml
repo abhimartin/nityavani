@@ -1,0 +1,21 @@
+id: gita-1-15
+track: gita
+slug: 1-15
+ref: "1.15"
+order: 15
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    पाञ्चजन्यं हृषीकेशो देवदत्तं धनञ्जयः ।
+    पौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः ॥ १५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    pāñcajanyaṃ hṛṣīkeśo devadattaṃ dhanañjayaḥ |
+    pauṇḍraṃ dadhmau mahāśaṅkhaṃ bhīmakarmā vṛkodaraḥ || 15 ||
+translations:
+  - source: besant-1922
+    text: Pânchajanya by Hrishîkesha, and Devadatta by Dhananjaya. Vrikodara of terrible deeds blew his mighty conch, Paundra;
+  - source: bharati-tamil-gita
+    text: கண்ணன் பாஞ்ஜசன்யத்தை யூதினான். வேத தத்தம் என்ற சங்கை தனஞ்ஜெயன் ஒலித்தான்; அஞ்சுதற்குரிய செயல்களையுடைய ஓநாய் வயிற்று வீமன் பெளண்ட்ரம் என்ற பெருஞ்சங்கை யூதினான்.
+  - source: gita-press-hindi

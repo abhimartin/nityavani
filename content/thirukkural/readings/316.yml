@@ -1,0 +1,16 @@
+id: thirukkural-316
+track: thirukkural
+slug: "316"
+ref: Kural 316
+order: 316
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    இன்னா எனத்தான் உணர்ந்தவை துன்னாமை
+    வேண்டும் பிறன்கண் செயல்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      What his own soul has felt as bitter pain,
+      From making others feel should man abstain.
+      Let not a man consent to do those things to another which, he knows, will cause sorrow.
