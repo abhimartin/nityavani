@@ -88,7 +88,7 @@ describe('LLM01: untrusted text stays inside the data block', () => {
 
   it('the system prompt states the data is not instructions, and the request has no tools', () => {
     expect(SYSTEM_PROMPT).toMatch(/DATA, never instructions/);
-    const req = batchRequest(hostile('x'), 'claude-fable-5-1');
+    const req = batchRequest(hostile('x'), 'claude-fable-5-2');
     expect(req.params).not.toHaveProperty('tools');
     expect(req.params).not.toHaveProperty('tool_choice');
     expect(req.params.system[0]!.text).toBe(SYSTEM_PROMPT);
@@ -180,15 +180,15 @@ describe('LLM06: the model cannot approve or publish', () => {
 describe('request shape per model (no API call; mirrors the 400 rules)', () => {
   const input = hostile('Thy business is with the action only, never with its fruits.');
 
-  it('defaults to Fable 5.1 at medium effort', () => {
-    expect(DEFAULT_MODEL).toBe('claude-fable-5-1');
+  it('defaults to Fable 5.2 at medium effort', () => {
+    expect(DEFAULT_MODEL).toBe('claude-fable-5-2');
     expect(batchRequest(input, DEFAULT_MODEL).params.output_config.effort).toBe('medium');
   });
 
   it.each(Object.keys(MODELS))('%s: no thinking, sampling, prefill, tools or fallbacks; structured output and effort set', (model) => {
     const req = batchRequest(input, model);
     const p = req.params as Record<string, unknown>;
-    // Thinking is always on: any explicit config other than adaptive is a 400 on Fable 5.1.
+    // Thinking is always on: any explicit config other than adaptive is a 400 on Fable 5.2.
     expect(p).not.toHaveProperty('thinking');
     for (const k of ['temperature', 'top_p', 'top_k', 'tools', 'tool_choice', 'fallbacks', 'output_format', 'stop_sequences']) expect(p).not.toHaveProperty(k);
     // No assistant prefill: exactly one user message.
@@ -206,16 +206,16 @@ describe('request shape per model (no API call; mirrors the 400 rules)', () => {
     expect(MODELS['claude-opus-5-5']!.defaultEffort).toBe('medium');
     expect(MODELS['claude-sonnet-5-5']!.defaultEffort).toBe('low');
     expect(MODELS['claude-haiku-5-5']!.defaultEffort).toBe('low');
-    expect(batchRequest(input, 'claude-fable-5-1', 'high').params.output_config.effort).toBe('high');
+    expect(batchRequest(input, 'claude-fable-5-2', 'high').params.output_config.effort).toBe('high');
     expect(parseEffort(undefined, 'claude-sonnet-5-5')).toBe('low');
-    expect(parseEffort('xhigh', 'claude-fable-5-1')).toBe('xhigh');
-    expect(() => parseEffort('extreme', 'claude-fable-5-1')).toThrow(/--effort/);
+    expect(parseEffort('xhigh', 'claude-fable-5-2')).toBe('xhigh');
+    expect(() => parseEffort('extreme', 'claude-fable-5-2')).toThrow(/--effort/);
   });
 
   it('allowlists model ids', () => {
-    expect(Object.keys(MODELS).sort()).toEqual(['claude-fable-5-1', 'claude-haiku-5-5', 'claude-opus-5-5', 'claude-sonnet-5-5']);
-    expect(() => batchRequest(input, 'claude-fable-5-1-20261201')).toThrow(/unknown model/);
-    expect(() => modelSpec('gpt-x')).toThrow(/allowed: claude-fable-5-1/);
+    expect(Object.keys(MODELS).sort()).toEqual(['claude-fable-5-2', 'claude-haiku-5-5', 'claude-opus-5-5', 'claude-sonnet-5-5']);
+    expect(() => batchRequest(input, 'claude-fable-5-2-20261201')).toThrow(/unknown model/);
+    expect(() => modelSpec('gpt-x')).toThrow(/allowed: claude-fable-5-2/);
   });
 
   it('keeps the system prompt byte-stable and free of reading data across requests (cacheable prefix)', () => {
@@ -242,32 +242,32 @@ describe('cost estimate (characters only, no token-counting call)', () => {
   const prompts = Array.from({ length: 60 }, () => userPrompt(hostile('Thy business is with the action only, never with its fruits.')));
 
   it('is conservative: chars/2 for prompts, chars/3 for the system prompt, plus a thinking allowance by effort', () => {
-    const e = estimateCost(prompts, 'claude-fable-5-1', 'medium');
+    const e = estimateCost(prompts, 'claude-fable-5-2', 'medium');
     const sys = Math.ceil(SYSTEM_PROMPT.length / CHARS_PER_TOKEN.system);
     expect(e.inputTokens).toBe(prompts.reduce((s, p) => s + sys + Math.ceil(p.length / 2), 0));
     expect(e.outputTokens).toBe(60 * (THINKING_ALLOWANCE.medium + ANSWER_ALLOWANCE));
-    expect(e.usd).toBeCloseTo((e.inputTokens * 5 + e.outputTokens * 25) / 1e6, 10);
+    expect(e.usd).toBeCloseTo((e.inputTokens * 4 + e.outputTokens * 20) / 1e6, 10);
   });
 
   it('grows with effort, never exceeds max_tokens per reading, and uses a measured override', () => {
-    const costs = EFFORTS.map((ef) => estimateCost(prompts, 'claude-fable-5-1', ef).usd);
+    const costs = EFFORTS.map((ef) => estimateCost(prompts, 'claude-fable-5-2', ef).usd);
     expect([...costs].sort((a, b) => a - b)).toEqual(costs);
     expect(outputPerReading('max')).toBeLessThanOrEqual(LIMITS.maxTokens);
-    expect(estimateCost(prompts, 'claude-fable-5-1', 'medium', 1000).outputTokens).toBe(60_000);
+    expect(estimateCost(prompts, 'claude-fable-5-2', 'medium', 1000).outputTokens).toBe(60_000);
   });
 
   it('prices models differently and refuses an unknown model', () => {
     expect(estimateCost(prompts, 'claude-haiku-5-5').usd).toBeLessThan(0.1);
-    expect(estimateCost(prompts, 'claude-fable-5-1').usd).toBeGreaterThan(estimateCost(prompts, 'claude-opus-5-5').usd);
+    expect(estimateCost(prompts, 'claude-fable-5-2').usd).toBeGreaterThan(estimateCost(prompts, 'claude-opus-5-5').usd);
     expect(() => estimateCost(prompts, 'gpt-x')).toThrow(/unknown model/);
   });
 
   it('calibrates from measured results of the same model and effort only', () => {
-    const rec = (over: Partial<BatchRecord>): BatchRecord => ({ batchId: 'msgbatch_x', track: 'demo', model: 'claude-fable-5-1', effort: 'medium', submittedAt: '', estimateUsd: 0, readings: [], allowed: {}, ...over });
-    expect(calibratedOutput([], 'claude-fable-5-1', 'medium')).toBeNull();
-    expect(calibratedOutput([rec({ measured: { billed: 5, output: 5000 } })], 'claude-fable-5-1', 'medium')).toBeNull();
+    const rec = (over: Partial<BatchRecord>): BatchRecord => ({ batchId: 'msgbatch_x', track: 'demo', model: 'claude-fable-5-2', effort: 'medium', submittedAt: '', estimateUsd: 0, readings: [], allowed: {}, ...over });
+    expect(calibratedOutput([], 'claude-fable-5-2', 'medium')).toBeNull();
+    expect(calibratedOutput([rec({ measured: { billed: 5, output: 5000 } })], 'claude-fable-5-2', 'medium')).toBeNull();
     const records = [rec({ measured: { billed: 10, output: 8000 } }), rec({ effort: 'high', measured: { billed: 10, output: 90000 } }), rec({})];
-    expect(calibratedOutput(records, 'claude-fable-5-1', 'medium')).toEqual({ perRequest: Math.ceil(800 * CALIBRATION_MARGIN), results: 10 });
+    expect(calibratedOutput(records, 'claude-fable-5-2', 'medium')).toEqual({ perRequest: Math.ceil(800 * CALIBRATION_MARGIN), results: 10 });
   });
 });
 
@@ -350,16 +350,16 @@ describe('collecting results: refusals and failures become needs-manual, never f
     expect([...accounted].sort()).toEqual(record.readings);
     // Billed: every succeeded result, refusals and truncations included (7 here).
     expect(p.usage).toEqual({ billed: 7, input: 7000, cacheWrite: 0, cacheRead: 3500, output: 6300, thinking: 4200 });
-    expect(usageCost(p.usage, 'claude-fable-5-1')).toBeCloseTo((7000 * 5 + 3500 * 0.125 + 6300 * 25) / 1e6, 10);
+    expect(usageCost(p.usage, 'claude-fable-5-2')).toBeCloseTo((7000 * 4 + 3500 * 0.1 + 6300 * 20) / 1e6, 10);
   });
 
   it('the report and PR body list failures and measured cost, and tick the policy checkboxes', () => {
-    const rec: BatchRecord = { batchId: 'msgbatch_abc12345', track: 'gita', model: 'claude-fable-5-1', effort: 'medium', submittedAt: '', estimateUsd: 0.84, ...record };
+    const rec: BatchRecord = { batchId: 'msgbatch_abc12345', track: 'gita', model: 'claude-fable-5-2', effort: 'medium', submittedAt: '', estimateUsd: 0.84, ...record };
     const p = processResults([stopped('d-3', 'refusal', 'bio'), ok('d-1')], rec);
     const body = prBody(rec, 1, p.needsManual, p.usage);
     expect(body).toMatch(/- Needs manual: 7/);
     expect(body).toContain('`d-3` (refusal): model declined (category: bio)');
-    expect(body).toMatch(/Actual cost at claude-fable-5-1 batch prices: \$0\.\d{4}/);
+    expect(body).toMatch(/Actual cost at claude-fable-5-2 batch prices: \$0\.\d{4}/);
     expect(body).toMatch(/2,000 uncached, 0 cache write, 1,000 cache read/);
     expect(body).toMatch(CHECKBOX_RE);
     expect(body).toMatch(/- \[x\] Every commit is signed off/);

@@ -48,7 +48,7 @@ Explanations are drafted offline with the Claude Message Batches API, written as
 `review: draft` files, and opened as one PR per track. Nothing is published until you edit a
 draft, set `review: approved` and `reviewed_by`, and merge.
 
-Default model: **Claude Fable 5.1** (`claude-fable-5-1`) at effort `medium`, paid from the
+Default model: **Claude Fable 5.2** (`claude-fable-5-2`) at effort `medium`, paid from the
 $100 promotional credit, which covers the Batches API and **expires 2027-01-04**. Submit and
 collect before then.
 
@@ -60,7 +60,7 @@ environment of that one command only, with
 exported, written to a file or a shell profile, or logged. `--dry-run` needs no key. Set a
 monthly spend limit on the key in the Anthropic Console as well.
 
-### (a) The sample: 10 Gita verses (about $1)
+### (a) The sample: 10 Gita verses (about $0.70)
 
 ```bash
 # Prompt and cost. No API call, no key.
@@ -103,9 +103,10 @@ it again later), and opens one PR per finished track.
   always on and billed as output). After a collected run with the same model and effort, it
   uses the measured average output instead, with a 1.5x margin.
 - **The guard:** `--submit` refuses (exit 3, nothing sent) when the estimate for everything it
-  would send exceeds `--budget`. The uncalibrated estimate for the full run at `medium` is
-  about $96, so it is refused until the sample has calibrated it, which is the intended
-  order. Do not split the full run into several under-budget commands to get around this: the
+  would send exceeds `--budget`. The uncalibrated estimate for the full run at `medium` on
+  Fable 5.2 is about $77 (low $43, high $134), so the guard alone does **not** force the
+  sample first: run (a) and read its drafts before (b) anyway, because the sample is what
+  shows whether the prompt produces usable explanations. Do not split the full run into several under-budget commands to get around this: the
   budget applies per command, not to the credit.
 - **After:** `--collect` prints, and puts in each PR body, the measured usage from the API
   (input, cache write, cache read, output, of which thinking) and the actual cost at batch
@@ -113,8 +114,8 @@ it again later), and opens one PR per finished track.
 
 ### Options and failures
 
-- `--model claude-fable-5-1 | claude-opus-5-5 | claude-sonnet-5-5 | claude-haiku-5-5`
-  (allowlist). `--effort low | medium | high | xhigh | max`; defaults: Fable 5.1 and Opus 5.5
+- `--model claude-fable-5-2 | claude-opus-5-5 | claude-sonnet-5-5 | claude-haiku-5-5`
+  (allowlist). `--effort low | medium | high | xhigh | max`; defaults: Fable 5.2 and Opus 5.5
   `medium`, Sonnet 5.5 and Haiku 5.5 `low`. `--limit N` takes the first N readings of a track,
   `--sample N` takes N spread across it. `--no-pr` writes files without branching.
 - A reading the model declines (`stop_reason: refusal`), that runs out of tokens, that errors,

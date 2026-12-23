@@ -51,17 +51,17 @@ export interface ModelSpec {
 
 /**
  * The models --model accepts (an allowlist: a typo or a retired id fails before
- * anything is sent). Standard prices per MTok, Dec 2026: Fable 5.1 $10 / $50 (cache
- * read $0.25), Opus 5.5 $4 / $20 ($0.20), Sonnet 5.5 $2 / $10 ($0.20), Haiku 5.5
+ * anything is sent). Standard prices per MTok, Dec 2026: Fable 5.2 $8 / $40 (cache
+ * read $0.20), Opus 5.5 $4 / $20 ($0.20), Sonnet 5.5 $2 / $10 ($0.20), Haiku 5.5
  * $0.10 / $0.50 ($0.01). Halved below for the Batches API.
  *
  * Request shape is the same for all four, deliberately: none accepts temperature,
  * top_p or top_k, none accepts an assistant prefill, none accepts forced tool_choice,
- * and on all four omitting `thinking` runs adaptive thinking (Fable 5.1 and Opus 5.5
+ * and on all four omitting `thinking` runs adaptive thinking (Fable 5.2 and Opus 5.5
  * reject any attempt to disable it). The only per-model knob is effort:
  *
- * - Fable 5.1 `medium`: a 60-150 word explanation of one verse is not a hard reasoning
- *   task; the default `high` roughly doubles thinking (billed as output at $25/MTok
+ * - Fable 5.2 `medium`: a 60-150 word explanation of one verse is not a hard reasoning
+ *   task; the default `high` roughly doubles thinking (billed as output at $20/MTok
  *   batch) for prose that is mostly limited by the source text, and would put the full
  *   run over the $100 credit. `--effort high` stays available for a re-run of the
  *   readings a reviewer finds weak.
@@ -69,14 +69,14 @@ export interface ModelSpec {
  * - Sonnet 5.5 and Haiku 5.5 `low`: the cheap routes; short, chat-like output.
  */
 export const MODELS: Record<string, ModelSpec> = {
-  'claude-fable-5-1': { batch: { input: 5.0, output: 25.0, cacheRead: 0.125 }, defaultEffort: 'medium' },
+  'claude-fable-5-2': { batch: { input: 4.0, output: 20.0, cacheRead: 0.1 }, defaultEffort: 'medium' },
   'claude-opus-5-5': { batch: { input: 2.0, output: 10.0, cacheRead: 0.1 }, defaultEffort: 'medium' },
   'claude-sonnet-5-5': { batch: { input: 1.0, output: 5.0, cacheRead: 0.1 }, defaultEffort: 'low' },
   'claude-haiku-5-5': { batch: { input: 0.05, output: 0.25, cacheRead: 0.005 }, defaultEffort: 'low' },
 };
 
 /** The most capable widely released model; the owner's promotional credit covers it. */
-export const DEFAULT_MODEL = 'claude-fable-5-1';
+export const DEFAULT_MODEL = 'claude-fable-5-2';
 
 export function modelSpec(model: string): ModelSpec {
   const spec = MODELS[model];
@@ -101,11 +101,14 @@ export const LIMITS = { minWords: 40, maxWords: 170, maxChars: 1400, maxTokens: 
 /**
  * The system prompt. Byte-stable on purpose: it is identical for every request in every
  * batch and carries nothing from a reading, so it is the cacheable prefix (cache reads
- * on Fable 5.1 cost 2.5% of input). Do not interpolate dates, counts or ids into it.
+ * on Fable 5.2 cost 2.5% of input). Do not interpolate dates, counts or ids into it.
  *
- * Written for Fable 5.1: it states the goal and the reasons for each constraint rather
+ * Written for Fable 5.2: it states the goal and the reasons for each constraint rather
  * than a long list of rules, since prompts written for older models tend to be
  * over-prescriptive for it. The injection paragraph is unchanged and must stay.
+ * Do not add a "don't deliberate" or "answer briefly" line to cut thinking cost: per the
+ * Fable 5.2 migration guide, 5.2 keeps thinking at `medium` and above regardless. Lower
+ * `--effort` instead; that is the only lever that works.
  */
 export const SYSTEM_PROMPT = `You write short plain-language explanations of Hindu scripture for Nityavani, a free daily reading app. Readers are ordinary people of every tradition and none, often reading on a phone in a minute or two. The aim is that someone who has just read the verse and its translation comes away understanding what it says and why it might matter, without being told what to believe.
 
@@ -285,7 +288,7 @@ export interface CostEstimate {
 
 /**
  * Thinking tokens allowed per reading in the estimate, by effort. Thinking is always on
- * and is billed as output, so on Fable 5.1 it is most of the cost. These are deliberately
+ * and is billed as output, so on Fable 5.2 it is most of the cost. These are deliberately
  * generous for a 60-150 word answer (the model usually thinks far less on a task this
  * small) and are capped so thinking + answer never exceeds `LIMITS.maxTokens`. Calibrate
  * against the measured average that --collect prints after the sample run.
@@ -301,7 +304,7 @@ export const ANSWER_ALLOWANCE = 600;
  *   per character (often more per syllable), and every prompt mixes Devanagari or Tamil
  *   with English and JSON, so /2 over-counts English and roughly matches the scripts;
  * - the English system prompt at 3 characters per token, where English usually runs at
- *   about 4 (the Fable 5.1 / Opus 4.7+ tokenizer uses up to 1.35x more than older ones);
+ *   about 4 (the Fable 5.2 / Opus 4.7+ tokenizer uses up to 1.35x more than older ones);
  * - every request pays full input price for the system prompt (no cache hits assumed).
  */
 export const CHARS_PER_TOKEN = { prompt: 2, system: 3 } as const;
