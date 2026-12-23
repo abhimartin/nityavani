@@ -1,0 +1,424 @@
+# Festival calendar for 2027.
+#
+# Every date was read from Drik Panchang's own 2027 pages (location: New Delhi, India,
+# its default) on 2026-12-23, and each entry cites the page it came from. Regional
+# dates that differ are given in regional_notes, again from Drik Panchang's regional
+# listings. An entry whose date could not be confirmed on the cited page is
+# `verified: false`, and the build leaves it out of the app until someone checks it.
+#
+# Dates are for India. Tithi-based festivals can fall a day earlier in the Americas
+# because the tithi in force at local sunrise differs; the UI should say so.
+#
+# Readings link to reading ids in content/<track>/readings/. The significance text is
+# written for this project (CC BY-SA 4.0); nothing is copied from the panchang.
+year: 2027
+festivals:
+  - id: lohri
+    name: Lohri
+    dates: [2027-01-14]
+    regional_notes: Punjab, Haryana and Himachal Pradesh, on the eve of Makar Sankranti.
+    significance: >-
+      A winter bonfire festival marking the end of the coldest nights and the harvest of
+      the rabi crop. Families gather round the fire, offer sesame, jaggery and popcorn to
+      it, and sing.
+    source: Drik Panchang, Lohri 2027, https://www.drikpanchang.com/calendars/indian/sikh-festivals/lohri/lohri-date-time.html?year=2027
+    verified: true
+
+  - id: makar-sankranti
+    name: Makar Sankranti
+    native_name: मकर संक्रान्ति
+    dates: [2027-01-15]
+    regional_notes: >-
+      The same solar transit is Thai Pongal in Tamil Nadu (Bhogi on 14 January, Mattu
+      Pongal on 16 January), Uttarayan in Gujarat, Magh Bihu in Assam and Makaravilakku at
+      Sabarimala, all on 15 January in 2027. The Sankranti moment falls at 9:14 pm IST on
+      14 January, so the festival day is the 15th.
+    significance: >-
+      The Sun enters Makara (Capricorn) and begins its northward course, Uttarayana. It is
+      a day for holy baths, gifts of sesame and jaggery, kite flying in the west, and
+      thanksgiving for the harvest across India.
+    readings: [gita-9-26]
+    source: Drik Panchang, Makar Sankranti 2027, https://www.drikpanchang.com/sankranti/makar-sankranti-date-time.html?year=2027 and Thai Pongal 2027, https://www.drikpanchang.com/festivals/pongal/thai-pongal-date-time.html?year=2027
+    verified: true
+
+  - id: thai-pongal
+    name: Thai Pongal
+    native_name: தைப் பொங்கல்
+    dates: [2027-01-14, 2027-01-16]
+    regional_notes: >-
+      Tamil Nadu and Tamils everywhere. Bhogi on 14 January, Thai Pongal on 15 January,
+      Mattu Pongal on 16 January; Kaanum Pongal follows as a day of family visits.
+    significance: >-
+      The Tamil harvest festival at the start of the month of Thai. New rice is boiled with
+      milk and jaggery until it overflows, an offering to the Sun for the harvest, and the
+      next day the cattle who worked the fields are honoured.
+    readings: [thirukkural-1]
+    source: Drik Panchang, Bhogi Pandigai 2027, https://www.drikpanchang.com/festivals/pongal/bhogi-pandigai-date-time.html?year=2027 and Mattu Pongal 2027, https://www.drikpanchang.com/festivals/pongal/mattu-pongal-date-time.html?year=2027
+    verified: true
+
+  - id: thiruvalluvar-day
+    name: Thiruvalluvar Day
+    native_name: திருவள்ளுவர் தினம்
+    dates: [2027-01-16]
+    regional_notes: >-
+      A Tamil Nadu government observance on the day after Thai Pongal. Drik Panchang does
+      not list it, and holiday listings disagree between 15 and 16 January 2027, so this
+      stays unverified until the Tamil Nadu government's 2027 holiday notification is out.
+    significance: >-
+      Honours Thiruvalluvar, the poet of the Thirukkural, whose 1,330 couplets on virtue,
+      wealth and love are read across Tamil life and beyond.
+    readings: [thirukkural-1, thirukkural-2]
+    source: Not on Drik Panchang. Mattu Pongal (the day after Pongal) is 16 January per https://www.drikpanchang.com/festivals/pongal/mattu-pongal-date-time.html?year=2027 ; needs the Tamil Nadu government holiday list to confirm.
+    verified: false
+
+  - id: hanuman-jayanti-tamil-january
+    name: Hanumath Jayanthi (Tamil)
+    native_name: அனுமத் ஜெயந்தி
+    dates: [2027-01-07]
+    regional_notes: >-
+      Tamil Nadu observes Hanuman's birth on the new moon of Margazhi, so 2027 has two:
+      7 January and 27 December. North India keeps Chaitra Purnima (20 April 2027).
+    significance: >-
+      The Tamil observance of Hanuman's birth, kept on the Margazhi new moon with worship
+      at Hanuman shrines and recitation of his praises.
+    readings: [hanuman-chalisa-doha-1, hanuman-chalisa-1]
+    source: Drik Panchang, Tamil Hanumath Jayanthi 2027, https://www.drikpanchang.com/festivals/hanuman-jayanti/tamil-hanumath-jayanthi-date.html?year=2027
+    verified: true
+
+  - id: vasant-panchami
+    name: Vasant Panchami
+    native_name: वसन्त पञ्चमी
+    dates: [2027-02-11]
+    regional_notes: Saraswati Puja in Bengal, Odisha and Bihar falls on this day.
+    significance: >-
+      The fifth day of the bright half of Magha, welcoming spring. Saraswati, goddess of
+      learning, music and speech, is worshipped, and many children write their first
+      letters on this day.
+    readings: [upanishads-isha-1]
+    source: Drik Panchang, Vasant Panchami 2027, https://www.drikpanchang.com/festivals/vasant-panchami/vasant-panchami-puja-date-time.html?year=2027
+    verified: true
+
+  - id: maha-shivaratri
+    name: Maha Shivaratri
+    native_name: महाशिवरात्रि
+    dates: [2027-03-06]
+    significance: >-
+      The great night of Shiva, on the fourteenth night of the dark half of Phalguna.
+      Devotees fast, keep vigil through the night, and offer water, milk and bilva leaves to
+      the linga in four watches of worship.
+    readings: [upanishads-isha-1]
+    source: Drik Panchang, Maha Shivaratri 2027, https://www.drikpanchang.com/festivals/maha-shivaratri/maha-shivaratri-date-time.html?year=2027
+    verified: true
+
+  - id: holi
+    name: Holi
+    native_name: होली
+    dates: [2027-03-21, 2027-03-22]
+    regional_notes: Holika Dahan (the bonfire) on the evening of 21 March; colours on 22 March.
+    significance: >-
+      The spring festival of colours. The bonfire recalls Prahlada's protection and
+      Holika's burning, the triumph of devotion over arrogance; the next day people play
+      with colour, forgive old quarrels and share sweets.
+    source: Drik Panchang, Holika Dahan 2027, https://www.drikpanchang.com/festivals/holi/festivals-holika-dahan-timings.html?year=2027 and Holi 2027, https://www.drikpanchang.com/festivals/holi/festivals-holi-rangwali.html?year=2027
+    verified: true
+
+  - id: ugadi-gudi-padwa
+    name: Ugadi and Gudi Padwa
+    native_name: ಯುಗಾದಿ, गुढीपाडवा
+    dates: [2027-04-07]
+    regional_notes: >-
+      New Year for Karnataka, Andhra Pradesh and Telangana (Ugadi) and Maharashtra (Gudi
+      Padwa) on Chaitra Shukla Pratipada. Chaitra Navratri also begins this day. The Tamil,
+      Malayali, Punjabi and Bengali solar new years fall on 14 to 15 April instead.
+    significance: >-
+      The lunar new year, the first day of Chaitra. Homes are cleaned and decorated,
+      Ugadi pachadi mixes six tastes as a reminder that a year holds all of them, and in
+      Maharashtra a gudi, a raised flag of victory, is hoisted at the door.
+    source: Drik Panchang, Ugadi 2027, https://www.drikpanchang.com/telugu/festivals/ugadi/ugadi-newyear-date.html?year=2027 and Gudi Padwa 2027, https://www.drikpanchang.com/festivals/gudi-padwa/gudi-padwa-date-time.html?year=2027
+    verified: true
+
+  - id: puthandu-vishu-vaisakhi
+    name: Puthandu, Vishu and Vaisakhi
+    native_name: புத்தாண்டு, വിഷു, ਵਿਸਾਖੀ
+    dates: [2027-04-14, 2027-04-15]
+    regional_notes: >-
+      Puthandu (Tamil New Year) and Vaisakhi on 14 April, at Mesha Sankranti. Vishu Kani,
+      the Malayali first sight of the new year, is on 15 April.
+    significance: >-
+      The solar new year, when the Sun enters Mesha (Aries). Tamil homes lay out fruit and
+      flowers to be seen first in the morning; in Kerala the Vishu Kani tray of gold, rice,
+      konna flowers and a lamp is seen on waking; Punjab celebrates the wheat harvest.
+    readings: [thirukkural-1]
+    source: Drik Panchang, Puthandu 2027, https://www.drikpanchang.com/festivals/puthandu/tamil-newyear-date-time.html?year=2027 and Vishu Kani 2027, https://www.drikpanchang.com/festivals/vishu/vishu-kani-date-time.html?year=2027
+    verified: true
+
+  - id: rama-navami
+    name: Rama Navami
+    native_name: राम नवमी
+    dates: [2027-04-15]
+    significance: >-
+      The birth of Shri Rama on the ninth day of the bright half of Chaitra, closing
+      Chaitra Navratri. Temples read the Ramayana and the Ramcharitmanas, and his birth is
+      celebrated at midday, the hour it is said to have taken place.
+    readings: [ramcharitmanas-sundar-1]
+    source: Drik Panchang, Rama Navami 2027, https://www.drikpanchang.com/dashavatara/rama-navami/rama-navami-date-time.html?year=2027
+    verified: true
+
+  - id: hanuman-jayanti
+    name: Hanuman Jayanti
+    native_name: हनुमान जयन्ती
+    dates: [2027-04-20]
+    regional_notes: >-
+      North India keeps Chaitra Purnima (20 April). Andhra Pradesh and Telangana keep
+      Jyeshtha Krishna Dashami (31 May 2027); Karnataka keeps Margashirsha Shukla
+      Trayodashi (11 December 2027); Tamil Nadu keeps the Margazhi new moon (7 January and
+      27 December 2027).
+    significance: >-
+      The birth of Hanuman, servant of Rama and model of strength joined to humility.
+      Devotees visit Hanuman temples, offer sindoor, and recite the Hanuman Chalisa, often
+      many times over.
+    readings: [hanuman-chalisa-doha-1, hanuman-chalisa-1]
+    source: Drik Panchang, Hanuman Jayanti 2027, https://www.drikpanchang.com/festivals/hanuman-jayanti/hanuman-jayanti-date-time.html?year=2027 ; Telugu https://www.drikpanchang.com/telugu/festivals/hanuman-jayanthi/hanuman-jayanthi-date-time.html?year=2027 ; Kannada https://www.drikpanchang.com/kannada/festivals/hanuman-jayanti/hanuman-jayanti-date-time.html?year=2027
+    verified: true
+
+  - id: akshaya-tritiya
+    name: Akshaya Tritiya
+    native_name: अक्षय तृतीया
+    dates: [2027-05-09]
+    significance: >-
+      The third day of the bright half of Vaishakha, held to make lasting whatever good is
+      begun on it. A day for charity, new ventures and, in many families, buying gold.
+      Tradition counts it the first day of the Treta Yuga.
+    readings: [gita-2-47]
+    source: Drik Panchang, Akshaya Tritiya 2027, https://www.drikpanchang.com/festivals/akshaya-tritiya/akshaya-tritiya-date-time.html?year=2027
+    verified: true
+
+  - id: jagannath-ratha-yatra
+    name: Jagannath Ratha Yatra
+    native_name: ରଥଯାତ୍ରା
+    dates: [2027-07-05]
+    regional_notes: Centred on Puri, Odisha; celebrated by Jagannath temples worldwide.
+    significance: >-
+      Jagannath, Balabhadra and Subhadra are drawn through the streets of Puri on huge
+      wooden chariots by thousands of devotees, a festival where the deity comes out to
+      meet everyone, whoever they are.
+    readings: [gita-9-26]
+    source: Drik Panchang, Jagannath Rathyatra 2027, https://www.drikpanchang.com/festivals/ratha-yatra/jagannatha-rathayatra-date-time.html?year=2027
+    verified: true
+
+  - id: guru-purnima
+    name: Guru Purnima
+    native_name: गुरु पूर्णिमा
+    dates: [2027-07-18]
+    significance: >-
+      The full moon of Ashadha, kept in honour of Vyasa, compiler of the Vedas and author
+      of the Mahabharata, and of every teacher. Students thank their gurus, and many
+      traditions renew their vows on this day.
+    readings: [gita-4-7, upanishads-isha-1]
+    source: Drik Panchang, Guru Purnima 2027, https://www.drikpanchang.com/festivals/guru-purnima/guru-purnima-date-time.html?year=2027
+    verified: true
+
+  - id: tulsidas-jayanti
+    name: Tulsidas Jayanti
+    native_name: तुलसीदास जयन्ती
+    dates: [2027-08-08]
+    significance: >-
+      The birth anniversary of Goswami Tulsidas, the poet of the Ramcharitmanas and, by
+      tradition, of the Hanuman Chalisa, on the seventh day of the bright half of Shravana.
+    readings: [ramcharitmanas-sundar-1, hanuman-chalisa-doha-1]
+    source: Drik Panchang, Tulsidas Jayanti 2027, https://www.drikpanchang.com/hindu-saints/tulsidas/goswami-tulsidas-jayanti.html?year=2027
+    verified: true
+
+  - id: raksha-bandhan
+    name: Raksha Bandhan
+    native_name: रक्षा बन्धन
+    dates: [2027-08-17]
+    significance: >-
+      On the full moon of Shravana, sisters tie a rakhi on their brothers' wrists, and
+      brothers promise their protection.
+    source: Drik Panchang, Raksha Bandhan 2027, https://www.drikpanchang.com/festivals/raksha-bandhan/raksha-bandhan-date-time.html?year=2027
+    verified: true
+
+  - id: krishna-janmashtami
+    name: Krishna Janmashtami
+    native_name: कृष्ण जन्माष्टमी
+    dates: [2027-08-25]
+    regional_notes: >-
+      In 2027 Smarta and Vaishnava (including ISKCON) traditions keep the same day, 25
+      August, with the midnight puja at 12:01 to 12:45 am on 26 August (New Delhi); Dahi
+      Handi is on 26 August. Kerala's solar Ashtami Rohini is on 24 August.
+    significance: >-
+      The birth of Krishna at midnight on the eighth day of the dark half of Bhadrapada.
+      Devotees fast until midnight, sing bhajans, rock the infant Krishna's cradle, and read
+      the Bhagavad Gita, his teaching to Arjuna.
+    readings: [gita-4-7, gita-4-8]
+    source: Drik Panchang, Krishna Janmashtami 2027, https://www.drikpanchang.com/dashavatara/lord-krishna/krishna-janmashtami-date-time.html?year=2027 ; Ashtami Rohini https://www.drikpanchang.com/dashavatara/lord-krishna/solar-kerala-janmashtami-date-time.html?year=2027
+    verified: true
+
+  - id: ganesh-chaturthi
+    name: Ganesh Chaturthi
+    native_name: गणेश चतुर्थी
+    dates: [2027-09-04, 2027-09-14]
+    regional_notes: >-
+      Ganesh Chaturthi on 4 September; Anant Chaturdashi immersion (Ganesh Visarjan) on 14
+      September, though many families immerse after 1.5, 3, 5 or 7 days. Gowri Habba in
+      Karnataka is on 3 September.
+    significance: >-
+      The festival of Ganesha, remover of obstacles and lord of beginnings. Clay images
+      are welcomed into homes and public pandals, worshipped with modaks and durva grass,
+      and taken to the water at the end with a promise to return next year.
+    quiz_code: Y7RUUQN2
+    source: Drik Panchang, Ganesh Chaturthi 2027, https://www.drikpanchang.com/festivals/ganesh-chaturthi/ganesh-chaturthi-date-time.html?year=2027 and Ganesh Visarjan 2027, https://www.drikpanchang.com/festivals/ganesh-visarjan/ganesh-visarjan-date-time.html?year=2027
+    verified: true
+
+  - id: onam
+    name: Onam (Thiruvonam)
+    native_name: ഓണം
+    dates: [2027-09-12]
+    regional_notes: Kerala and Malayalis everywhere; the celebrations build over the ten days from Atham.
+    significance: >-
+      Kerala's harvest festival, welcoming the beloved king Mahabali on his yearly visit to
+      his people. Homes lay flower carpets (pookkalam), families share the Onam sadya feast,
+      and boat races and dances fill the season.
+    source: Drik Panchang, Thiruvonam 2027, https://www.drikpanchang.com/festivals/onam/onam-thiruvonam-date.html?year=2027
+    verified: true
+
+  - id: sharad-navratri
+    name: Sharad Navratri
+    native_name: शारदीय नवरात्रि
+    dates: [2027-09-30, 2027-10-08]
+    regional_notes: >-
+      Ghatasthapana on 30 September; Durga Ashtami on 7 October; Maha Navami on 8
+      October. In Tamil Nadu and Karnataka this is Golu or Dasara, with Saraswati and Ayudha
+      Puja on 9 October; in Gujarat, nine nights of garba.
+    significance: >-
+      Nine nights of worship of the Goddess in her nine forms, Durga, Lakshmi and
+      Saraswati, ending in her victory over Mahishasura. Families fast, sing, dance and
+      display dolls, and young girls are honoured as the Goddess.
+    source: Drik Panchang, Navratri 2027, https://www.drikpanchang.com/navratri/navratri-date.html?year=2027 and Maha Navami 2027, https://www.drikpanchang.com/navratri/durga-puja/maha-navami-date-time.html?year=2027
+    verified: true
+
+  - id: durga-puja
+    name: Durga Puja
+    native_name: দুর্গাপূজা
+    dates: [2027-10-05, 2027-10-10]
+    regional_notes: >-
+      Bengal, Assam, Odisha, Tripura and Bihar. Kalparambha and Bodhon on Shashthi, 5
+      October; Navpatrika Puja on 6 October; Maha Ashtami on 7 October; Bengal Maha Navami
+      on 9 October; Bengal Vijayadashami and Durga Visarjan on 10 October.
+    significance: >-
+      Bengal's great autumn festival: Durga comes home with her children for five days,
+      worshipped in pandals across the region with drums, lamps and feasts, and is given a
+      tearful farewell at the river.
+    source: Drik Panchang, Kalparambha 2027, https://www.drikpanchang.com/navratri/durga-puja/bengal/kalparambha-date-time.html?year=2027 and Bengal Vijayadashami 2027, https://www.drikpanchang.com/festivals/vijayadashami/bengal/vijayadashami-date-time.html?year=2027
+    verified: true
+
+  - id: dussehra
+    name: Dussehra (Vijayadashami)
+    native_name: विजयादशमी
+    dates: [2027-10-09]
+    regional_notes: Bengal keeps Vijayadashami on 10 October in 2027. Kerala's Vidyarambham, a child's first lesson, is also on 10 October.
+    significance: >-
+      The tenth day, celebrating Rama's victory over Ravana and the Goddess's victory over
+      Mahishasura. Effigies of Ravana burn in the north; elsewhere it is a day to begin
+      learning, worship tools and books, and greet elders.
+    readings: [ramcharitmanas-sundar-1, gita-18-66]
+    source: Drik Panchang, Vijayadashami 2027, https://www.drikpanchang.com/festivals/vijayadashami/vijayadashami-date-time.html?year=2027
+    verified: true
+
+  - id: karwa-chauth
+    name: Karwa Chauth
+    native_name: करवा चौथ
+    dates: [2027-10-18]
+    regional_notes: Mainly North and North-West India.
+    significance: >-
+      Married women fast from sunrise until moonrise for their husbands' long life, break
+      the fast on sighting the moon, and gather to hear the vrat katha together.
+    source: Drik Panchang, Karwa Chauth 2027, https://www.drikpanchang.com/festivals/karwa-chauth/karwa-chauth-date-time.html?year=2027
+    verified: true
+
+  - id: diwali
+    name: Diwali (Deepavali)
+    native_name: दीपावली
+    dates: [2027-10-27, 2027-10-31]
+    regional_notes: >-
+      Dhanteras on 27 October, Narak Chaturdashi on 28 October, Lakshmi Puja on 29 October,
+      Govardhan Puja and Bali Pratipada on 30 October, Bhai Dooj on 31 October. South India
+      celebrates Deepavali with the early-morning oil bath on Naraka Chaturdashi, 28
+      October; Bengal's Kali Puja is also on 28 October; Gujarat's Chopda Puja is on 29
+      October.
+    significance: >-
+      The festival of lights. Lamps welcome Lakshmi and recall Rama's return to Ayodhya and
+      Krishna's victory over Narakasura; homes are cleaned, families gather, and the new
+      business year begins for many.
+    readings: [ramcharitmanas-sundar-1, gita-4-8]
+    source: Drik Panchang, Diwali Lakshmi Puja 2027, https://www.drikpanchang.com/festivals/lakshmipuja/festivals-lakshmipuja-timings.html?year=2027 and Narak Chaturdashi 2027, https://www.drikpanchang.com/festivals/abhyangsnan/festivals-abhyangsnan-timings.html?year=2027
+    verified: true
+
+  - id: chhath-puja
+    name: Chhath Puja
+    native_name: छठ पूजा
+    dates: [2027-11-04]
+    regional_notes: >-
+      Bihar, Jharkhand, eastern Uttar Pradesh and Nepal's Terai, and their diaspora. The
+      four days of rituals (Nahay Khay, Kharna, Sandhya Arghya, Usha Arghya) centre on
+      Shashthi, 4 November, the evening offering to the setting Sun; the dawn offering
+      follows the next morning.
+    significance: >-
+      Worship of the Sun and Chhathi Maiya with a strict fast, often without water, ending
+      in offerings at the riverbank to the setting and the rising Sun. It is among the most
+      demanding and most loved festivals of eastern India.
+    source: Drik Panchang, Chhath Puja 2027, https://www.drikpanchang.com/festivals/chhath-puja/chhath-puja-date-time.html?year=2027
+    verified: true
+
+  - id: gita-jayanti
+    name: Gita Jayanti
+    native_name: गीता जयन्ती
+    dates: [2027-12-09]
+    regional_notes: Same day as Mokshada Ekadashi and, in Kerala, Guruvayur Ekadashi.
+    significance: >-
+      The day the Bhagavad Gita was spoken by Krishna to Arjuna on the field of
+      Kurukshetra, kept on the Ekadashi of the bright half of Margashirsha with readings of
+      the whole Gita.
+    readings: [gita-1-1, gita-18-66]
+    source: Drik Panchang, Gita Jayanti 2027, https://www.drikpanchang.com/festivals/gita-jayanti/gita-jayanti-date-time.html?year=2027
+    verified: true
+
+  - id: karthigai-deepam
+    name: Karthigai Deepam
+    native_name: கார்த்திகை தீபம்
+    dates: [2027-12-12]
+    regional_notes: Tamil Nadu, with the great beacon lit on the hill at Tiruvannamalai.
+    significance: >-
+      The Tamil festival of lamps in the month of Karthigai, recalling Shiva appearing as
+      an endless column of light. Rows of clay lamps are lit in every home and on the
+      Arunachala hill.
+    source: Drik Panchang, Karthigai Deepam 2027, https://www.drikpanchang.com/festivals/karthigai-deepam/karthigai-deepam-date-time.html?year=2027
+    verified: true
+
+  - id: margazhi-begins
+    name: Margazhi begins (Thiruppavai season)
+    native_name: மார்கழி
+    dates: [2027-12-17]
+    regional_notes: >-
+      Dhanu Sankranti is on 16 December 2027 at 4:42 pm IST. Whether the Tamil month of
+      Margazhi begins on the 16th or the 17th follows the Tamil rule for a Sankranti after
+      midday, which the cited page does not state; unverified until checked against a Tamil
+      panchangam.
+    significance: >-
+      The Tamil month held most sacred for worship before dawn. Andal's Thiruppavai, thirty
+      verses, is sung one a day through the month in homes and Vishnu temples.
+    source: Drik Panchang, Dhanu Sankranti 2027, https://www.drikpanchang.com/sankranti/dhanu-sankranti-date-time.html?year=2027 (Margazhi day 1 not stated on the page)
+    verified: false
+
+  - id: hanuman-jayanti-tamil-december
+    name: Hanumath Jayanthi (Tamil)
+    native_name: அனுமத் ஜெயந்தி
+    dates: [2027-12-27]
+    regional_notes: The second Margazhi new moon of 2027 (the first was 7 January).
+    significance: >-
+      The Tamil observance of Hanuman's birth, kept on the Margazhi new moon with worship
+      at Hanuman shrines and recitation of his praises.
+    readings: [hanuman-chalisa-doha-1, hanuman-chalisa-1]
+    source: Drik Panchang, Tamil Hanumath Jayanthi 2027, https://www.drikpanchang.com/festivals/hanuman-jayanti/tamil-hanumath-jayanthi-date.html?year=2027
+    verified: true
