@@ -1,0 +1,31 @@
+{
+  // One config for the app, the shared modules, the scripts and the tests.
+  //
+  // The scripts run directly under Node (>= 22.18 strips types natively), so:
+  //   - imports name the real file (`./content.ts`), which Node requires and
+  //     `allowImportingTsExtensions` permits under noEmit;
+  //   - `erasableSyntaxOnly` bans enums, namespaces and parameter properties,
+  //     the TypeScript features type stripping cannot erase.
+  // No TS runner (tsx, ts-node) is added: one fewer dependency in the supply chain.
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023", "DOM", "DOM.Iterable", "WebWorker.ImportScripts"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "exactOptionalPropertyTypes": false,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["node", "vite/client"]
+  },
+  "include": ["shared", "scripts", "app/src", "test", "vite.config.ts", "vitest.config.ts"]
+}

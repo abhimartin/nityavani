@@ -1,0 +1,28 @@
+# The owner reviews everything. The entries below are the paths that matter most and are
+# listed separately so the intent is explicit in review, not because ownership differs.
+# A required review on main uses this file; the owner is the ruleset's bypass actor
+# (a required review would otherwise lock a solo owner out of their own repo).
+
+*                               @abhimartin
+
+# Workflows and repo policy: a change here can leak a token or weaken every other gate.
+/.github/                       @abhimartin
+
+# App code, build and infra: what readers' browsers run and where it is hosted.
+/app/                           @abhimartin
+/shared/                        @abhimartin
+/scripts/                       @abhimartin
+/infra/                         @abhimartin
+/package.json                   @abhimartin
+/package-lock.json              @abhimartin
+
+# Source records carry the licence decision for every text; status changes are owner-only
+# (CI also enforces this with the licence-change label).
+/sources/                       @abhimartin
+
+# Original verse texts. Locked by CI once merged (original-text-change label to unlock).
+/content/*/readings/            @abhimartin
+
+# Licences.
+/LICENSE                        @abhimartin
+/LICENSES/                      @abhimartin

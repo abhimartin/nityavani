@@ -1,0 +1,39 @@
+{
+  "name": "nityavani",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Nityavani: a free daily Hindu scripture reader. One reading a day, original text, human translation, plain-language explanation.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "npm run build:content && vite",
+    "build": "npm run build:content && tsc --noEmit && vite build",
+    "build:content": "node scripts/build-content.ts",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "validate": "node scripts/validate-content.ts",
+    "check:copy": "node scripts/check-copy.ts",
+    "check:original-lock": "node scripts/check-original-lock.ts",
+    "check:pr-policy": "node scripts/check-pr-policy.ts",
+    "draft-explanations": "node scripts/draft-explanations.ts"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.3.0",
+    "typescript": "^5.9.2",
+    "vite": "~8.4.4",
+    "vitest": "^5.1.2",
+    "yaml": "^2.8.1"
+  }
+}

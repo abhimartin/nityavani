@@ -1,0 +1,21 @@
+# Wired in, never shown. Permission requested from Gita Press on 2026-12-21 for the Hindi
+# translation (Jayadayal Goyandka, Tattva-Vivechani). Readings may list this source as a
+# translation placeholder with no text. The build drops it while licence is `pending`
+# (shared/licence.ts); switching to `licensed` is a one-line change, gated by the owner's
+# `licence-change` label, once the written permission is on record.
+id: gita-press-hindi
+title: Shrimad Bhagavad Gita, Hindi translation (Tattva-Vivechani)
+author: Jayadayal Goyandka (Gita Press, Gorakhpur)
+language: hi
+role: translation
+licence: pending
+licence_basis: >-
+  Goyandka died 17 Apr 1965, so his own work is public domain in India from 1 Jan 2026,
+  but Gita Press editions after 1930 are probably still protected in the US (URAA), and
+  whether the text is his personal work or a corporate one is unresolved. Permission
+  requested 2026-12-21; no text is used until it is granted.
+credit: Hindi translation by Jayadayal Goyandka, courtesy of Gita Press, Gorakhpur.
+url: https://www.gitapress.org/
+notes: >-
+  Request sent 2026-12-21 via the gitapress.org contact form and booksales@gitapress.org.
+  Keep the reply as the licence record.

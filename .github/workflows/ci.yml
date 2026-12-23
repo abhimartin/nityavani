@@ -1,0 +1,116 @@
+name: CI
+
+# The merge gate. Every job here runs with no secrets and a read-only token, so a fork's
+# PR gets exactly the checks the owner's does and cannot reach anything worth stealing.
+#
+# Deliberately `pull_request`, never `pull_request_target`: the latter runs with the base
+# repo's token and secrets while checking out attacker-controlled code, the classic
+# "pwn request". Outside contributors' runs also wait for the owner's approval (repo
+# setting: require approval for all outside collaborators).
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled, edited]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# A newer push makes the older PR run worthless; main's runs always finish (each is the
+# record of a merge).
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Actions pinned to commit SHAs: a tag is mutable and a compromised upstream can
+      # move it (OWASP A03, software supply chain).
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Test
+        run: npm test
+
+      - name: Validate content
+        run: npm run validate
+
+      # The build is the only place the licence gate, the prerendered verse pages and
+      # the service worker version all meet; it fails on a missing page or an empty one.
+      - name: Build
+        run: npm run build
+
+      # No `|| true`: swallowing the exit code turns a real failure into a green tick (A10).
+      - name: Audit
+        run: npm audit --audit-level=high
+
+  # Contribution policy: original text lock, licence-change lock, paths, DCO, checkbox.
+  # PRs only; on main there is no base to compare against.
+  content-policy:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # Full history: the checks diff against the merge base and read every commit.
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+
+      # Event fields reach the scripts as environment variables, read as data. None is
+      # expanded inside a `run:` line, which is what zizmor's template-injection audit
+      # exists to catch. Label presence is a boolean computed by GitHub, not text.
+      - name: Original text and licence lock
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          ALLOW_ORIGINAL_CHANGE: ${{ contains(github.event.pull_request.labels.*.name, 'original-text-change') }}
+          ALLOW_LICENCE_CHANGE: ${{ contains(github.event.pull_request.labels.*.name, 'licence-change') }}
+        run: npm run check:original-lock
+
+      - name: Paths, DCO sign-off and PR checkbox
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          PR_AUTHOR_ASSOCIATION: ${{ github.event.pull_request.author_association }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: npm run check:pr-policy
+
+  # Workflow lint. zizmor catches template injection, unpinned actions, over-broad
+  # permissions, credential persistence and dangerous triggers in the workflows
+  # themselves, which no other check here can see.
+  workflow-lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # The action downloads the pinned zizmor release and verifies its SHA-256 before
+      # running it. Annotations rather than SARIF upload, so the job needs no
+      # security-events write permission.
+      - uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
+        with:
+          version: 1.33.1
+          persona: regular
+          advanced-security: false
+          annotations: true
+          online-audits: false

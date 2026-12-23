@@ -1,0 +1,39 @@
+# Monthly, grouped into a single PR per ecosystem, one open version-update PR at a time.
+#
+# Security advisories are exempt from all of this: GitHub raises those immediately and
+# they must never wait behind the monthly cycle.
+#
+# If a grouped PR stalls for two cycles, split the group. Do not raise the open-PR limit:
+# a second open version-update PR means last month's is being superseded rather than
+# updated in place, which is how a queue nobody merges starts.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 1
+    groups:
+      npm-monthly:
+        patterns: ["*"]
+    # TypeScript majors changed the compiler enough to break typecheck on a sibling repo;
+    # @types/node must track the Node major CI and the build run on (24), not "latest".
+    # Both get a deliberate PR. Minors, patches and security advisories still flow.
+    ignore:
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+    commit-message:
+      prefix: "deps"
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 1
+    groups:
+      actions-monthly:
+        patterns: ["*"]
+    commit-message:
+      prefix: "ci"
