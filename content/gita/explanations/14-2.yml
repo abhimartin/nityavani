@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The two translations differ on the last clause. Besant has 'nor are disquieted in the dissolution', which matches the Sanskrit 'na vyathanti' (are not distressed). Bharati's Tamil says 'will not die even in the dissolution'. The explanation mentions both readings neutrally; please check that this ha
+reading: gita-14-2
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "This verse describes what happens to those who fully rely on the wisdom being taught here. By
+  taking refuge in it, they come to share the speaker's own nature. The result is a freedom that
+  holds even at the largest scale imaginable. When a whole universe comes into being, they are not
+  pulled back into birth. When it dissolves, they are untouched. The two translations word this last
+  point a little differently: the English says they are not disquieted at the dissolution, while the
+  Tamil says they will not die even then. Either way, the picture is of someone no longer carried
+  along by the great cycle of beginnings and endings. The verse suggests that real understanding
+  does more than inform you. It changes what you are, and so changes what can shake you."
+licence: CC-BY-SA-4.0
