@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests on my own reading of the Awadhi text and cannot be checked against a provided translation. The phrase "amita jīvana phala" is ambiguous (limitless fruit of life, or fruit of limitless life). "To Hanuman" is inferred from th
+reading: hanuman-chalisa-28
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: 'This verse from the Hanuman Chalisa, a hymn addressed to Hanuman, is about bringing your
+  wishes to him. The opening word "and" links it to what came before, widening the thought: whatever
+  other longing a person carries to Hanuman, that person is said to receive a fruit that cannot be
+  measured. The wording about the reward is compact and can be taken in more than one way. It may
+  mean a boundless reward within this life, or it may mean something that goes beyond ordinary
+  wishes altogether. Either way, the verse does not limit who may ask or what they may ask for. Its
+  point is simple and generous: a sincere wish brought in devotion is answered with more than was
+  asked.'
+licence: CC-BY-SA-4.0

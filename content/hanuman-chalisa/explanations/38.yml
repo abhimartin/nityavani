@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests on my own reading of the Awadhi text and readers have no translation to check it against. Please review closely. In particular, 'satabāra' is taken as 'a hundred times' and 'baṃdi' as 'bondage/captivity'; both should be con
+reading: hanuman-chalisa-38
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse comes near the end of the hymn and speaks about the hymn itself. It makes a
+  promise to the person reciting: whoever repeats this text many times, the wording suggests a
+  hundred times, is released from bondage and comes to great happiness. The word for bondage here is
+  open. It can be heard as literal captivity or as any of the things that hold a person down, such
+  as fear, trouble or worry, and the verse does not say which. Either way, the idea is that steady,
+  repeated recitation is more than a ritual count. It is a practice of returning to the same words
+  again and again until something loosens. You might read it as an invitation to keep going with a
+  practice, and to notice what changes with repetition."
+licence: CC-BY-SA-4.0

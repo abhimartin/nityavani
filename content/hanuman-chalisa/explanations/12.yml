@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests on my own reading of the Awadhi text and transliteration rather than on a checkable translation. Please review closely, and consider adding a translation before publishing.
+reading: hanuman-chalisa-12
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "In this verse the speaker is still addressing Hanuman, and recalls how Raghupati, a name for
+  Rama meaning lord of the Raghu line, praised him warmly. The praise takes a very personal form:
+  Rama tells Hanuman that he is as dear to him as his own brother Bharata. The point is less about
+  rank or reward than about closeness. Hanuman is spoken of throughout the hymn as one who serves,
+  yet here the one he serves answers by calling him family. You might read it as saying that
+  devotion and loyal service are not a one-way street in this poem: they are met with affection, and
+  the distance between the one who serves and the one served falls away into something like the bond
+  between brothers."
+licence: CC-BY-SA-4.0

@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests only on the Awadhi text and the generated transliteration. Please check the glosses, especially "ujāgara" and "tihum̐ loka", and add a human translation before publishing.
+reading: hanuman-chalisa-1
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: 'This opening verse of the Hanuman Chalisa is a greeting of praise. It begins twice with
+  "jaya", a cry of victory or hail, the way you might cheer someone you admire. Hanuman is first
+  compared to an ocean (sāgara) of knowledge and good qualities (jñāna, guna). The image suggests
+  that his wisdom and virtue are too vast and deep to measure. He is then addressed as "kapīsa",
+  lord of the monkeys, whose light or fame reaches all three worlds (tihum̐ loka). The word
+  "ujāgara" can be taken as either shining or renowned, and both fit. Notice that the verse asks for
+  nothing. It simply starts by naming what is admirable: wisdom, goodness, and a brightness that
+  reaches everywhere. This sets a tone of respect for the verses that follow.'
+licence: CC-BY-SA-4.0

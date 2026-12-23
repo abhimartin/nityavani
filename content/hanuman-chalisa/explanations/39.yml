@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied with this reading, so the explanation rests on my own reading of the Awadhi text and could not be checked against a translation. Please verify in particular the sense given for 'siddhi' (left open as attainment or success) and the identification of 'Gaurisa' (lord o
+reading: hanuman-chalisa-39
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse comes near the end of the Hanuman Chalisa and turns to speak about the hymn
+  itself. It makes a promise to whoever reads these forty verses: that person will gain siddhi. The
+  word can be understood in more than one way, as spiritual attainment or fulfilment, or more simply
+  as success in what one sets out to do, and the verse does not narrow it down. To back the promise,
+  the poet calls a witness: Gaurisa, meaning the lord of Gauri, a name for Shiva. Calling on a
+  witness is like saying \"this is not just my word for it.\" You can take the verse as an
+  encouragement to keep returning to the hymn, with the poet's assurance that regular reading is
+  never wasted."
+licence: CC-BY-SA-4.0

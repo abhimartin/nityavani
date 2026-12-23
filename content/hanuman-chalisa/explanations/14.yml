@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied with this reading, so the explanation rests on the Awadhi text and transliteration alone and cannot be checked against a cited translation. The verse is a list of names whose sentence is completed by neighbouring chaupais that are not in the data, so I have not stat
+reading: hanuman-chalisa-14
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse is a list of names rather than a complete sentence. It names Sanaka and the sages
+  with him, Brahma and other gods, and the greatest of the seers. It then adds Narada, Sarada, and
+  the lord of serpents. Sarada is a name commonly used for Saraswati, the goddess of learning and
+  speech. Read on its own, the verse does not say what these figures do; it simply gathers them
+  together, and the lines around it in the hymn supply the rest of the thought. What you can notice
+  here is the kind of company being assembled: ancient sages, a creator god, a divine singer, the
+  goddess of speech itself. The poet is calling up the wisest and most eloquent voices he can name,
+  and placing them all in connection with Hanuman."
+licence: CC-BY-SA-4.0

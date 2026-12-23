@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied with this reading (the translations list is empty). The explanation is based directly on my own reading of the Awadhi text and the transliteration, so it glosses the verse's words itself rather than explaining a provided translation. Please check it against a human 
+reading: hanuman-chalisa-7
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse from the hymn to Hanuman describes him in two short strokes. The first line piles
+  up three qualities of mind: he is learned (vidyāvāna), full of good qualities (guṇī), and
+  exceedingly clever (ati cātura). The second line says where all that ability is pointed: he is
+  eager, almost impatient (ātura), to carry out Rama's work. The pairing is the point. The verse
+  does not praise intelligence for its own sake, or as something to show off. It sets knowledge,
+  character and sharpness beside a keen readiness to serve, as if they belong together. You might
+  read it as a simple portrait of a devoted figure, or as a question for yourself: what are your own
+  skills in a hurry to do?"
+licence: CC-BY-SA-4.0

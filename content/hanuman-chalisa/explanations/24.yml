@@ -1,0 +1,16 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests on my own reading of the Awadhi text and transliteration rather than on a citable translation. The identification of Mahavir with Hanuman is inferred from the track title. Please check the explanation and consider adding a 
+reading: hanuman-chalisa-24
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse makes a simple promise about protection. It names two kinds of frightening beings,
+  bhuta and pishacha, words used for ghosts and harmful spirits, and says they do not come near. The
+  condition is in the second line: this happens when the name of Mahavir is sounded aloud. Mahavir
+  means great hero, and in this hymn it is a name for Hanuman. The power the verse describes lies in
+  the name itself, spoken and heard, rather than in any elaborate ritual. Whether you take these
+  spirits as literal beings or as a picture of the fears that crowd in at dark moments, the point is
+  the same: remembering a figure of great courage keeps what frightens you at a distance."
+licence: CC-BY-SA-4.0

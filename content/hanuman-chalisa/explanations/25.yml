@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading (the translations list is empty), so the explanation is based on my own reading of the Awadhi text and the transliteration. Please check it closely and add a human translation before publishing.
+reading: hanuman-chalisa-25
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: 'This verse of the Hanuman Chalisa makes a simple promise about devotion. It says that illness
+  is destroyed and every kind of pain is taken away for the one who keeps repeating the name of
+  Hanuman, the brave one. The key word is "nirantara", meaning without a break: the verse is
+  describing steady, continual remembrance rather than a one-time request. "Japa" is the practice of
+  quietly repeating a sacred name, and here Hanuman is called "bira", a hero, which points to his
+  strength and courage. You can read the verse as speaking of bodily sickness, or more broadly of
+  fear, grief and the other troubles a person carries. Either way, its picture is of someone who
+  finds relief and strength by keeping Hanuman constantly in mind.'
+licence: CC-BY-SA-4.0

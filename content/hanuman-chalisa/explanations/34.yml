@@ -1,0 +1,16 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests on my own reading of the Awadhi text, not on a citable translation. The second line is ambiguous (born/known as a devotee in Rama's abode, versus wherever one is reborn), and the verse does not state its subject; I assumed 
+reading: hanuman-chalisa-34
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse speaks about what happens at the end of a life. Its key words are plain: antakal
+  means the final hour, Raghuvarpur is the city of Raghuvar, a name for Rama, and haribhakta means a
+  devotee of Hari. The first line offers a promise: at the time of death, the devoted person goes to
+  Rama's own dwelling place. The second line speaks of birth and of being known as a devotee of
+  Hari. It can be taken in more than one way: as being called a devotee in that abode, or as being
+  known as one wherever a person is born afterwards. Either way, the point is reassurance. Devotion
+  is not lost at death, and the bond with the divine carries on beyond this life."
+licence: CC-BY-SA-4.0

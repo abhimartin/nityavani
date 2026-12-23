@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests on my own reading of the Awadhi text and the generated transliteration; readers will have no translation to check it against. Please verify it against an approved translation before publishing. I deliberately did not identi
+reading: hanuman-chalisa-doha-1
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This opening couplet is a moment of preparation before the hymn begins. The poet starts with
+  his teacher rather than his subject. He pictures his own mind as a mirror, and says he cleans it
+  with the dust from the guru's lotus-like feet. A dusty mirror cannot reflect clearly, so the image
+  suggests that humility and respect for a teacher come first and clear the mind for what follows.
+  Only then does he announce his purpose: to describe the spotless glory of Raghuvara, the best of
+  the Raghu line. He adds that this glory is the giver of \"the four fruits\", which the verse does
+  not name here. You could read the couplet as a simple reminder that how you approach something
+  shapes what you are able to see in it."
+licence: CC-BY-SA-4.0

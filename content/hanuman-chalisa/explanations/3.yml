@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading. The explanation rests only on my own reading of the Awadhi text and transliteration, so it cannot be checked against a cited translation. Please verify the glosses for bajarangi, kumati and sumati, and consider adding a translation before publishin
+reading: hanuman-chalisa-3
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: 'This verse praises Hanuman in two ways. The first line is about power: it calls him a great
+  hero, full of courage, and uses the name Bajrangi, which points to a body as tough as a
+  thunderbolt. The second line turns inward. It describes him as someone who drives away "kumati",
+  meaning muddled or harmful thinking, and who keeps company with "sumati", meaning clear and good
+  thinking. The pairing is worth noticing. Strength is named first, but the verse ends on the
+  quality of the mind, as if the two belong together. You might read it as a reminder that real
+  courage includes clearing out your own poor judgment, or as a simple request for a steadier, wiser
+  mind when your thoughts pull you the wrong way.'
+licence: CC-BY-SA-4.0

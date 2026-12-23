@@ -1,0 +1,16 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests on my own reading of the Awadhi text and transliteration rather than on a citable translation. Please check it against an approved translation, or add one, before publishing.
+reading: hanuman-chalisa-9
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+  - generated-iast
+text: "This verse of the Hanuman Chalisa sets two pictures of Hanuman side by side. In the first
+  line he takes a tiny, subtle form and appears before Sita. In the second he takes a huge,
+  terrifying form and sets Lanka on fire. The same word for taking on a form is used in both lines,
+  so the contrast is deliberate: the one being can be small and gentle or vast and fierce. The verse
+  does not say why, but the pairing suggests that his form fits the moment, quiet when approaching
+  someone, overwhelming when facing a hostile city. You might read it as praise of strength that
+  knows when to hold back and when to act, and of power that is not tied to a single appearance."
+licence: CC-BY-SA-4.0

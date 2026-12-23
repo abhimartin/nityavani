@@ -1,0 +1,15 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: No human translation was supplied for this reading, so the explanation rests only on my own reading of the Awadhi text and cannot be checked against a cited translation. The verse is also grammatically incomplete on its own: the thing that cannot be described (taken here as Hanuman's greatness) is c
+reading: hanuman-chalisa-15
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - hanuman-chalisa-awa-wikipedia
+text: "This verse is a list followed by a question. It names Yama, Kubera and the Digpalas, the
+  guardians of the directions, and then turns to poets and scholars and asks how they could ever
+  manage to say it. The verse does not itself name what is beyond telling. It is one line in a hymn
+  addressed to Hanuman, so it reads as a statement about his greatness: even these powerful figures
+  cannot fully describe it, so human words, however skilled or learned, will fall short too. The
+  point is humility about language. Some things, the verse suggests, are larger than the best
+  description of them, and the poet includes himself in that limit even as he keeps on praising."
+licence: CC-BY-SA-4.0
