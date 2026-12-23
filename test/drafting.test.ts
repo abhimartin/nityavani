@@ -5,7 +5,7 @@
  * `review: draft` or is rejected outright.
  */
 import { spawnSync } from 'node:child_process';
-import { mkdtempSync } from 'node:fs';
+import { cpSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { parse } from 'yaml';
@@ -305,10 +305,19 @@ describe('budget guard', () => {
     expect(budgetProblem(1, Number('abc'))).toMatch(/positive/);
   });
 
+  // A throwaway copy of the fixture tree with its drafts removed, so the CLI always has
+  // licensed readings left to submit, whatever state the live content is in.
+  const draftingRoot = (): string => {
+    const dir = mkdtempSync(join(tmpdir(), 'nv-drafting-'));
+    cpSync(resolve(import.meta.dirname, 'fixtures/tree'), dir, { recursive: true });
+    rmSync(join(dir, 'content/demo/explanations'), { recursive: true, force: true });
+    return dir;
+  };
+
   it('--submit over budget exits 3 before any client exists (no key, no network)', () => {
-    const env = { ...process.env };
+    const env: NodeJS.ProcessEnv = { ...process.env, NITYAVANI_DRAFTING_ROOT: draftingRoot() };
     delete env['ANTHROPIC_API_KEY'];
-    const r = spawnSync(process.execPath, ['scripts/draft-explanations.ts', '--track', 'gita', '--sample', '5', '--submit', '--budget', '0.01'], { cwd: resolve(import.meta.dirname, '..'), env, encoding: 'utf8' });
+    const r = spawnSync(process.execPath, ['scripts/draft-explanations.ts', '--track', 'demo', '--submit', '--budget', '0.0000001'], { cwd: resolve(import.meta.dirname, '..'), env, encoding: 'utf8' });
     expect(r.status).toBe(3);
     expect(r.stderr).toMatch(/Refusing to submit/);
     // Without the guard it would have stopped at the missing key (exit 2) instead.
@@ -316,11 +325,23 @@ describe('budget guard', () => {
   });
 
   it('--submit with no key, token or ant profile exits 2 before any request, pointing at ant auth login', () => {
-    const env: NodeJS.ProcessEnv = { ...process.env, ANTHROPIC_CONFIG_DIR: mkdtempSync(join(tmpdir(), 'nv-noauth-')) };
+    const env: NodeJS.ProcessEnv = { ...process.env, ANTHROPIC_CONFIG_DIR: mkdtempSync(join(tmpdir(), 'nv-noauth-')), NITYAVANI_DRAFTING_ROOT: draftingRoot() };
     for (const k of ['ANTHROPIC_API_KEY', 'ANTHROPIC_AUTH_TOKEN', 'ANTHROPIC_PROFILE', 'ANTHROPIC_FEDERATION_RULE_ID', 'ANTHROPIC_ORGANIZATION_ID']) delete env[k];
-    const r = spawnSync(process.execPath, ['scripts/draft-explanations.ts', '--track', 'gita', '--sample', '1', '--submit'], { cwd: resolve(import.meta.dirname, '..'), env, encoding: 'utf8' });
+    const r = spawnSync(process.execPath, ['scripts/draft-explanations.ts', '--track', 'demo', '--submit'], { cwd: resolve(import.meta.dirname, '..'), env, encoding: 'utf8' });
     expect(r.status).toBe(2);
     expect(r.stderr).toMatch(/No Anthropic credentials found\. Run `ant auth login`/);
+  });
+
+  it('--submit of readings already in an uncollected batch exits 4 before any client exists', () => {
+    const dir = draftingRoot();
+    mkdirSync(join(dir, '.drafts'));
+    const pending = { batchId: 'msgbatch_fixturepending', track: 'demo', model: 'claude-fable-5-2', effort: 'medium', submittedAt: '2026-12-23T07:00:00Z', estimateUsd: 0.01, readings: ['demo-1-1', 'demo-1-3'], allowed: {} };
+    writeFileSync(join(dir, '.drafts/manifest.json'), JSON.stringify({ batches: [pending] }));
+    const env: NodeJS.ProcessEnv = { ...process.env, NITYAVANI_DRAFTING_ROOT: dir };
+    delete env['ANTHROPIC_API_KEY'];
+    const r = spawnSync(process.execPath, ['scripts/draft-explanations.ts', '--track', 'demo', '--submit'], { cwd: resolve(import.meta.dirname, '..'), env, encoding: 'utf8' });
+    expect(r.status).toBe(4);
+    expect(r.stderr).toMatch(/msgbatch_fixturepending \(demo/);
   });
 });
 

@@ -63,7 +63,13 @@ import {
   type ResultItem,
 } from './lib/drafting.ts';
 
-const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
+/**
+ * The repo root, or NITYAVANI_DRAFTING_ROOT for tests: a throwaway copy of the fixture
+ * tree, so the CLI tests do not depend on the live content (they broke once every Gita
+ * reading had a draft and --sample had nothing left to pick) or on this machine's
+ * .drafts/manifest.json. Content, .drafts and collected files all live under it.
+ */
+const root = process.env['NITYAVANI_DRAFTING_ROOT'] ? resolve(process.env['NITYAVANI_DRAFTING_ROOT']) : resolve(fileURLToPath(new URL('..', import.meta.url)));
 const DRAFTS = join(root, '.drafts');
 const MANIFEST = join(DRAFTS, 'manifest.json');
 /** Exit code for "refused by the budget guard", distinct from usage (2) and runtime (1) errors. */
