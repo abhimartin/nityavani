@@ -1,3 +1,4 @@
+import { countLabel } from '../../../shared/forms.ts';
 import type { ManifestTrack } from '../lib/data.ts';
 import { languageName } from '../lib/lang.ts';
 import { joinTrack, leaveTrack, readSlugs, setTrackPrefs, type Pace } from '../lib/progress.ts';
@@ -51,7 +52,7 @@ function TrackItem({ track, open }: { track: ManifestTrack; open: boolean }) {
             ) : null}
           </h2>
           <p className="muted small">
-            {track.count} {track.unit === 'verse' ? 'verses' : 'readings'} · {track.languages.length ? track.languages.map(languageName).join(', ') : 'original and transliteration'}
+            {countLabel(track.id, track.count)} · {track.languages.length ? track.languages.map(languageName).join(', ') : 'original and transliteration'}
           </p>
         </div>
         <button
@@ -74,8 +75,8 @@ function TrackItem({ track, open }: { track: ManifestTrack; open: boolean }) {
               value={prefs.pace}
               onChange={(e) => update((s) => setTrackPrefs(s, track.id, { pace: e.target.value as Pace }, today))}
             >
-              <option value="shared">Shared calendar: everyone reads the same verse today</option>
-              <option value="personal">My own journey: start from verse 1</option>
+              <option value="shared">Shared calendar: everyone reads the same Vani today</option>
+              <option value="personal">My own journey: start from the first Vani</option>
             </select>
           </label>
           {track.languages.length ? (
