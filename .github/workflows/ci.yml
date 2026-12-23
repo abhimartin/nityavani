@@ -59,40 +59,63 @@ jobs:
 
   # Contribution policy: original text lock, licence-change lock, paths, DCO, checkbox.
   # PRs only; on main there is no base to compare against.
+  #
+  # The checks must not be judged by the code they are judging. If this job ran the PR's
+  # own scripts (or `npm ci` from the PR's lockfile), a contributor could edit
+  # scripts/check-pr-policy.ts to always pass. So:
+  #   base/  the BASE commit: the only code that is installed and executed;
+  #   pr/    the PR head: never installed, never executed, only read with git as data.
+  # A legitimate change to the policy scripts therefore takes effect after it merges;
+  # until then the verify job's unit tests exercise the new version.
   content-policy:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check out the base commit (trusted code)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+      - name: Check out the PR head (data only)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
           # Full history: the checks diff against the merge base and read every commit.
           fetch-depth: 0
           ref: ${{ github.event.pull_request.head.sha }}
+          path: pr
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
           cache: npm
-      - run: npm ci
+          cache-dependency-path: base/package-lock.json
+      - name: Install from the base lockfile
+        working-directory: base
+        run: npm ci --ignore-scripts
 
       # Event fields reach the scripts as environment variables, read as data. None is
       # expanded inside a `run:` line, which is what zizmor's template-injection audit
       # exists to catch. Label presence is a boolean computed by GitHub, not text.
       - name: Original text and licence lock
+        working-directory: base
         env:
+          REPO_DIR: ${{ github.workspace }}/pr
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           ALLOW_ORIGINAL_CHANGE: ${{ contains(github.event.pull_request.labels.*.name, 'original-text-change') }}
           ALLOW_LICENCE_CHANGE: ${{ contains(github.event.pull_request.labels.*.name, 'licence-change') }}
-        run: npm run check:original-lock
+        run: node scripts/check-original-lock.ts
 
       - name: Paths, DCO sign-off and PR checkbox
+        working-directory: base
         env:
+          REPO_DIR: ${{ github.workspace }}/pr
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           PR_AUTHOR: ${{ github.event.pull_request.user.login }}
           PR_AUTHOR_ASSOCIATION: ${{ github.event.pull_request.author_association }}
           PR_BODY: ${{ github.event.pull_request.body }}
-        run: npm run check:pr-policy
+        run: node scripts/check-pr-policy.ts
 
   # Workflow lint. zizmor catches template injection, unpinned actions, over-broad
   # permissions, credential persistence and dangerous triggers in the workflows
