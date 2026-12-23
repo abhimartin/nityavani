@@ -53,6 +53,10 @@ updates:
     open-pull-requests-limit: 1
     cooldown:
       default-days: 7
+    # Provider majors (5 -> 6) change resource schemas; they get a deliberate PR with a plan.
+    ignore:
+      - dependency-name: hashicorp/aws
+        update-types: ["version-update:semver-major"]
     groups:
       terraform-monthly:
         patterns: ["*"]
