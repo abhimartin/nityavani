@@ -5,7 +5,9 @@
  * `review: draft` or is rejected outright.
  */
 import { spawnSync } from 'node:child_process';
-import { resolve } from 'node:path';
+import { mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join, resolve } from 'node:path';
 import { parse } from 'yaml';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '../scripts/lib/load.ts';
@@ -287,6 +289,14 @@ describe('budget guard', () => {
     expect(r.stderr).toMatch(/Refusing to submit/);
     // Without the guard it would have stopped at the missing key (exit 2) instead.
     expect(r.stderr).not.toMatch(/ANTHROPIC_API_KEY/);
+  });
+
+  it('--submit with no key, token or ant profile exits 2 before any request, pointing at ant auth login', () => {
+    const env: NodeJS.ProcessEnv = { ...process.env, ANTHROPIC_CONFIG_DIR: mkdtempSync(join(tmpdir(), 'nv-noauth-')) };
+    for (const k of ['ANTHROPIC_API_KEY', 'ANTHROPIC_AUTH_TOKEN', 'ANTHROPIC_PROFILE', 'ANTHROPIC_FEDERATION_RULE_ID', 'ANTHROPIC_ORGANIZATION_ID']) delete env[k];
+    const r = spawnSync(process.execPath, ['scripts/draft-explanations.ts', '--track', 'gita', '--sample', '1', '--submit'], { cwd: resolve(import.meta.dirname, '..'), env, encoding: 'utf8' });
+    expect(r.status).toBe(2);
+    expect(r.stderr).toMatch(/No Anthropic credentials found\. Run `ant auth login`/);
   });
 });
 

@@ -52,13 +52,23 @@ Default model: **Claude Fable 5.2** (`claude-fable-5-2`) at effort `medium`, pai
 $100 promotional credit, which covers the Batches API and **expires 2027-01-04**. Submit and
 collect before then.
 
-**Key handling.** Store the key once with
-`security add-generic-password -s anthropic-api-key -a "$USER" -w` (it prompts; never paste
-the key on a command line). Each paid command below reads it from the Keychain into the
-environment of that one command only, with
-`ANTHROPIC_API_KEY=$(security find-generic-password -s anthropic-api-key -w)`; it is never
-exported, written to a file or a shell profile, or logged. `--dry-run` needs no key. Set a
-monthly spend limit on the key in the Anthropic Console as well.
+**Credentials: no stored key.** Sign in once with the `ant` CLI. It keeps a short-lived OAuth
+token that refreshes itself, so there is no long-lived key to leak:
+
+```bash
+brew install anthropics/tap/ant
+xattr -d com.apple.quarantine "$(brew --prefix)/bin/ant"
+ant auth login --profile nityavani   # browser sign-in; pick the workspace to bill
+```
+
+Bill a workspace of its own (Console → Workspaces, e.g. `nityavani`) with a monthly spend
+limit of about $90: the token is bound to that workspace, so the limit caps everything these
+commands can spend. Each paid command below selects the profile for that one command with
+`ANTHROPIC_PROFILE=nityavani`. `--dry-run` needs no credentials.
+
+An exported `ANTHROPIC_API_KEY` or `ANTHROPIC_AUTH_TOKEN` overrides the profile; unset it if
+`ant auth status` shows the wrong source. The script still accepts `ANTHROPIC_API_KEY` set for
+one command (from the Keychain, never pasted) if you cannot use `ant`.
 
 ### (a) The sample: 10 Gita verses (about $0.70)
 
@@ -67,11 +77,11 @@ monthly spend limit on the key in the Anthropic Console as well.
 npm run draft-explanations -- --track gita --sample 10 --dry-run
 
 # Submit one batch of 10 verses spread across all 18 chapters (same 10 every time).
-ANTHROPIC_API_KEY=$(security find-generic-password -s anthropic-api-key -w) \
+ANTHROPIC_PROFILE=nityavani \
   npm run draft-explanations -- --track gita --sample 10 --submit
 
 # Usually within the hour: validate, write drafts, report failures and real cost, open a PR.
-ANTHROPIC_API_KEY=$(security find-generic-password -s anthropic-api-key -w) \
+ANTHROPIC_PROFILE=nityavani \
   npm run draft-explanations -- --collect all
 ```
 
@@ -83,10 +93,10 @@ run; until its files are on `main`, the full run drafts those 10 verses again.
 ```bash
 npm run draft-explanations -- --track all --dry-run
 
-ANTHROPIC_API_KEY=$(security find-generic-password -s anthropic-api-key -w) \
+ANTHROPIC_PROFILE=nityavani \
   npm run draft-explanations -- --track all --submit
 
-ANTHROPIC_API_KEY=$(security find-generic-password -s anthropic-api-key -w) \
+ANTHROPIC_PROFILE=nityavani \
   npm run draft-explanations -- --collect all
 ```
 

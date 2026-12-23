@@ -15,9 +15,9 @@
  * conservative estimate for everything it would send exceeds --budget (default $90),
  * before a client is even created; --collect reports the measured usage and cost.
  *
- * The API key comes from ANTHROPIC_API_KEY only (see README: read it from the Keychain
- * into the environment for one command). It is never written, logged or passed on.
- * Set a monthly spend limit on the key in the Anthropic Console as well.
+ * Credentials: an `ant auth login` profile (preferred; no stored key), or ANTHROPIC_API_KEY
+ * set for one command from the Keychain. Never written, logged or passed on; see client().
+ * Bill a workspace with its own monthly spend limit in the Anthropic Console.
  *
  * Only readings with no explanation file are drafted, so an approved explanation is
  * never overwritten. Batch records (.drafts/manifest.json) and needs-manual reports
@@ -29,6 +29,8 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import Anthropic from '@anthropic-ai/sdk';
+// Not re-exported from the package root; the exports map serves ./core/*.
+import { loadConfig } from '@anthropic-ai/sdk/core/credentials';
 import { loadContent } from './lib/load.ts';
 import {
   ANSWER_ALLOWANCE,
@@ -134,11 +136,26 @@ function writeManifest(batches: BatchRecord[]): void {
   writeFileSync(MANIFEST, JSON.stringify({ batches }, null, 2) + '\n');
 }
 
-function client(): Anthropic {
-  if (!process.env['ANTHROPIC_API_KEY']) {
-    usage('ANTHROPIC_API_KEY is not set. See README "Drafting explanations" for reading it from the Keychain.');
+/**
+ * Credentials are whatever the SDK resolves, in its order: ANTHROPIC_API_KEY, then
+ * ANTHROPIC_AUTH_TOKEN, then an `ant auth login` profile (short-lived OAuth token, no
+ * stored key; preferred). This check only turns "nothing found" into a usage error
+ * before any request; the SDK reads the credential itself and it is never handled here.
+ */
+async function client(): Promise<Anthropic> {
+  const env = process.env;
+  if (!env['ANTHROPIC_API_KEY'] && !env['ANTHROPIC_AUTH_TOKEN']) {
+    let profile: unknown = null;
+    try {
+      profile = await loadConfig();
+    } catch (e) {
+      // ANTHROPIC_PROFILE names a profile that does not exist.
+      usage(`Could not load the Anthropic profile: ${e instanceof Error ? e.message : String(e)}`);
+    }
+    if (profile === null) {
+      usage('No Anthropic credentials found. Run `ant auth login` (preferred, no stored key), or set ANTHROPIC_API_KEY for this one command. See README "Drafting explanations".');
+    }
   }
-  // The SDK reads the key from the environment itself; it is never handled here.
   return new Anthropic();
 }
 
@@ -194,7 +211,7 @@ async function main(): Promise<void> {
     return;
   }
 
-  const api = client();
+  const api = await client();
   const manifest = readManifest();
   for (const p of plans) {
     if (p.inputs.length === 0) continue;
@@ -226,7 +243,7 @@ async function collect(target: string): Promise<void> {
     else throw new Error(`no record of ${target} in .drafts/manifest.json; was it submitted from this clone?`);
     return;
   }
-  const api = client();
+  const api = await client();
   const startRef = execFileSync('git', ['rev-parse', '--abbrev-ref', 'HEAD'], { cwd: root, encoding: 'utf8' }).trim();
   let failedOutright = 0;
   const pending: string[] = [];
