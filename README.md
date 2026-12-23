@@ -41,3 +41,35 @@ See `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md`. Security reports: `SECURITY.md`.
 Owner steps (bootstrap, Terraform, Cloudflare DNS, alarm subscription, repo variables) are
 in `docs/runbook.md`. Pushes to `main` deploy through a GitHub OIDC role; there are no
 stored keys or repository secrets.
+
+## Drafting explanations (owner only, costs money)
+
+Explanations are drafted offline with the Claude Message Batches API, written as
+`review: draft` files, and opened as a PR. Nothing is published until you edit a draft, set
+`review: approved` and `reviewed_by`, and merge.
+
+```bash
+# 1. See exactly what would be sent, and the cost. No API call, no key needed.
+npm run draft-explanations -- --track gita --limit 60 --dry-run
+
+# 2. Submit. The key is read from the macOS Keychain into the environment of this one
+#    command only; it is never written to a file or a shell profile.
+ANTHROPIC_API_KEY=$(security find-generic-password -s anthropic-api-key -w) \
+  npm run draft-explanations -- --track gita --limit 60 --submit
+
+# 3. About an hour later: validate, write drafts, open a PR.
+ANTHROPIC_API_KEY=$(security find-generic-password -s anthropic-api-key -w) \
+  npm run draft-explanations -- --collect msgbatch_...
+```
+
+Store the key once with `security add-generic-password -s anthropic-api-key -a "$USER" -w`
+(it prompts; do not paste the key on the command line). Set a monthly spend limit on the key
+in the Anthropic Console.
+
+- Default model `claude-haiku-5-5` (cheapest); `--model claude-sonnet-5-5` for richer prose.
+- Cost, Batches API at half price, deliberately pessimistic estimate printed by `--dry-run`:
+  60 readings with Haiku is about $0.01 to $0.05; a whole 700-verse Gita is well under $1 with
+  Haiku and about $3 to $5 with Sonnet.
+- The model sees only public-domain text and credits, inside a delimited data block; it has
+  no tools and cannot approve anything. Output that fails validation (shape, length, links,
+  markup, unknown citations) is dropped and listed, never repaired. See `scripts/lib/drafting.ts`.
