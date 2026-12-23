@@ -1,0 +1,16 @@
+id: thirukkural-50
+track: thirukkural
+slug: "50"
+ref: Kural 50
+order: 50
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    வையத்துள் வாழ்வாங்கு வாழ்பவன் வானுறையும்
+    தெய்வத்துள் வைக்கப் படும்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Who shares domestic life, by household virtues graced,
+      Shall, mid the Gods, in heaven who dwell, be placed.
+      He who on earth has lived in the conjugal state as he should live, will be placed among the Gods who dwell in heaven.

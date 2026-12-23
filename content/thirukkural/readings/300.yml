@@ -1,0 +1,16 @@
+id: thirukkural-300
+track: thirukkural
+slug: "300"
+ref: Kural 300
+order: 300
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    யாமெய்யாக் கண்டவற்றுள் இல்லை எனைத்தொன்றும்
+    வாய்மையின் நல்ல பிற.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Of all good things we've scanned with studious care,
+      There's nought that can with truthfulness compare.
+      Amidst all that we have seen (described) as real (excellence), there is nothing so good as truthfulness.

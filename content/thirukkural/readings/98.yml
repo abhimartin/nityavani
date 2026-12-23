@@ -1,0 +1,16 @@
+id: thirukkural-98
+track: thirukkural
+slug: "98"
+ref: Kural 98
+order: 98
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    சிறுமையுள் நீங்கிய இன்சொல் மறுமையும்
+    இம்மையும் இன்பம் தரும்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Sweet kindly words, from meanness free, delight of heart,
+      In world to come and in this world impart.
+      Sweet speech, free from harm to others, will give pleasure both in this world and in the next.

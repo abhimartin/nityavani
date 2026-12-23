@@ -1,0 +1,16 @@
+id: thirukkural-160
+track: thirukkural
+slug: "160"
+ref: Kural 160
+order: 160
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    உண்ணாது நோற்பார் பெரியர் பிறர்சொல்லும்
+    இன்னாச்சொல் நோற்பாரின் பின்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Though 'great' we deem the men that fast and suffer pain,
+      Who others' bitter words endure, the foremost place obtain.
+      Those who endure abstinence from food are great, next to those who endure the uncourteous speech of others.

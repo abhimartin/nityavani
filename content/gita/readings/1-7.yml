@@ -1,0 +1,21 @@
+id: gita-1-7
+track: gita
+slug: 1-7
+ref: "1.7"
+order: 7
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अस्माकं तु विशिष्टा ये तान्निबोध द्विजोत्तम ।
+    नायका मम सैन्यस्य संज्ञार्थं तान्ब्रवीमि ते ॥ ७ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    asmākaṃ tu viśiṣṭā ye tānnibodha dvijottama |
+    nāyakā mama sainyasya saṃjñārthaṃ tānbravīmi te || 7 ||
+translations:
+  - source: besant-1922
+    text: "Know further all those who are our chiefs, O best of the twice-born, the leaders of my army; these I name to thee for thy information:"
+  - source: bharati-tamil-gita
+    text: இனி, எனது படைக்கு நாயகராய், நம்முள்ளே சிறந்தோரையுந் தெரிந்து கொள். இருபிறப்பாளரில் மேம்பட்டவனே, குறிப்பின் பொருட்டாக அவர்களை உனக்குச் சொல்லுகிறேன்.
+  - source: gita-press-hindi

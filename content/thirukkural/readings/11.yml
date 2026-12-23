@@ -1,0 +1,17 @@
+id: thirukkural-11
+track: thirukkural
+slug: "11"
+ref: Kural 11
+order: 11
+title: "Chapter 2: வான் சிறப்பு"
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    வான்நின்று உலகம் வழங்கி வருதலால்
+    தான்அமிழ்தம் என்றுணரற் பாற்று.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The world its course maintains through life that rain unfailing gives;
+      Thus rain is known the true ambrosial food of all that lives.
+      By the continuance of rain the world is preserved in existence; it is therefore worthy to be called ambrosia.

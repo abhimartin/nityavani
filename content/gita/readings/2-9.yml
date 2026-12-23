@@ -1,0 +1,27 @@
+id: gita-2-9
+track: gita
+slug: 2-9
+ref: "2.9"
+order: 56
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    सञ्जय उवाच ।
+    एवमुक्त्वा हृषीकेशं गुडाकेशः परन्तपः ।
+    न योत्स्य इति गोविन्दमुक्त्वा तूष्णीं बभूव ह ॥ ९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sañjaya uvāca |
+    evamuktvā hṛṣīkeśaṃ guḍākeśaḥ parantapaḥ |
+    na yotsya iti govindamuktvā tūṣṇīṃ babhūva ha || 9 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Sanjaya said:
+      Gudâkesha, conqueror of his foes, having thus addressed Hrishîkesha and said to Govinda, "I will not fight!", became silent.
+  - source: bharati-tamil-gita
+    text: |-
+      சஞ்ஜயன் சொல்லுகிறான்:
+      "பகைவரைக் கொளுத்தும் பார்த்தனங்கு பசுநிரை காக்கும் பகவனை நோக்கிப் "போரினிப் புரியேன்" என்று வாய் புதைத்திருந்தான்."
+  - source: gita-press-hindi

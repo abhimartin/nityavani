@@ -1,0 +1,21 @@
+id: gita-6-12
+track: gita
+slug: 6-12
+ref: "6.12"
+order: 245
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    तत्रैकाग्रं मनः कृत्वा यतचित्तेन्द्रियक्रियः ।
+    उपविश्यासने युञ्ज्याद्योगमात्मविशुद्धये ॥ १२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    tatraikāgraṃ manaḥ kṛtvā yatacittendriyakriyaḥ |
+    upaviśyāsane yuñjyādyogamātmaviśuddhaye || 12 ||
+translations:
+  - source: besant-1922
+    text: There, having made the mind one-pointed, with thought and the functions of the senses subdued, steady on his seat, he should practise yoga for the purification of the self.
+  - source: bharati-tamil-gita
+    text: அங்கு மனதை ஒருமுகமாக்கி, உள்ளத்தையும் புறச் செயல்களையும் நன்கு கட்டுப்படுத்தி, ஆசனத்தமர்ந்து, ஆத்மா நன்கு தூய்மையடையும்படி யோகத்திலே பொருந்தக் கடவான்.
+  - source: gita-press-hindi

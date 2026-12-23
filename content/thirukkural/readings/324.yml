@@ -1,0 +1,16 @@
+id: thirukkural-324
+track: thirukkural
+slug: "324"
+ref: Kural 324
+order: 324
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    நல்லாறு எனப்படுவது யாதெனின் யாதொன்றும்
+    கொல்லாமை சூழும் நெறி.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      You ask, What is the good and perfect way?
+      'Tis path of him who studies nought to slay.
+      Good path is that which considers how it may avoid killing any creature.

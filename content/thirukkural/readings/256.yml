@@ -1,0 +1,16 @@
+id: thirukkural-256
+track: thirukkural
+slug: "256"
+ref: Kural 256
+order: 256
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    தினற்பொருட்டால் கொல்லாது உலகெனின் யாரும்
+    விலைப்பொருட்டால் ஊன்றருவா ரில்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      'We eat the slain,' you say, by us no living creatures die;
+      Who'd kill and sell, I pray, if none came there the flesh to buy?
+      If the world does not destroy life for the purpose of eating, then no one would sell flesh for the sake of money.

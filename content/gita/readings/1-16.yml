@@ -1,0 +1,21 @@
+id: gita-1-16
+track: gita
+slug: 1-16
+ref: "1.16"
+order: 16
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः ।
+    नकुलः सहदेवश्च सुघोषमणिपुष्पकौ ॥ १६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    anantavijayaṃ rājā kuntīputro yudhiṣṭhiraḥ |
+    nakulaḥ sahadevaśca sughoṣamaṇipuṣpakau || 16 ||
+translations:
+  - source: besant-1922
+    text: The King Yudhishthira, the son of Kuntî, blew Anantavijaya; Nakula and Sahadeva, Sughosha and Manipushpaka.
+  - source: bharati-tamil-gita
+    text: குந்தி மகனாகிய யுதிஷ்டிரராஜன் அநந்த விஜயன் என்ற சங்கையும், நகுலனும் சகதேவனும் (முறையே) சுகோஷம், மணிபுஷ்பகம் என்ற சங்குகளையும் ஊதினர்.
+  - source: gita-press-hindi

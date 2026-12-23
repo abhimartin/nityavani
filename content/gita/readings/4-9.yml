@@ -1,0 +1,21 @@
+id: gita-4-9
+track: gita
+slug: 4-9
+ref: "4.9"
+order: 171
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    जन्म कर्म च मे दिव्यमेवं यो वेत्ति तत्त्वतः ।
+    त्यक्त्वा देहं पुनर्जन्म नैति मामेति सोऽर्जुन ॥ ९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    janma karma ca me divyamevaṃ yo vetti tattvataḥ |
+    tyaktvā dehaṃ punarjanma naiti māmeti so'rjuna || 9 ||
+translations:
+  - source: besant-1922
+    text: He who thus knoweth My divine birth and action, in its essence, having abandoned the body, cometh not to birth again, but cometh unto Me, O Arjuna.
+  - source: bharati-tamil-gita
+    text: எனது தெய்வத்தன்மை கொண்ட பிறப்பும் செய்கையும் இங்ஙனமென்பதை உள்ளபடி யுணர்வோன் உடலைத் துறந்த பின்னர் மறு பிறப்பு எய்துவதில்லை. அர்ஜுனா! அவன் என்னை எய்துகிறான்.
+  - source: gita-press-hindi

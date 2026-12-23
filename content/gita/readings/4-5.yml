@@ -1,0 +1,27 @@
+id: gita-4-5
+track: gita
+slug: 4-5
+ref: "4.5"
+order: 167
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    बहूनि मे व्यतीतानि जन्मानि तव चार्जुन ।
+    तान्यहं वेद सर्वाणि न त्वं वेत्थ परन्तप ॥ ५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    bahūni me vyatītāni janmāni tava cārjuna |
+    tānyahaṃ veda sarvāṇi na tvaṃ vettha parantapa || 5 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      Many births have been left behind by Me and by thee, O Arjuna. I know them all, but thou knowest not thine, O Parantapa.
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீபகவான் சொல்லுகிறான்:
+      அர்ஜுனா! எனக்குப் பல ஜன்மங்கள் கழிந்திருக்கின்றன. உனக்கும் அப்படியே. பார்த்தா! நான் அவற்றை எல்லாம் அறிவேன்; நீ அவற்றை அறிகிலை.
+  - source: gita-press-hindi

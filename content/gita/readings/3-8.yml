@@ -1,0 +1,21 @@
+id: gita-3-8
+track: gita
+slug: 3-8
+ref: "3.8"
+order: 127
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः ।
+    शरीरयात्राऽपि च ते न प्रसिध्येदकर्मणः ॥ ८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    niyataṃ kuru karma tvaṃ karma jyāyo hyakarmaṇaḥ |
+    śarīrayātrā'pi ca te na prasidhyedakarmaṇaḥ || 8 ||
+translations:
+  - source: besant-1922
+    text: Perform thou right action, for, action is superior to inaction, and, inactive, even the maintenance of thy body would not be possible.
+  - source: bharati-tamil-gita
+    text: விதிக்கப்பட்ட தொழிலை நீ செய். தொழில் தொழிலின்மையைக் காட்டிலும் சிறந்ததன்றோ? தொழிலின்றி இருப்பதால் உடம்பைக் கொண்டு செலுத்துதல்கூட உனக்கில்லாமல் போய்விடும்.
+  - source: gita-press-hindi

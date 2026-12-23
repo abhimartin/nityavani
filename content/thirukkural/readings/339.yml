@@ -1,0 +1,16 @@
+id: thirukkural-339
+track: thirukkural
+slug: "339"
+ref: Kural 339
+order: 339
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    உறங்கு வதுபோலுஞ் சாக்காடு உறங்கி
+    விழிப்பது போலும் பிறப்பு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Death is sinking into slumbers deep;
+      Birth again is waking out of sleep.
+      Death is like sleep; birth is like awaking from it.

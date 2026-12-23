@@ -1,0 +1,16 @@
+id: thirukkural-150
+track: thirukkural
+slug: "150"
+ref: Kural 150
+order: 150
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அறன்வரையான் அல்ல செயினும் பிறன்வரையாள்
+    பெண்மை நயவாமை நன்று.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Though virtue's bounds he pass, and evil deeds hath wrought;
+      At least, 'tis good if neighbour's wife he covet not.
+      Though a man perform no virtuous deeds and commit (every) vice, it will be well if he desire not the womanhood of her who is within the limit (of the house) of another.

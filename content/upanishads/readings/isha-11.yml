@@ -1,0 +1,18 @@
+id: upanishads-isha-11
+track: upanishads
+slug: isha-11
+ref: Isha 11
+order: 11
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    विद्यां चाविद्यां च यस्तद्वेदोभयँ सह ।
+    अविद्यया मृत्युं तीर्त्वा विद्ययाऽमृतमश्नुते ॥ ११ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    vidyāṃ cāvidyāṃ ca yastadvedobhayam̐ saha |
+    avidyayā mṛtyuṃ tīrtvā vidyayā'mṛtamaśnute || 11 ||
+translations:
+  - source: paramananda-1919
+    text: He who knows at the same time both Vidya and Avidya, crosses over death by Avidya and attains immortality through Vidya.

@@ -1,0 +1,16 @@
+id: thirukkural-204
+track: thirukkural
+slug: "204"
+ref: Kural 204
+order: 204
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    மறந்தும் பிறன்கேடு சூழற்க சூழின்
+    அறஞ்சூழும் சூழ்ந்தவன் கேடு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Though good thy soul forget, plot not thy neighbour's fall,
+      Thy plans shall 'virtue's Power' by ruin to thyself forestall.
+      Even though forgetfulness meditate not the ruin of another. Virtue will meditate the ruin of him who thus meditates.

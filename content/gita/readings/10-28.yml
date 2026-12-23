@@ -1,0 +1,21 @@
+id: gita-10-28
+track: gita
+slug: 10-28
+ref: "10.28"
+order: 400
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    आयुधानामहं वज्रं धेनूनामस्मि कामधुक् ।
+    प्रजनश्चास्मि कन्दर्पः सर्पाणामस्मि वासुकिः ॥ २८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    āyudhānāmahaṃ vajraṃ dhenūnāmasmi kāmadhuk |
+    prajanaścāsmi kandarpaḥ sarpāṇāmasmi vāsukiḥ || 28 ||
+translations:
+  - source: besant-1922
+    text: Of weapons I am the thunderbolt; of cows I am Kâmadhuk; I am Kandarpa of the progenitors; of serpents Vâsuki am I.
+  - source: bharati-tamil-gita
+    text: ஆயுதங்களில் நான் வஜ்ரம்; பசுக்களில் நான் காமதேனு; பிறப்பிப்போரில் நான் மன்மதன்; பாம்புகளில் வாசுகி.
+  - source: gita-press-hindi

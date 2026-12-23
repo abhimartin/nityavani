@@ -1,0 +1,21 @@
+id: gita-5-15
+track: gita
+slug: 5-15
+ref: "5.15"
+order: 219
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    नादत्ते कस्यचित्पापं न चैव सुकृतं विभुः ।
+    अज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः ॥ १५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    nādatte kasyacitpāpaṃ na caiva sukṛtaṃ vibhuḥ |
+    ajñānenāvṛtaṃ jñānaṃ tena muhyanti jantavaḥ || 15 ||
+translations:
+  - source: besant-1922
+    text: The Lord accepteth neither the evil-doing nor yet the well-doing of any. Wisdom is enveloped by unwisdom; therewith mortals are deluded.
+  - source: bharati-tamil-gita
+    text: எவனையும் பாவி அல்லது நற்செய்கையுடையோனென்று கடவுள் ஏற்பதில்லை. அஞ்ஞானத்தால் ஞானம் சூழப்பட்டிருக்கிறது. அதனால் ஜந்துக்கள், மயக்கமெய்துகின்றன.
+  - source: gita-press-hindi

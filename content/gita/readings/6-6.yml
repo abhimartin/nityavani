@@ -1,0 +1,21 @@
+id: gita-6-6
+track: gita
+slug: 6-6
+ref: "6.6"
+order: 239
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    बन्धुरात्माऽऽत्मनस्तस्य येनात्मैवात्मना जितः ।
+    अनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत् ॥ ६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    bandhurātmā''tmanastasya yenātmaivātmanā jitaḥ |
+    anātmanastu śatrutve vartetātmaiva śatruvat || 6 ||
+translations:
+  - source: besant-1922
+    text: The Self is the friend of the self of him in whom the self by the Self is vanquished; but to the unsubdued self the Self verily becometh hostile as an enemy.
+  - source: bharati-tamil-gita
+    text: தன்னைத் தான் வென்றவனே தனக்குத் தான் நண்பன்; தன்னைத் தான் வெல்லாதான் தனக்குத் தான் பகைவன் போற் கேடு சூழ்கிறான்.
+  - source: gita-press-hindi

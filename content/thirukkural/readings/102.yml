@@ -1,0 +1,16 @@
+id: thirukkural-102
+track: thirukkural
+slug: "102"
+ref: Kural 102
+order: 102
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    காலத்தி னாற்செய்த நன்றி சிறிதெனினும்
+    ஞாலத்தின் மாணப் பெரிது.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      A timely benefit, -though thing of little worth,
+      The gift itself, -in excellence transcends the earth.
+      A favour conferred in the time of need, though it be small (in itself), is (in value) much larger than the world.

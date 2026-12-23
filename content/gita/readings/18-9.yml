@@ -1,0 +1,21 @@
+id: gita-18-9
+track: gita
+slug: 18-9
+ref: "18.9"
+order: 632
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    कार्यमित्येव यत्कर्म नियतं क्रियतेऽर्जुन ।
+    सङ्गं त्यक्त्वा फलं चैव स त्यागः सात्त्विको मतः ॥ ९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    kāryamityeva yatkarma niyataṃ kriyate'rjuna |
+    saṅgaṃ tyaktvā phalaṃ caiva sa tyāgaḥ sāttviko mataḥ || 9 ||
+translations:
+  - source: besant-1922
+    text: He who performeth a prescribed action, saying, "it ought to be done," O Arjuna, relinquishing attachment and also fruit, that relinquishment is regarded as pure.
+  - source: bharati-tamil-gita
+    text: நியமத்துக் கிணங்கிய செய்கையை, 'இது செய்தற்குரியது' என்னு மெண்ணத்தால் செய்து, அதில் *ஒட்டுதலையும் பயன் வேண்டலையும் ஒருவன் விட்டுவிடுவானாயின் அவனுடைய தியாகமே சாத்விகம் எனப்படும். (*ஒட்டுதல் = விருப்பம்)
+  - source: gita-press-hindi

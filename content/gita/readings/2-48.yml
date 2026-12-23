@@ -1,0 +1,21 @@
+id: gita-2-48
+track: gita
+slug: 2-48
+ref: "2.48"
+order: 95
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।
+    सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥ ४८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yogasthaḥ kuru karmāṇi saṅgaṃ tyaktvā dhanañjaya |
+    siddhyasiddhyoḥ samo bhūtvā samatvaṃ yoga ucyate || 48 ||
+translations:
+  - source: besant-1922
+    text: "Perform action, O Dhananjaya, dwelling in union with the divine, renouncing attachments and balanced evenly in success and failure: equilibrium is called yoga."
+  - source: bharati-tamil-gita
+    text: தனஞ்ஜயா! யோகத்தில் நின்று பற்றை நீக்கி வெற்றி தோல்விகளை நிகரெனக்கொண்டு தொழில்களைச் செய்க. நடுநிலையே யோகமெனப்படும்.
+  - source: gita-press-hindi

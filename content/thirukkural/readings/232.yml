@@ -1,0 +1,16 @@
+id: thirukkural-232
+track: thirukkural
+slug: "232"
+ref: Kural 232
+order: 232
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    உரைப்பார் உரைப்பவை எல்லாம் இரப்பார்க்கொன்று
+    ஈவார்மேல் நிற்கும் புகழ்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The speech of all that speak agrees to crown
+      The men that give to those that ask, with fair renown.
+      Whatsoever is spoken in the world will abide as praise upon that man who gives alms to the poor.

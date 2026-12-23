@@ -1,0 +1,27 @@
+id: gita-11-5
+track: gita
+slug: 11-5
+ref: "11.5"
+order: 419
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः ।
+    नानाविधानि दिव्यानि नानावर्णाकृतीनि च ॥ ५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    paśya me pārtha rūpāṇi śataśo'tha sahasraśaḥ |
+    nānāvidhāni divyāni nānāvarṇākṛtīni ca || 5 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      Behold, O Pârtha, a Form of Me, a hundredfold, a thousandfold, various in kind, divine, various in colours and shapes.
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீபகவான் சொல்லுகிறான்:
+      பல நூறாகவும், பல்லாயிரமாகவும் வகை பல, நிறம் பல, அளவு பலவாகும் என் திவ்ய ரூபங்களைப் பார்! பார்த்தா!
+  - source: gita-press-hindi

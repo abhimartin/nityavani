@@ -1,0 +1,18 @@
+id: upanishads-isha-10
+track: upanishads
+slug: isha-10
+ref: Isha 10
+order: 10
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    अन्यदेवाहुर्विद्ययाऽन्यदाहुरविद्यया ।
+    इति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे ॥ १० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    anyadevāhurvidyayā'nyadāhuravidyayā |
+    iti śuśruma dhīrāṇāṃ ye nastadvicacakṣire || 10 ||
+translations:
+  - source: paramananda-1919
+    text: By Vidya one end is attained; by Avidya, another. Thus we have heard from the wise men who taught this.

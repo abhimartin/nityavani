@@ -1,0 +1,16 @@
+id: thirukkural-113
+track: thirukkural
+slug: "113"
+ref: Kural 113
+order: 113
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை
+    அன்றே யொழிய விடல்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Though only good it seem to give, yet gain
+      By wrong acquired, not e'en one day retain!
+      Forsake in the very moment (of acquisition) that gain which, though it should bring advantage, is without equity.

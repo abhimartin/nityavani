@@ -1,0 +1,21 @@
+id: gita-17-5
+track: gita
+slug: 17-5
+ref: "17.5"
+order: 600
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अशास्त्रविहितं घोरं तप्यन्ते ये तपो जनाः ।
+    दम्भाहङ्कारसंयुक्ताः कामरागबलान्विताः ॥ ५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    aśāstravihitaṃ ghoraṃ tapyante ye tapo janāḥ |
+    dambhāhaṅkārasaṃyuktāḥ kāmarāgabalānvitāḥ || 5 ||
+translations:
+  - source: besant-1922
+    text: The men who perform severe austerities, unenjoined by the Scriptures, wedded to vanity and egoism, impelled by the force of their desires and passions,
+  - source: bharati-tamil-gita
+    text: (சிலர்) சாஸ்திர நியமத்தை மீறி, டம்பமும் அகங்காரமு முடையோராய், விருப்பத்திலும், விழைவிலும் சார்புற்றவர்களாய் கோரமான தவஞ் செய்கிறார்கள்.
+  - source: gita-press-hindi

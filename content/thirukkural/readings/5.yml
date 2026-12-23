@@ -1,0 +1,16 @@
+id: thirukkural-5
+track: thirukkural
+slug: "5"
+ref: Kural 5
+order: 5
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    இருள்சேர் இருவினையும் சேரா இறைவன்
+    பொருள்சேர் புகழ்புரிந்தார் மாட்டு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The men, who on the 'King's' true praised delight to dwell,
+      Affects not them the fruit of deeds done ill or well.
+      The two-fold deeds that spring from darkness shall not adhere to those who delight in the true praise of God.

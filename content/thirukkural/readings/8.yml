@@ -1,0 +1,16 @@
+id: thirukkural-8
+track: thirukkural
+slug: "8"
+ref: Kural 8
+order: 8
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அறவாழி அந்தணன் தாள்சேர்ந்தார்க் கல்லால்
+    பிறவாழி நீந்தல் அரிது.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Unless His feet 'the Sea of Good, the Fair and Bountiful,' men gain,
+      'Tis hard the further bank of being's changeful sea to attain.
+      None can swim the sea of vice, but those who are united to the feet of that gracious Being who is a sea of virtue.

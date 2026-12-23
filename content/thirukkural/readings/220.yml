@@ -1,0 +1,16 @@
+id: thirukkural-220
+track: thirukkural
+slug: "220"
+ref: Kural 220
+order: 220
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    ஒப்புரவி னால்வரும் கேடெனின் அஃதொருவன்
+    விற்றுக்கோள் தக்க துடைத்து.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Though by 'beneficence,' the loss of all should come,
+      'Twere meet man sold himself, and bought it with the sum.
+      If it be said that loss will result from benevolence, such loss is worth being procured even by the sale of one's self.

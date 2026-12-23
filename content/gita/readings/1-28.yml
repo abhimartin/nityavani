@@ -1,0 +1,26 @@
+id: gita-1-28
+track: gita
+slug: 1-28
+ref: "1.28"
+order: 28
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    कृपया परयाऽऽविष्टो विषीदन्निदमब्रवीत् ।
+    अर्जुन उवाच ।
+    दृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम् ॥ २८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    kṛpayā parayā''viṣṭo viṣīdannidamabravīt |
+    arjuna uvāca |
+    dṛṣṭvemaṃ svajanaṃ kṛṣṇa yuyutsuṃ samupasthitam || 28 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Deeply moved to pity, thus uttered in sadness:
+      Arjuna said:
+      Seeing these my kinsmen, O Krishna, arrayed, eager to fight,
+  - source: bharati-tamil-gita
+    text: '"கண்ணா! போர் செய்ய வேண்டி இங்கு திரண்டு நிற்கும் சுற்றத்தார்களைக் கண்டு,'
+  - source: gita-press-hindi

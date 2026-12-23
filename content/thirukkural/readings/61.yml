@@ -1,0 +1,17 @@
+id: thirukkural-61
+track: thirukkural
+slug: "61"
+ref: Kural 61
+order: 61
+title: "Chapter 7: மக்கட்பேறு"
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    பெறுமவற்றுள் யாமறிவது இல்லை அறிவறிந்த
+    மக்கட்பேறு அல்ல பிற.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Of all that men acquire, we know not any greater gain,
+      Than that which by the birth of learned children men obtain.
+      Among all the benefits that may be acquired, we know no greater benefit than the acquisition of intelligent children.

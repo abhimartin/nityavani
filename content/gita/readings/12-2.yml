@@ -1,0 +1,27 @@
+id: gita-12-2
+track: gita
+slug: 12-2
+ref: "12.2"
+order: 471
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    मय्यावेश्य मनो ये मां नित्ययुक्ता उपासते ।
+    श्रद्धया परयोपेतास्ते मे युक्ततमा मताः ॥ २ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    mayyāveśya mano ye māṃ nityayuktā upāsate |
+    śraddhayā parayopetāste me yuktatamā matāḥ || 2 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      They who with mind fixed on Me ever harmonised worship Me, with faith supreme endowed, these, in My opinion, are best in yoga.
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீபகவான் சொல்லுகிறான்:
+      என்னிடத்தே மனத்தைச் செலுத்தி நித்திய யோகிகளாய், உயர்ந்த நம்பிக்கையுடன் என்னை வழிபடுவோர் யாவரோ, அவர்களே யோகத்தில் சிறந்தாரென நான் கருதுகிறேன்.
+  - source: gita-press-hindi

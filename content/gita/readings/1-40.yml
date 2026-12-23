@@ -1,0 +1,21 @@
+id: gita-1-40
+track: gita
+slug: 1-40
+ref: "1.40"
+order: 40
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः ।
+    धर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत ॥ ४० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    kulakṣaye praṇaśyanti kuladharmāḥ sanātanāḥ |
+    dharme naṣṭe kulaṃ kṛtsnamadharmo'bhibhavatyuta || 40 ||
+translations:
+  - source: besant-1922
+    text: In the destruction of a family the immemorial family traditions perish; in the perishing of tradition, lawlessness overcomes the whole family;
+  - source: bharati-tamil-gita
+    text: குல நாசத்தால் என்றுமுள்ள குலதர்மங்கள் அழிகின்றன. தர்மம் அழிவதனால் குல முழுதையும் அதர்மம் சூழ்கிறதன்றே?
+  - source: gita-press-hindi

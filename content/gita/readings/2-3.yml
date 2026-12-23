@@ -1,0 +1,21 @@
+id: gita-2-3
+track: gita
+slug: 2-3
+ref: "2.3"
+order: 50
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    क्लैव्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते ।
+    क्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ट परन्तप ॥ ३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    klaivyaṃ mā sma gamaḥ pārtha naitattvayyupapadyate |
+    kṣudraṃ hṛdayadaurbalyaṃ tyaktvottiṣṭa parantapa || 3 ||
+translations:
+  - source: besant-1922
+    text: Yield not to impotence, O Partha! it doth not befit thee. Shake off this paltry faint-heartedness! Stand up, Parantapa!
+  - source: bharati-tamil-gita
+    text: பார்த்தா! பேடித்தன்மையடையாதே! இது நினக்குப் பொருந்தது. இழிபட்ட மனத் தளர்ச்சியை நீக்கி எழுந்து நில்; பகைவரைச் சுடுவோனே!
+  - source: gita-press-hindi

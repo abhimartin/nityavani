@@ -1,0 +1,16 @@
+id: thirukkural-9
+track: thirukkural
+slug: "9"
+ref: Kural 9
+order: 9
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    கோளில் பொறியின் குணமிலவே எண்குணத்தான்
+    தாளை வணங்காத் தலை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Before His foot, 'the Eight-fold Excellence,' with unbent head,
+      Who stands, like palsied sense, is to all living functions dead.
+      The head that worships not the feet of Him who is possessed of eight attributes, is as useless as a sense without the power of sensation.

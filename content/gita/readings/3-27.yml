@@ -1,0 +1,21 @@
+id: gita-3-27
+track: gita
+slug: 3-27
+ref: "3.27"
+order: 146
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः ।
+    अहङ्कारविमूढात्मा कर्ताऽहमिति मन्यते ॥ २७ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    prakṛteḥ kriyamāṇāni guṇaiḥ karmāṇi sarvaśaḥ |
+    ahaṅkāravimūḍhātmā kartā'hamiti manyate || 27 ||
+translations:
+  - source: besant-1922
+    text: 'All actions are wrought by the qualities of nature only. The self, deluded by egoism, thinketh: "I am the doer."'
+  - source: bharati-tamil-gita
+    text: எங்கும் தொழில்கள் இயற்கையின் குணங்களால் செய்யப்படுகின்றன. அகங்காரத்தால் மயங்கியவன், "நான் செய்கிறேன்" என்று நினைக்கிறான்.
+  - source: gita-press-hindi

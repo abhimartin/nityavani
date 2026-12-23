@@ -1,0 +1,27 @@
+id: gita-2-2
+track: gita
+slug: 2-2
+ref: "2.2"
+order: 49
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    कुतस्त्वा कश्मलमिदं विषमे समुपस्थितम् ।
+    अनार्यजुष्टमस्वर्ग्यमकीर्तिकरमर्जुन ॥ २ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    kutastvā kaśmalamidaṃ viṣame samupasthitam |
+    anāryajuṣṭamasvargyamakīrtikaramarjuna || 2 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      Whence hath this dejection befallen thee in this perilous strait, ignoble, heaven-closing, infamous, O Arjuna?
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீ பகவான் சொல்லுகிறான்.
+      இந்த முட்டுதலில் இவ்வுள்ளச் சோர்வை நீ எங்கிருந்து பெற்றாய்? இஃது ஆரியருக்குத் தகாது. வானுலகைத் தடுப்பது; அபகீர்த்தி தருவது அர்ஜுனா!
+  - source: gita-press-hindi

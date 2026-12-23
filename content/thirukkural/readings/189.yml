@@ -1,0 +1,16 @@
+id: thirukkural-189
+track: thirukkural
+slug: "189"
+ref: Kural 189
+order: 189
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அறன்நோக்கி ஆற்றுங்கொல் வையம் புறன்நோக்கிப்
+    புன்சொல் உரைப்பான் பொறை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      'Tis charity, I ween, that makes the earth sustain their load.
+      Who, neighbours' absence watching, tales or slander tell abroad.
+      The world through charity supports the weight of those who reproach others observing their absence.

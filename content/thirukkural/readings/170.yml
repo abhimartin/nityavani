@@ -1,0 +1,16 @@
+id: thirukkural-170
+track: thirukkural
+slug: "170"
+ref: Kural 170
+order: 170
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அழுக்கற்று அகன்றாரும் இல்லை அஃதுஇல்லார்
+    பெருக்கத்தில் தீர்ந்தாரும் இல்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      No envious men to large and full felicity attain;
+      No men from envy free have failed a sure increase to gain.
+      Never have the envious become great; never have those who are free from envy been without greatness.

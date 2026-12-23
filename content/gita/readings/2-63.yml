@@ -1,0 +1,21 @@
+id: gita-2-63
+track: gita
+slug: 2-63
+ref: "2.63"
+order: 110
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः ।
+    स्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥ ६३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    krodhādbhavati sammohaḥ sammohātsmṛtivibhramaḥ |
+    smṛtibhraṃśādbuddhināśo buddhināśātpraṇaśyati || 63 ||
+translations:
+  - source: besant-1922
+    text: From anger proceedeth delusion; from delusion confused memory; from confused memory the destruction of Reason; from destruction of Reason he perishes.
+  - source: bharati-tamil-gita
+    text: சினத்தால் மயக்கம்; மயக்கத்தால் நினைவு தவறுதல்; நினைவுத் தவறுதலால் புத்தி நாசம்; புத்தி நாசத்தால் அழிகிறான்.
+  - source: gita-press-hindi

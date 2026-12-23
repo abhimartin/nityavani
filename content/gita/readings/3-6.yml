@@ -1,0 +1,21 @@
+id: gita-3-6
+track: gita
+slug: 3-6
+ref: "3.6"
+order: 125
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    कर्मेन्द्रियाणि संयम्य य आस्ते मनसा स्मरन् ।
+    इन्द्रियार्थान्विमूढात्मा मिथ्याचारः स उच्यते ॥ ६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    karmendriyāṇi saṃyamya ya āste manasā smaran |
+    indriyārthānvimūḍhātmā mithyācāraḥ sa ucyate || 6 ||
+translations:
+  - source: besant-1922
+    text: Who sitteth, controlling the organs of action, but dwelling in his mind on the objects of the senses, that bewildered man is called a hypocrite.
+  - source: bharati-tamil-gita
+    text: கர்மேந்திரியங்களை அடக்கிக்கொண்டு, ஆனால் இந்திரிய விஷயங்களை மனத்தால் ஸ்மரித்துக் கொண்டிருப்போனாகிய மூடாத்மா பொய்யொழுக்கமுடையவனென்று சொல்லப்படுகிறான்.
+  - source: gita-press-hindi

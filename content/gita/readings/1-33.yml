@@ -1,0 +1,21 @@
+id: gita-1-33
+track: gita
+slug: 1-33
+ref: "1.33"
+order: 33
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    येषामर्थे काङ्क्षितं नो राज्यं भोगाः सुखानि च ।
+    त इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च ॥ ३३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yeṣāmarthe kāṅkṣitaṃ no rājyaṃ bhogāḥ sukhāni ca |
+    ta ime'vasthitā yuddhe prāṇāṃstyaktvā dhanāni ca || 33 ||
+translations:
+  - source: besant-1922
+    text: Those for whose sake we desire kingdom, enjoyments and pleasures, they stand here in battle, abandoning life and riches—
+  - source: bharati-tamil-gita
+    text: யாவர் பொருட்டு நாம் ராஜ்யத்தையும், போகங்களையும், இன்பங்களையும் விரும்புகிறோமோ, அவர்கள் உயிரையும் செல்வங்களையும் துறந்தோராய் இங்கு வந்து நிற்கிறார்கள்.
+  - source: gita-press-hindi

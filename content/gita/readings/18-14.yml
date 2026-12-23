@@ -1,0 +1,23 @@
+id: gita-18-14
+track: gita
+slug: 18-14
+ref: "18.14"
+order: 637
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अधिष्ठानं तथा कर्ता करणं च पृथग्विधम् ।
+    विविधाश्च पृथक्चेष्टा दैवं चैवात्र पञ्चमम् ॥ १४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    adhiṣṭhānaṃ tathā kartā karaṇaṃ ca pṛthagvidham |
+    vividhāśca pṛthakceṣṭā daivaṃ caivātra pañcamam || 14 ||
+translations:
+  - source: besant-1922
+    text: The body, the actor, the various organs, the diverse kinds of energies, and the presiding deities also, the fifth.
+  - source: bharati-tamil-gita
+    text: 'அவை* இடம், கர்த்தா, பலவிதக் கரணங்கள், வெவ்வேறு வகைப்பட்ட செயல் முறைகள், இயற்கை என ஐந்து. (*கர்த்தா = தொழில் செய்வோன்; கரணம் = கருவி. உட்கரணங்களாவன: மனம், புத்தி, சித்தம், அகங்காரம்; புறக்கரணங்கள் புலன்களும் பூதக் கருவிகளுமாம், "தைவம்" இயற்கை.)'
+  - source: gita-press-hindi
+alignment: uncertain
+alignment_note: "Besant 4th ed.: Sanskrit verse 14 is followed by Besant's label (15). The English reads as this verse's content; check against the scan before approving."

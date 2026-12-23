@@ -1,0 +1,16 @@
+id: thirukkural-119
+track: thirukkural
+slug: "119"
+ref: Kural 119
+order: 119
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    சொற்கோட்டம் இல்லது செப்பம் ஒருதலையா
+    உட்கோட்டம் இன்மை பெறின்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Inflexibility in word is righteousness,
+      If men inflexibility of soul possess.
+      Freedom from obliquity of speech is rectitude, if there be (corresponding) freedom from bias of mind.

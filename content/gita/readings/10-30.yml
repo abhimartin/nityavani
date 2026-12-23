@@ -1,0 +1,21 @@
+id: gita-10-30
+track: gita
+slug: 10-30
+ref: "10.30"
+order: 402
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    प्रह्लादश्चास्मि दैत्यानां कालः कलयतामहम् ।
+    मृगाणां च मृगेन्द्रोऽहं वैनतेयश्च पक्षिणाम् ॥ ३० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    prahlādaścāsmi daityānāṃ kālaḥ kalayatāmaham |
+    mṛgāṇāṃ ca mṛgendro'haṃ vainateyaśca pakṣiṇām || 30 ||
+translations:
+  - source: besant-1922
+    text: And I am Prahlâda of Daityas; of calculators Time am I; and of wild beasts I the imperial beast; and Vainateya of birds.
+  - source: bharati-tamil-gita
+    text: அசுரரில் பிரகலாதன் யான்; இயங்குவனவற்றில் காலம் யான்; விலங்குகளில் சிங்கம்; பறவைகளில் கருடன்.
+  - source: gita-press-hindi

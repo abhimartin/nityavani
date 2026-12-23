@@ -1,0 +1,19 @@
+id: upanishads-isha-1
+track: upanishads
+slug: isha-1
+ref: Isha 1
+order: 1
+title: Isha Upanishad
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    ॐ ईशा वास्यमिदँ सर्वं यत्किञ्च जगत्यां जगत् ।
+    तेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    oṃ īśā vāsyamidam̐ sarvaṃ yatkiñca jagatyāṃ jagat |
+    tena tyaktena bhuñjīthā mā gṛdhaḥ kasyasviddhanam || 1 ||
+translations:
+  - source: paramananda-1919
+    text: All this, whatsoever exists in the universe, should be covered by the Lord. Having renounced (the unreal), enjoy (the Real). Do not covet the wealth of any man.

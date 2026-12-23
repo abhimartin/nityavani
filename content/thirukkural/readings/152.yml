@@ -1,0 +1,16 @@
+id: thirukkural-152
+track: thirukkural
+slug: "152"
+ref: Kural 152
+order: 152
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    பொறுத்தல் இறப்பினை என்றும் அதனை
+    மறத்தல் அதனினும் நன்று.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Forgiving trespasses is good always;
+      Forgetting them hath even higher praise;
+      Bear with reproach even when you can retaliate; but to forget it will be still better than that.

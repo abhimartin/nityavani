@@ -1,0 +1,21 @@
+id: gita-3-9
+track: gita
+slug: 3-9
+ref: "3.9"
+order: 128
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः ।
+    तदर्थं कर्म कौन्तेय मुक्तसङ्गः समाचर ॥ ९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yajñārthātkarmaṇo'nyatra loko'yaṃ karmabandhanaḥ |
+    tadarthaṃ karma kaunteya muktasaṅgaḥ samācara || 9 ||
+translations:
+  - source: besant-1922
+    text: The world is bound by action, unless performed for the sake of sacrifice; for that sake, free from attachment, O son of Kuntî, perform thou action.
+  - source: bharati-tamil-gita
+    text: வேள்வியின் பொருட்டென்று செய்யப்படுவது தவிர மற்றைத் தொழில் மனிதருக்குத் தளையாகிறது. ஆதலால், குந்தி மகனே, பற்றை களைந்து தொழில் செய்து கொண்டிரு.
+  - source: gita-press-hindi

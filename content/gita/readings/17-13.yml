@@ -1,0 +1,21 @@
+id: gita-17-13
+track: gita
+slug: 17-13
+ref: "17.13"
+order: 608
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    विधिहीनमसृष्टान्नं मन्त्रहीनमदक्षिणम् ।
+    श्रद्धाविरहितं यज्ञं तामसं परिचक्षते ॥ १३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    vidhihīnamasṛṣṭānnaṃ mantrahīnamadakṣiṇam |
+    śraddhāvirahitaṃ yajñaṃ tāmasaṃ paricakṣate || 13 ||
+translations:
+  - source: besant-1922
+    text: The sacrifice contrary to the ordinances, without distributing food, devoid of words of power and without gifts, empty of faith, is said to be of darkness.
+  - source: bharati-tamil-gita
+    text: விதி தவறியது, பிறர்க்குணவு தராதது, மந்திரமற்றது, தக்ஷிணையற்றது, நம்பிக்கையின்றிச் செய்யப்படுவது -- இத்தகைய வேள்வியைத் தாமசமென்பர்.
+  - source: gita-press-hindi

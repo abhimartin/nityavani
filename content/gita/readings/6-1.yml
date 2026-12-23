@@ -1,0 +1,28 @@
+id: gita-6-1
+track: gita
+slug: 6-1
+ref: "6.1"
+order: 234
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    अनाश्रितः कर्मफलं कार्यं कर्म करोति यः ।
+    स संन्यासी च योगी च न निरग्निर्न चाक्रियः ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    anāśritaḥ karmaphalaṃ kāryaṃ karma karoti yaḥ |
+    sa saṃnyāsī ca yogī ca na niragnirna cākriyaḥ || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      He that performeth such action as his duty, independently of the fruit of action, he is an ascetic, he is a Yogî, not he that is without fire, and without rites.
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீபகவான் சொல்லுகிறான்:
+      செய்கையின் பயனில் சார்பின்றிச் செய்யத்தக்கது செய்வோன் துறவி; அவனே யோகி, தீ வளர்க்காதவனும் கிரியை செய்யாதவனும் அவன் ஆகார்.
+  - source: gita-press-hindi
+title: "Chapter 6: Dhyana Yoga"

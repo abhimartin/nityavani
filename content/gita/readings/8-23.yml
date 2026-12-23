@@ -1,0 +1,21 @@
+id: gita-8-23
+track: gita
+slug: 8-23
+ref: "8.23"
+order: 333
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः ।
+    प्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ ॥ २३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yatra kāle tvanāvṛttimāvṛttiṃ caiva yoginaḥ |
+    prayātā yānti taṃ kālaṃ vakṣyāmi bharatarṣabha || 23 ||
+translations:
+  - source: besant-1922
+    text: That time wherein going forth Yogîs return not, and also that wherein going forth they return, that time shall I declare to thee, O prince of the Bhâratas.
+  - source: bharati-tamil-gita
+    text: யோகிகள் இறப்பதால் எக்காலத்தில் மீளா நிலையும் மீளும் நிலையும் பெறுவாரோ, அக்காலத்தைச் சொல்லுகிறேன்.
+  - source: gita-press-hindi

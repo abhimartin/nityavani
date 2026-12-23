@@ -1,0 +1,21 @@
+id: gita-4-19
+track: gita
+slug: 4-19
+ref: "4.19"
+order: 181
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यस्य सर्वे समारम्भाः कामसङ्कल्पवर्जिताः ।
+    ज्ञानाग्निदग्धकर्माणं तमाहुः पण्डितं बुधाः ॥ १९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yasya sarve samārambhāḥ kāmasaṅkalpavarjitāḥ |
+    jñānāgnidagdhakarmāṇaṃ tamāhuḥ paṇḍitaṃ budhāḥ || 19 ||
+translations:
+  - source: besant-1922
+    text: Whose works are all free from the moulding of desire, whose actions are burned up by the fire of wisdom, him the wise have called a Sage.
+  - source: bharati-tamil-gita
+    text: எவனுடைய செய்கைத் தொடக்கங்களெல்லாம் விருப்பு நினைவு தவிர்ந்தனவோ, அவனுடைய செயல்கள் ஞானத் தீயால் எரிக்கப்பட்டனவாம்; அவனை ஞானிகள் அறிவுடையோனென்கிறார்கள்.
+  - source: gita-press-hindi

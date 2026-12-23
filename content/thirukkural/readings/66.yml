@@ -1,0 +1,16 @@
+id: thirukkural-66
+track: thirukkural
+slug: "66"
+ref: Kural 66
+order: 66
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    குழல்இனிது யாழ்இனிது என்பதம் மக்கள்
+    மழலைச்சொல் கேளா தவர்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      'The pipe is sweet,' 'the lute is sweet,' by them't will be averred,
+      Who music of their infants' lisping lips have never heard.
+      "The pipe is sweet, the lute is sweet," say those who have not heard the prattle of their own children.

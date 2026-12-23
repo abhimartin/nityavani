@@ -1,0 +1,18 @@
+id: upanishads-isha-5
+track: upanishads
+slug: isha-5
+ref: Isha 5
+order: 5
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    तदेजति तन्नैजति तद्दूरे तद्वन्तिके ।
+    तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः ॥ ५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    tadejati tannaijati taddūre tadvantike |
+    tadantarasya sarvasya tadu sarvasyāsya bāhyataḥ || 5 ||
+translations:
+  - source: paramananda-1919
+    text: It moves and It moves not. It is far and also It is near. It is within and also It is without all this.

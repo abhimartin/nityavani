@@ -1,0 +1,21 @@
+id: gita-3-41
+track: gita
+slug: 3-41
+ref: "3.41"
+order: 160
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    तस्मात्त्वमिन्द्रियाण्यादौ नियम्य भरतर्षभ ।
+    पाप्मानं प्रजहि ह्येनं ज्ञानविज्ञाननाशनम् ॥ ४१ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    tasmāttvamindriyāṇyādau niyamya bharatarṣabha |
+    pāpmānaṃ prajahi hyenaṃ jñānavijñānanāśanam || 41 ||
+translations:
+  - source: besant-1922
+    text: Therefore, O best of the Bhâratas, mastering first the senses, do thou slay this thing of sin, destructive of wisdom and knowledge.
+  - source: bharati-tamil-gita
+    text: ஆதலால் பாரத ரேறே, நீ தொடக்கத்தில் இந்திரியங்களைக் கட்டுப்படுத்திக் கொண்டு ஞானத்தையும் விஞ்ஞானத்தையும் அழிப்பதாகிய இந்த பாவத்தைக் கொன்று விடு.
+  - source: gita-press-hindi

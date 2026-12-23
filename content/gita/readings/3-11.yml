@@ -1,0 +1,21 @@
+id: gita-3-11
+track: gita
+slug: 3-11
+ref: "3.11"
+order: 130
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    देवान्भावयतानेन ते देवा भावयन्तु वः ।
+    परस्परं भावयन्तः श्रेयः परमवाप्स्यथ ॥ ११ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    devānbhāvayatānena te devā bhāvayantu vaḥ |
+    parasparaṃ bhāvayantaḥ śreyaḥ paramavāpsyatha || 11 ||
+translations:
+  - source: besant-1922
+    text: '"With this nourish ye the Shining Ones, and may the Shining Ones nourish you; thus nourishing one another ye shall reap the supremest good.'
+  - source: bharati-tamil-gita
+    text: இதனால் தேவர்களைக் கருதக் கடவீர்; அந்த தேவர் உங்களைக் கருதக் கடவர்; (இங்ஙனம்) பரஸ்பரமான பாவனை செய்வதனால் உயர்ந்த நலத்தை எய்துவீர்கள்.
+  - source: gita-press-hindi

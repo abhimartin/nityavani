@@ -1,0 +1,16 @@
+id: thirukkural-64
+track: thirukkural
+slug: "64"
+ref: Kural 64
+order: 64
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அமிழ்தினும் ஆற்ற இனிதேதம் மக்கள்
+    சிறுகை அளாவிய கூழ்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Than God's ambrosia sweeter far the food before men laid,
+      In which the little hands of children of their own have play'd.
+      The rice in which the little hand of their children has dabbled will be far sweeter (to the parent) than ambrosia.

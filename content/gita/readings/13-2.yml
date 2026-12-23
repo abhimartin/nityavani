@@ -1,0 +1,27 @@
+id: gita-13-2
+track: gita
+slug: 13-2
+ref: "13.2"
+order: 491
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    इदं शरीरं कौन्तेय क्षेत्रमित्यभिधीयते ।
+    एतद्यो वेत्ति तं प्राहुः क्षेत्रज्ञ इति तद्विदः ॥ २ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    idaṃ śarīraṃ kaunteya kṣetramityabhidhīyate |
+    etadyo vetti taṃ prāhuḥ kṣetrajña iti tadvidaḥ || 2 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      This body, son of Kuntî, is called the Field; that which knoweth it is called the Knower of the Field by the Sages.
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீபகவான் சொல்லுகிறான்:
+      குந்தி மகனே! இந்த உடம்பு க்ஷேத்திரம் என்று சொல்லப்படுகிறது. இதனை அறிந்து நிற்போனை க்ஷேத்திரக்ஞனென்று பிரம்ம ஞானிகள் சொல்லுகிறார்கள்.
+  - source: gita-press-hindi

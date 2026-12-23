@@ -1,0 +1,21 @@
+id: gita-10-35
+track: gita
+slug: 10-35
+ref: "10.35"
+order: 407
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    बृहत्साम तथा साम्नां गायत्री छन्दसामहम् ।
+    मासानां मार्गशीर्षोऽहमृतूनां कुसुमाकरः ॥ ३५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    bṛhatsāma tathā sāmnāṃ gāyatrī chandasāmaham |
+    māsānāṃ mārgaśīrṣo'hamṛtūnāṃ kusumākaraḥ || 35 ||
+translations:
+  - source: besant-1922
+    text: Of hymns also Brihatsâman; Gâyatrî of metres am I; of months I am Mârgasîrsha; of seasons the flowery.
+  - source: bharati-tamil-gita
+    text: அங்ஙனமே, சாமங்களில் நான் "பிருகத்சாமம்" என்ற பெரிய சாமம்; சந்தஸ்களில் நான் காயத்ரி; மாதங்களில் நான் மார்கழி; பருவங்களில் மலர்சான்ற இளவேனில்.
+  - source: gita-press-hindi

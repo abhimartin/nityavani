@@ -1,0 +1,21 @@
+id: gita-5-3
+track: gita
+slug: 5-3
+ref: "5.3"
+order: 207
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    ज्ञेयः स नित्यसंन्यासी यो न द्वेष्टि न काङ्क्षति ।
+    निर्द्वन्द्वो हि महाबाहो सुखं बन्धात्प्रमुच्यते ॥ ३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    jñeyaḥ sa nityasaṃnyāsī yo na dveṣṭi na kāṅkṣati |
+    nirdvandvo hi mahābāho sukhaṃ bandhātpramucyate || 3 ||
+translations:
+  - source: besant-1922
+    text: He should be known as a perpetual ascetic, who neither hateth nor desireth; free from the pairs of opposites, O mighty-armed, he is easily set free from bondage.
+  - source: bharati-tamil-gita
+    text: பகைத்தலும் விரும்புதலுமில்லாதவனை நித்திய சந்யாசி என்றுரைக்கக் கடவாய். பெருந்தோலுடையாய், இருமை நீங்கி அவன் எளிதில் பந்தத்தினின்று விடுபடுகிறான்.
+  - source: gita-press-hindi

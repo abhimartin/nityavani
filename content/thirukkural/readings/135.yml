@@ -1,0 +1,16 @@
+id: thirukkural-135
+track: thirukkural
+slug: "135"
+ref: Kural 135
+order: 135
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அழுக்கா றுடையான்கண் ஆக்கம்போன்று இல்லை
+    ஒழுக்க மிலான்கண் உயர்வு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The envious soul in life no rich increase of blessing gains,
+      So man of 'due decorum' void no dignity obtains.
+      Just as the envious man will be without wealth, so will the man of destitute of propriety of conduct be without greatness.

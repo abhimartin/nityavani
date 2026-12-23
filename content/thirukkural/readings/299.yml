@@ -1,0 +1,16 @@
+id: thirukkural-299
+track: thirukkural
+slug: "299"
+ref: Kural 299
+order: 299
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    எல்லா விளக்கும் விளக்கல்ல சான்றோர்க்குப்
+    பொய்யா விளக்கே விளக்கு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Every lamp is not a lamp in wise men's sight;
+      That's the lamp with truth's pure radiance bright.
+      All lamps of nature are not lamps; the lamp of truth is the lamp of the wise.

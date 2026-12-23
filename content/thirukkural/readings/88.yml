@@ -1,0 +1,16 @@
+id: thirukkural-88
+track: thirukkural
+slug: "88"
+ref: Kural 88
+order: 88
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    பரிந்தோம்பிப் பற்றற்றேம் என்பர் விருந்தோம்பி
+    வேள்வி தலைப்படா தார்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      With pain they guard their stores, yet 'All forlorn are we,' they'll cry,
+      Who cherish not their guests, nor kindly help supply.
+      Those who have taken no part in the benevolence of hospitality shall (at length lament) saying, "we have laboured and laid up wealth and are now without support."

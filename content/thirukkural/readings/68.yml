@@ -1,0 +1,16 @@
+id: thirukkural-68
+track: thirukkural
+slug: "68"
+ref: Kural 68
+order: 68
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    தம்மின்தம் மக்கள் அறிவுடைமை மாநிலத்து
+    மன்னுயிர்க் கெல்லாம் இனிது.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Their children's wisdom greater than their own confessed,
+      Through the wide world is sweet to every human breast.
+      That their children should possess knowledge is more pleasing to all men of this great earth than to themselves.

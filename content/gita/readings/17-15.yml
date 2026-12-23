@@ -1,0 +1,21 @@
+id: gita-17-15
+track: gita
+slug: 17-15
+ref: "17.15"
+order: 610
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत् ।
+    स्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते ॥ १५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    anudvegakaraṃ vākyaṃ satyaṃ priyahitaṃ ca yat |
+    svādhyāyābhyasanaṃ caiva vāṅmayaṃ tapa ucyate || 15 ||
+translations:
+  - source: besant-1922
+    text: Speech causing no annoyance, truthful, pleasant and beneficial, the practice of the study of the Scriptures, are called the austerity of speech.
+  - source: bharati-tamil-gita
+    text: சினத்தை விளைக்காததும், உண்மையுடையதும், இனியதும், நலங்கருதியதுமாகிய சொல்லல், கல்விப் பயிற்சி இவை வாக்குத் தவமெனப்படும்.
+  - source: gita-press-hindi

@@ -1,0 +1,21 @@
+id: gita-2-31
+track: gita
+slug: 2-31
+ref: "2.31"
+order: 78
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    स्वधर्ममपि चावेक्ष्य न विकम्पितुमर्हसि ।
+    धर्म्याद्धि युद्धाच्छ्रेयोऽन्यत्क्षत्रियस्य न विद्यते ॥ ३१ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    svadharmamapi cāvekṣya na vikampitumarhasi |
+    dharmyāddhi yuddhācchreyo'nyatkṣatriyasya na vidyate || 31 ||
+translations:
+  - source: besant-1922
+    text: Further, looking to thine own duty thou shouldst not tremble; for there is nothing more welcome to a Kshattriya than righteous war.
+  - source: bharati-tamil-gita
+    text: ஸ்வதர்மத்தைக் கருதியும் நீ நடுங்குதல் இசையாது. அறப்போரைக் காட்டிலும் உயர்ந்ததொரு நன்மை மன்னர்க்கில்லை.
+  - source: gita-press-hindi

@@ -1,0 +1,16 @@
+id: thirukkural-198
+track: thirukkural
+slug: "198"
+ref: Kural 198
+order: 198
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அரும்பயன் ஆயும் அறிவினார் சொல்லார்
+    பெரும்பயன் இல்லாத சொல்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The wise who weigh the worth of every utterance,
+      Speak none but words of deep significance.
+      The wise who seek after rare pleasures will not speak words that have not much weight in them.

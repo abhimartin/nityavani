@@ -1,0 +1,28 @@
+id: gita-12-1
+track: gita
+slug: 12-1
+ref: "12.1"
+order: 470
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अर्जुन उवाच ।
+    एवं सततयुक्ता ये भक्तास्त्वां पर्युपासते ।
+    ये चाप्यक्षरमव्यक्तं तेषां के योगवित्तमाः ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    arjuna uvāca |
+    evaṃ satatayuktā ye bhaktāstvāṃ paryupāsate |
+    ye cāpyakṣaramavyaktaṃ teṣāṃ ke yogavittamāḥ || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Arjuna said:
+      Those devotees who ever harmonised worship Thee, and those also who worship the Indestructible, the Unmanifested, whether of these is the more learned in yoga?
+  - source: bharati-tamil-gita
+    text: |-
+      அர்ஜுனன் சொல்லுகிறான்:
+      இங்ஙனம் எப்போதும் யோகத்தமர்ந்து நின்னை வழிபடும் தொண்டர்களா, அல்லது நாசமற்ற 'அவ்யக்த' வஸ்துவை வழிபடுவோரா, இவ்விரு திறத்தாரில் யோகஞானத்திலே மேம்பட்டார் யாவர்?
+  - source: gita-press-hindi
+title: "Chapter 12: Bhakti Yoga"

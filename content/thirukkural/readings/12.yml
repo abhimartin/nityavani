@@ -1,0 +1,16 @@
+id: thirukkural-12
+track: thirukkural
+slug: "12"
+ref: Kural 12
+order: 12
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    துப்பார்க்குத் துப்பாய துப்பாக்கித் துப்பார்க்குத்
+    துப்பாய தூஉம் மழை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The rain makes pleasant food for eaters rise;
+      As food itself, thirst-quenching draught supplies.
+      Rain produces good food, and is itself food.

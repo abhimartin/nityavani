@@ -1,0 +1,21 @@
+id: gita-5-21
+track: gita
+slug: 5-21
+ref: "5.21"
+order: 225
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    बाह्यस्पर्शेष्वसक्तात्मा विन्दत्यात्मनि यत्सुखम् ।
+    स ब्रह्मयोगयुक्तात्मा सुखमक्षयमश्नुते ॥ २१ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    bāhyasparśeṣvasaktātmā vindatyātmani yatsukham |
+    sa brahmayogayuktātmā sukhamakṣayamaśnute || 21 ||
+translations:
+  - source: besant-1922
+    text: He, whose self is unattached to external contacts and findeth joy in the Self, having the self harmonised with the Eternal by yoga, enjoys imperishable bliss.
+  - source: bharati-tamil-gita
+    text: புறத் தீண்டுதல்களில் பற்றுதல்கள் கொள்ளாமல் தனக்குள்ளே இன்பத்தைக் காண்போன் பிரம்ம யோகத்தில் பொருந்தி அழியாத இன்பத்தை எய்துகிறான்.
+  - source: gita-press-hindi

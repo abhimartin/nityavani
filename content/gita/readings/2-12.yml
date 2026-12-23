@@ -1,0 +1,21 @@
+id: gita-2-12
+track: gita
+slug: 2-12
+ref: "2.12"
+order: 59
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    न त्वेवाहं जातु नासं न त्वं नेमे जनाधिपाः ।
+    न चैव न भविष्यामः सर्वे वयमतः परम् ॥ १२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    na tvevāhaṃ jātu nāsaṃ na tvaṃ neme janādhipāḥ |
+    na caiva na bhaviṣyāmaḥ sarve vayamataḥ param || 12 ||
+translations:
+  - source: besant-1922
+    text: Nor at any time verily was I not, nor thou, nor these princes of men, nor verily shall we ever cease to be, hereafter.
+  - source: bharati-tamil-gita
+    text: இதன் முன் எக்காலத்திலும் நான் இல்லாதிருந்திலேன். நீயும் இங்குள்ள வேண்தர் யாவரும் அப்படியே. இனி நாம் என்றைக்கும் இல்லாமற்போகவும் மாட்டோம்.
+  - source: gita-press-hindi

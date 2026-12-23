@@ -1,0 +1,21 @@
+id: gita-2-24
+track: gita
+slug: 2-24
+ref: "2.24"
+order: 71
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अच्छेद्योऽयमदाह्योऽयमक्लेद्योऽशोष्य एव च ।
+    नित्यः सर्वगतः स्थाणुरचलोऽयं सनातनः ॥ २४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    acchedyo'yamadāhyo'yamakledyo'śoṣya eva ca |
+    nityaḥ sarvagataḥ sthāṇuracalo'yaṃ sanātanaḥ || 24 ||
+translations:
+  - source: besant-1922
+    text: Uncleavable he, incombustible he, and indeed neither to be wetted nor dried away; perpetual, all-pervasive, stable, immovable, ancient.
+  - source: bharati-tamil-gita
+    text: பிளத்தற்கரியவன்; எரித்தற்கும், நனைத்தற்கும், உலர்த்துதற்கும் அரியவன்; நித்தியன். எங்கும் நிறைந்தவன்; உறுதிய்டையான்; அசையாதான்; என்றுமிருப்பான்.
+  - source: gita-press-hindi

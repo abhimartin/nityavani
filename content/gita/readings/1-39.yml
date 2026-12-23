@@ -1,0 +1,21 @@
+id: gita-1-39
+track: gita
+slug: 1-39
+ref: "1.39"
+order: 39
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    कथं न ज्ञेयमस्माभिः पापादस्मान्निवर्तितुम् ।
+    कुलक्षयकृतं दोषं प्रपश्यद्भिर्जनार्दन ॥ ३९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    kathaṃ na jñeyamasmābhiḥ pāpādasmānnivartitum |
+    kulakṣayakṛtaṃ doṣaṃ prapaśyadbhirjanārdana || 39 ||
+translations:
+  - source: besant-1922
+    text: Why should not we learn to turn away from such a sin, O Janârdana, who see the evils in the destruction of a family?
+  - source: bharati-tamil-gita
+    text: ஜநார்த்தன! குலநாசத்தால் ஏற்படுங் குற்றத்தையுணர்ந்த நாம் இப்பாவத்தினின்று விலகும் வழியறியாதிருப்பதென்ன?
+  - source: gita-press-hindi

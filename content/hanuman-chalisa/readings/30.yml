@@ -1,0 +1,16 @@
+id: hanuman-chalisa-30
+track: hanuman-chalisa
+slug: "30"
+ref: Chaupai 30
+order: 32
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    साधु संत के तुम रखवारे ।
+    असुर निकंदन राम दुलारे ॥३०॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sādhu saṃta ke tuma rakhavāre |
+    asura nikaṃdana rāma dulāre ||30||
+translations: []

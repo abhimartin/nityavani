@@ -1,0 +1,25 @@
+id: gita-1-24
+track: gita
+slug: 1-24
+ref: "1.24"
+order: 24
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    सञ्जय उवाच ।
+    एवमुक्तो हृषीकेशो गुडाकेशेन भारत ।
+    सेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम् ॥ २४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sañjaya uvāca |
+    evamukto hṛṣīkeśo guḍākeśena bhārata |
+    senayorubhayormadhye sthāpayitvā rathottamam || 24 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Sanjaya said:
+      Thus addressed by Gudâkesha, Hrishîkesha, O Bhârata, having stayed that best of chariots in the midst, between the two armies,
+  - source: bharati-tamil-gita
+    text: (கேளாய்) பரத நாட்டரசே, இங்ஙனம் பார்த்தனுரைத்தது கேட்ட கண்ணன் மிகவும் மேன்மை கொண்ட அத்தேரை இரண்டு படைகளுக்குமிடையே கொண்டு நிறுத்தினான்.
+  - source: gita-press-hindi

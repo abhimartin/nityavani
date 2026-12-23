@@ -1,0 +1,16 @@
+id: thirukkural-312
+track: thirukkural
+slug: "312"
+ref: Kural 312
+order: 312
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    கறுத்துஇன்னா செய்தவக் கண்ணும் மறுத்தின்னா
+    செய்யாமை மாசற்றார் கோள்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Though malice work its worst, planning no ill return, to endure,
+      And work no ill, is fixed decree of men in spirit pure.
+      It is the determination of the spotless not to do evil, even in return, to those who have cherished enmity and done them evil.

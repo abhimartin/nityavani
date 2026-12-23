@@ -1,0 +1,16 @@
+id: hanuman-chalisa-21
+track: hanuman-chalisa
+slug: "21"
+ref: Chaupai 21
+order: 23
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    राम दुआरे तुम रखवारे ।
+    होत न आज्ञा बिनु पैसारे ॥२१॥
+transliteration:
+  source: generated-iast
+  text: |-
+    rāma duāre tuma rakhavāre |
+    hota na ājñā binu paisāre ||21||
+translations: []

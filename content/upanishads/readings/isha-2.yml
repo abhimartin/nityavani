@@ -1,0 +1,18 @@
+id: upanishads-isha-2
+track: upanishads
+slug: isha-2
+ref: Isha 2
+order: 2
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    कुर्वन्नेवेह कर्माणि जिजीविषेच्छतँ समाः ।
+    एवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे ॥ २ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    kurvanneveha karmāṇi jijīviṣecchatam̐ samāḥ |
+    evaṃ tvayi nānyatheto'sti na karma lipyate nare || 2 ||
+translations:
+  - source: paramananda-1919
+    text: If one should desire to live in this world a hundred years, one should live performing Karma (righteous deeds). Thus thou mayest live; there is no other way. By doing this, Karma (the fruits of thy actions) will not defile thee.

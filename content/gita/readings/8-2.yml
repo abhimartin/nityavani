@@ -1,0 +1,21 @@
+id: gita-8-2
+track: gita
+slug: 8-2
+ref: "8.2"
+order: 312
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अधियज्ञः कथं कोऽत्र देहेऽस्मिन्मधुसूदन ।
+    प्रयाणकाले च कथं ज्ञेयोऽसि नियतात्मभिः ॥ २ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    adhiyajñaḥ kathaṃ ko'tra dehe'sminmadhusūdana |
+    prayāṇakāle ca kathaṃ jñeyo'si niyatātmabhiḥ || 2 ||
+translations:
+  - source: besant-1922
+    text: What is the knowledge of Sacrifice in this body, and how, O, Madhusûdana? And how, at the time of forthgoing art Thou known by the Self-controlled?
+  - source: bharati-tamil-gita
+    text: யாக ஞானம் என்பதென்ன? தம்மைத் தாம் கட்டியவர்களால் இறுதிக் காலத்திலேனும் இவ்வுலகத்தில் நீ அறியப்படுவ தெங்கனம்?
+  - source: gita-press-hindi

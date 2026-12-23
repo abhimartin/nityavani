@@ -1,0 +1,16 @@
+id: thirukkural-28
+track: thirukkural
+slug: "28"
+ref: Kural 28
+order: 28
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    நிறைமொழி மாந்தர் பெருமை நிலத்து
+    மறைமொழி காட்டி விடும்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The might of men whose word is never vain,
+      The 'secret word' shall to the earth proclaim.
+      The hidden words of the men whose words are full of effect, will shew their greatness to the world.

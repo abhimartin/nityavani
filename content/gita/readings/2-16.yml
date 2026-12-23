@@ -1,0 +1,21 @@
+id: gita-2-16
+track: gita
+slug: 2-16
+ref: "2.16"
+order: 63
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    नासतो विद्यते भावो नाभावो विद्यते सतः ।
+    उभयोरपि दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः ॥ १६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    nāsato vidyate bhāvo nābhāvo vidyate sataḥ |
+    ubhayorapi dṛṣṭo'ntastvanayostattvadarśibhiḥ || 16 ||
+translations:
+  - source: besant-1922
+    text: The unreal hath no being; the real never ceaseth to be; the truth about both hath been perceived by the seers of the essence of things.
+  - source: bharati-tamil-gita
+    text: இல்லாதது உண்மையாகாது. உள்ளது இல்லாததாகாது. உண்மையறிவார் இவ்விரண்டுக்குமுள்ள வேற்றுமை யுணர்வார்.
+  - source: gita-press-hindi

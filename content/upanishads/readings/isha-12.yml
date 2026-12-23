@@ -1,0 +1,18 @@
+id: upanishads-isha-12
+track: upanishads
+slug: isha-12
+ref: Isha 12
+order: 12
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    अन्धं तमः प्रविशन्ति येऽसम्भूतिमुपासते ।
+    ततो भूय इव ते तमो य उ सम्भूत्याँ रताः ॥ १२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    andhaṃ tamaḥ praviśanti ye'sambhūtimupāsate |
+    tato bhūya iva te tamo ya u sambhūtyām̐ ratāḥ || 12 ||
+translations:
+  - source: paramananda-1919
+    text: They fall into blind darkness who worship the Unmanifested and they fall into greater darkness who worship the manifested.

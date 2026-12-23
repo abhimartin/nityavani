@@ -1,0 +1,21 @@
+id: gita-6-23
+track: gita
+slug: 6-23
+ref: "6.23"
+order: 256
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    तं विद्याद्‌ दुःखसंयोगवियोगं योगसंज्ञितम् ।
+    स निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा ॥ २३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    taṃ vidyād duḥkhasaṃyogaviyogaṃ yogasaṃjñitam |
+    sa niścayena yoktavyo yogo'nirviṇṇacetasā || 23 ||
+translations:
+  - source: besant-1922
+    text: That should be known by the name of yoga, this disconnection from the union with pain. This yoga must be clung to with a firm conviction and with undesponding mind.
+  - source: bharati-tamil-gita
+    text: அந்நிலையே துன்பத்துடன் கலத்தலை விடுதலாகிய யோக நிலையென்று உணர். உள்ளத்தில் ஏக்கமின்றி உறுதியுடன் அந்த யோகத்தை ஒருவன் பற்றி நிற்கக் கடவான்.
+  - source: gita-press-hindi

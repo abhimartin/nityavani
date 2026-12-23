@@ -1,0 +1,16 @@
+id: thirukkural-33
+track: thirukkural
+slug: "33"
+ref: Kural 33
+order: 33
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    ஒல்லும் வகையான் அறவினை ஓவாதே
+    செல்லும்வாய் எல்லாஞ் செயல்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      To finish virtue's work with ceaseless effort strive,
+      What way thou may'st, where'er thou see'st the work may thrive.
+      As much as possible, in every way, incessantly practise virtue.

@@ -1,0 +1,16 @@
+id: thirukkural-163
+track: thirukkural
+slug: "163"
+ref: Kural 163
+order: 163
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அறன்ஆக்கம் வேண்டாதான் என்பான் பிறனாக்கம்
+    பேணாது அழுக்கறுப் பான்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Nor wealth nor virtue does that man desire 'tis plain,
+      Whom others' wealth delights not, feeling envious pain.
+      Of him who instead of rejoicing in the wealth of others, envies it, it will be said "he neither desires virtue not wealth."

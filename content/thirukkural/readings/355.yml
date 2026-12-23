@@ -1,0 +1,16 @@
+id: thirukkural-355
+track: thirukkural
+slug: "355"
+ref: Kural 355
+order: 355
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    எப்பொருள் எத்தன்மைத் தாயினும் அப்பொருள்
+    மெய்ப்பொருள் காண்பது அறிவு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Whatever thing, of whatsoever kind it be,
+      'Tis wisdom's part in each the very thing to see.
+      (True) knowledge is the perception concerning every thing of whatever kind, that that thing is the true thing.

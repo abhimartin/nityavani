@@ -1,0 +1,21 @@
+id: gita-9-26
+track: gita
+slug: 9-26
+ref: "9.26"
+order: 364
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।
+    तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ॥ २६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    patraṃ puṣpaṃ phalaṃ toyaṃ yo me bhaktyā prayacchati |
+    tadahaṃ bhaktyupahṛtamaśnāmi prayatātmanaḥ || 26 ||
+translations:
+  - source: besant-1922
+    text: He who offereth to Me with devotion a leaf, a flower, a fruit, water, that I accept from the striving self, offered as it is with devotion.
+  - source: bharati-tamil-gita
+    text: இலையேனும், பூவேனும், கனியேனும், நீரேனும் அன்புடனே எனக்கு அளிப்பவன் ஆயின், முயற்சியுடைய அன்னவன் அன்புடன் அளித்ததை உண்பேன் யான்.
+  - source: gita-press-hindi

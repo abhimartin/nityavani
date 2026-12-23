@@ -1,0 +1,21 @@
+id: gita-9-13
+track: gita
+slug: 9-13
+ref: "9.13"
+order: 351
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    महात्मानस्तु मां पार्थ दैवीं प्रकृतिमाश्रिताः ।
+    भजन्त्यनन्यमनसो ज्ञात्वा भूतादिमव्ययम् ॥ १३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    mahātmānastu māṃ pārtha daivīṃ prakṛtimāśritāḥ |
+    bhajantyananyamanaso jñātvā bhūtādimavyayam || 13 ||
+translations:
+  - source: besant-1922
+    text: Verily the Mahâtmâs, O Partha, partaking of My divine nature, worship with unwavering mind, having known Me, the imperishable source of beings.
+  - source: bharati-tamil-gita
+    text: பார்த்தா! மகாத்மாக்கள் தெய்வீக இயல்பைக் கைக்கொண்டு பூத முதலும் கேடற்றவனுமாகிய என்னை வேறு மனம் இன்றி வழிபடுகிறான்.
+  - source: gita-press-hindi

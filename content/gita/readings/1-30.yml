@@ -1,0 +1,21 @@
+id: gita-1-30
+track: gita
+slug: 1-30
+ref: "1.30"
+order: 30
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्यते ।
+    न च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः ॥ ३० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    gāṇḍīvaṃ sraṃsate hastāttvakcaiva paridahyate |
+    na ca śaknomyavasthātuṃ bhramatīva ca me manaḥ || 30 ||
+translations:
+  - source: besant-1922
+    text: Gândîva slips from my hand, and my skin burns all over, I am not able to stand, my mind is whirling,
+  - source: bharati-tamil-gita
+    text: "*காண்டீபம் கையிலிருந்து நழுவுகிறது. உடம்பில் எரிச்சலுண்டாகிறது. என்னால் நிற்க முடியவில்லை. என் மனம் சுழலுகிறது. (*காண்டீபமென்பது அர்ஜுனனுடைய வில்லின் பெயர்)"
+  - source: gita-press-hindi

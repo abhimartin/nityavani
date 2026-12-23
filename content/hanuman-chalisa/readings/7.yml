@@ -1,0 +1,16 @@
+id: hanuman-chalisa-7
+track: hanuman-chalisa
+slug: "7"
+ref: Chaupai 7
+order: 9
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    विद्यावान गुणी अति चातुर ।
+    राम काज करिबे को आतुर ॥७॥
+transliteration:
+  source: generated-iast
+  text: |-
+    vidyāvāna guṇī ati cātura |
+    rāma kāja karibe ko ātura ||7||
+translations: []

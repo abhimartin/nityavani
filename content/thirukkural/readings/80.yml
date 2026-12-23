@@ -1,0 +1,16 @@
+id: thirukkural-80
+track: thirukkural
+slug: "80"
+ref: Kural 80
+order: 80
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அன்பின் வழியது உயிர்நிலை அஃதிலார்க்கு
+    என்புதோல் போர்த்த உடம்பு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Bodies of loveless men are bony framework clad with skin;
+      Then is the body seat of life, when love resides within.
+      That body alone which is inspired with love contains a living soul: if void of it, (the body) is bone overlaid with skin.

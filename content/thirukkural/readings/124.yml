@@ -1,0 +1,16 @@
+id: thirukkural-124
+track: thirukkural
+slug: "124"
+ref: Kural 124
+order: 124
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    நிலையின் திரியாது அடங்கியான் தோற்றம்
+    மலையினும் மாணப் பெரிது.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      In his station, all unswerving, if man self subdue,
+      Greater he than mountain proudly rising to the view.
+      More lofty than a mountain will be the greatness of that man who without swerving from his domestic state, controls himself.

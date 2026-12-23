@@ -1,0 +1,21 @@
+id: gita-18-12
+track: gita
+slug: 18-12
+ref: "18.12"
+order: 635
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मणः फलम् ।
+    भवत्यत्यागिनां प्रेत्य न तु संन्यासिनां क्वचित् ॥ १२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    aniṣṭamiṣṭaṃ miśraṃ ca trividhaṃ karmaṇaḥ phalam |
+    bhavatyatyāgināṃ pretya na tu saṃnyāsināṃ kvacit || 12 ||
+translations:
+  - source: besant-1922
+    text: Good, evil and mixed—threefold is the fruit of action hereafter for the non-relinquisher; but there is none ever for the renouncer.
+  - source: bharati-tamil-gita
+    text: வேண்டப்படாதது, வேண்டப்படுவது, இரண்டும் கலப்பானது என மூன்று வகைப்பட்ட கர்மப் பயன்களைத் தியாகிகளல்லாதோர் இறந்த பின்னர் எய்துகின்றனர். சந்நியாசிகளுக்கு எங்கும் பயன் கிடைப்பதில்லை.
+  - source: gita-press-hindi

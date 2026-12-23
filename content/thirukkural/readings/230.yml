@@ -1,0 +1,16 @@
+id: thirukkural-230
+track: thirukkural
+slug: "230"
+ref: Kural 230
+order: 230
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    சாதலின் இன்னாத தில்லை இனிததூஉம்
+    ஈதல் இயையாக் கடை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      'Tis bitter pain to die, 'Tis worse to live.
+      For him who nothing finds to give!
+      Nothing is more unpleasant than death: yet even that is pleasant where charity cannot be exercised.

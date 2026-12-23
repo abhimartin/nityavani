@@ -1,0 +1,21 @@
+id: gita-3-4
+track: gita
+slug: 3-4
+ref: "3.4"
+order: 123
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते ।
+    न च संन्यसनादेव सिद्धिं समधिगच्छति ॥ ४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    na karmaṇāmanārambhānnaiṣkarmyaṃ puruṣo'śnute |
+    na ca saṃnyasanādeva siddhiṃ samadhigacchati || 4 ||
+translations:
+  - source: besant-1922
+    text: Man winneth not freedom from action by abstaining from activity, nor by mere renunciation doth he rise to perfection.
+  - source: bharati-tamil-gita
+    text: தொழில்களைத் தொடாமலேயிருப்பதனால் மனிதன் செயலற்ற நிலை அடைவதில்லை. துறவினாலேயே மனிதன் ஈடேற்றம் பெற்றுவிட மாட்டான்.
+  - source: gita-press-hindi

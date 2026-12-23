@@ -1,0 +1,21 @@
+id: gita-2-10
+track: gita
+slug: 2-10
+ref: "2.10"
+order: 57
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    तमुवाच हृषीकेशः प्रहसन्निव भारत ।
+    सेनयोरुभयोर्मध्ये विषीदन्तमिदं वचः ॥ १० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    tamuvāca hṛṣīkeśaḥ prahasanniva bhārata |
+    senayorubhayormadhye viṣīdantamidaṃ vacaḥ || 10 ||
+translations:
+  - source: besant-1922
+    text: "Then Hrishîkesha, smiling, as it were, O Bhârata, spake these words to him, despondent, in the midst of the two armies:"
+  - source: bharati-tamil-gita
+    text: "பாரதா, அப்போது கண்ணன் புன்னகை பூத்து இரண்டு படைகளுக்கும் நடுவே துயருற்று நின்ற பார்த்தனை நோக்கி இவ்வசன முரைக்கிறான்:"
+  - source: gita-press-hindi

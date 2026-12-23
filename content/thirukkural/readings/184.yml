@@ -1,0 +1,16 @@
+id: thirukkural-184
+track: thirukkural
+slug: "184"
+ref: Kural 184
+order: 184
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    கண்ணின்று கண்ணறச் சொல்லினும் சொல்லற்க
+    முன்னின்று பின்நோக்காச் சொல்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      In presence though unkindly words you speak, say not
+      In absence words whose ill result exceeds your thought.
+      Though you speak without kindness before another's face speak not in his absence words which regard not the evil subsequently resulting from it.

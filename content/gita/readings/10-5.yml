@@ -1,0 +1,21 @@
+id: gita-10-5
+track: gita
+slug: 10-5
+ref: "10.5"
+order: 377
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अहिंसा समता तुष्टिस्तपो दानं यशोऽयशः ।
+    भवन्ति भावा भूतानां मत्त एव पृथग्विधाः ॥ ५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    ahiṃsā samatā tuṣṭistapo dānaṃ yaśo'yaśaḥ |
+    bhavanti bhāvā bhūtānāṃ matta eva pṛthagvidhāḥ || 5 ||
+translations:
+  - source: besant-1922
+    text: Harmlessness, equanimity, content, austerity, almsgiving, fame and obloquy are the various characteristics of beings issuing from Me.
+  - source: bharati-tamil-gita
+    text: துன்புறுத்தாமையும், நடுமையும், மகிழ்ச்சியும், ஈகையும், தவமும், இகழும், புகழும், இங்ஙனம் பலபடுமியல்புகளெல்லாம் என்னிடம் பெறுவன உயிர்கள்.
+  - source: gita-press-hindi

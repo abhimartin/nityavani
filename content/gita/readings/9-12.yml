@@ -1,0 +1,21 @@
+id: gita-9-12
+track: gita
+slug: 9-12
+ref: "9.12"
+order: 350
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    मोघाशा मोघकर्माणो मोघज्ञाना विचेतसः ।
+    राक्षसीमासुरीं चैव प्रकृतिं मोहिनीं श्रिताः ॥ १२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    moghāśā moghakarmāṇo moghajñānā vicetasaḥ |
+    rākṣasīmāsurīṃ caiva prakṛtiṃ mohinīṃ śritāḥ || 12 ||
+translations:
+  - source: besant-1922
+    text: Empty of hope, empty of deeds, empty of wisdom, senseless, partaking of the deceitful, brutal and demoniacal nature.
+  - source: bharati-tamil-gita
+    text: வீணாசையுடையோர், வீண் செயலாளர், வீணறிவாளர், மதியற்றோர், மயக்கத்துக்கு இடமான ராக்ஷத ஆசுர மோகினி சக்திகளைச் சார்ந்து நிற்கின்றனர். (ராக்ஷத, ஆசுர, மோகினி சக்திகளாவன -- அவா, குரூரம், மயக்கம் என்ற சித்த இயல்புகள்)
+  - source: gita-press-hindi

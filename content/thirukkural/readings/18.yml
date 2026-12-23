@@ -1,0 +1,16 @@
+id: thirukkural-18
+track: thirukkural
+slug: "18"
+ref: Kural 18
+order: 18
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    சிறப்பொடு பூசனை செல்லாது வானம்
+    வறக்குமேல் வானோர்க்கும் ஈண்டு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If heaven grow dry, with feast and offering never more,
+      Will men on earth the heavenly ones adore.
+      If the heaven dry up, neither yearly festivals, nor daily worship will be offered in this world, to the celestials.

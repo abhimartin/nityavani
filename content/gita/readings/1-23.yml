@@ -1,0 +1,21 @@
+id: gita-1-23
+track: gita
+slug: 1-23
+ref: "1.23"
+order: 23
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    योत्स्यमानानवेक्षेऽहं य एतेऽत्र समागताः ।
+    धार्तराष्ट्रस्य दुर्बुद्धेर्युद्धे प्रियचिकीर्षवः ॥ २३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yotsyamānānavekṣe'haṃ ya ete'tra samāgatāḥ |
+    dhārtarāṣṭrasya durbuddheryuddhe priyacikīrṣavaḥ || 23 ||
+translations:
+  - source: besant-1922
+    text: And gaze on those here gathered together ready to fight, desirous of pleasing in battle the evil-minded son of Dhritarâshtra.
+  - source: bharati-tamil-gita
+    text: 'கெட்ட மதிகொண்ட துரியோதனனுக்குப் பிரீதி செய்யும் வண்ணம், இங்கு போர் செய்யத் திரண்டு நிற்போரை நான் காணவேண்டும்" என்றான். சஞ்ஜயன் சொல்லிக் கொண்டு வருகிறான்:'
+  - source: gita-press-hindi

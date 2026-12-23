@@ -1,0 +1,16 @@
+id: thirukkural-16
+track: thirukkural
+slug: "16"
+ref: Kural 16
+order: 16
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    விசும்பின் துளிவீழின் அல்லால்மற் றாங்கே
+    பசும்புல் தலைகாண்பு அரிது.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If from the clouds no drops of rain are shed.
+      'Tis rare to see green herb lift up its head.
+      If no drop falls from the clouds, not even the green blade of grass will be seen.

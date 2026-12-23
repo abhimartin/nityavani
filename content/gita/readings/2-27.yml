@@ -1,0 +1,21 @@
+id: gita-2-27
+track: gita
+slug: 2-27
+ref: "2.27"
+order: 74
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च ।
+    तस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि ॥ २७ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    jātasya hi dhruvo mṛtyurdhruvaṃ janma mṛtasya ca |
+    tasmādaparihārye'rthe na tvaṃ śocitumarhasi || 27 ||
+translations:
+  - source: besant-1922
+    text: For certain is death for the born, and certain is birth for the dead; therefore over the inevitable thou shouldst not grieve.
+  - source: bharati-tamil-gita
+    text: பிறந்தவன் சாவது உறுதியெனில், செத்தவன் பிறப்பது உறுதியெனி, இந்த விலக்கொணாச் செய்திக்கு நீ அழுங்குதல் தகுதியன்று.
+  - source: gita-press-hindi

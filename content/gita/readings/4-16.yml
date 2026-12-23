@@ -1,0 +1,21 @@
+id: gita-4-16
+track: gita
+slug: 4-16
+ref: "4.16"
+order: 178
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    किं कर्म किमकर्मेति कवयोऽप्यत्र मोहिताः ।
+    तत्ते कर्म प्रवक्ष्यामि यज्ज्ञात्वा मोक्ष्यसेऽशुभात् ॥ १६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    kiṃ karma kimakarmeti kavayo'pyatra mohitāḥ |
+    tatte karma pravakṣyāmi yajjñātvā mokṣyase'śubhāt || 16 ||
+translations:
+  - source: besant-1922
+    text: '"What is action, what inaction"? Even the wise are herein perplexed. Therefore I will declare to thee the action by knowing which thou shalt be loosed from evil.'
+  - source: bharati-tamil-gita
+    text: "'எது தொழில்; எது தொழிலல்லாதது' என்ற விஷயத்தில் ஞானிகளும் மயக்கமெய்துகிறார்கள். ஆதலால் உனக்குத் தொழிலினியல்பை உணர்த்துகிறேன். இதை அறிவதனால் தீங்கினின்றும் விடுபடுவாய்."
+  - source: gita-press-hindi

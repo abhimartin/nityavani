@@ -1,0 +1,16 @@
+id: thirukkural-15
+track: thirukkural
+slug: "15"
+ref: Kural 15
+order: 15
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    கெடுப்பதூஉம் கெட்டார்க்குச் சார்வாய்மற் றாங்கே
+    எடுப்பதூஉம் எல்லாம் மழை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      'Tis rain works all: it ruin spreads, then timely aid supplies;
+      As, in the happy days before, it bids the ruined rise.
+      Rain by its absence ruins men; and by its existence restores them to fortune.

@@ -1,0 +1,16 @@
+id: thirukkural-92
+track: thirukkural
+slug: "92"
+ref: Kural 92
+order: 92
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அகன்அமர்ந்து ஈதலின் நன்றே முகனமர்ந்து
+    இன்சொலன் ஆகப் பெறின்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      A pleasant word with beaming smiles preferred,
+      Even to gifts with liberal heart conferred.
+      Sweet speech, with a cheerful countenance is better than a gift made with a joyous mind.

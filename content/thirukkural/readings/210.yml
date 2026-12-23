@@ -1,0 +1,16 @@
+id: thirukkural-210
+track: thirukkural
+slug: "210"
+ref: Kural 210
+order: 210
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அருங்கேடன் என்பது அறிக மருங்கோடித்
+    தீவினை செய்யான் எனின்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The man, to devious way of sin that never turned aside,
+      From ruin rests secure, whatever ills betide.
+      Know ye that he is freed from destruction who commits no evil, going to neither side of the right path.

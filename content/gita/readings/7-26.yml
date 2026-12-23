@@ -1,0 +1,21 @@
+id: gita-7-26
+track: gita
+slug: 7-26
+ref: "7.26"
+order: 306
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    वेदाहं समतीतानि वर्तमानानि चार्जुन ।
+    भविष्याणि च भूतानि मां तु वेद न कश्चन ॥ २६ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    vedāhaṃ samatītāni vartamānāni cārjuna |
+    bhaviṣyāṇi ca bhūtāni māṃ tu veda na kaścana || 26 ||
+translations:
+  - source: besant-1922
+    text: I know the beings that are past, that are present, that are to come, O Arjuna, but no one knoweth Me.
+  - source: bharati-tamil-gita
+    text: சென்றன, நிகழ்வன, வருவன ஆகிய உயிர்களையெல்லாம் நானறிவேன், என்னை அறிந்தோர் எவருமிலர்.
+  - source: gita-press-hindi

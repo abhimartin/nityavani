@@ -1,0 +1,16 @@
+id: thirukkural-315
+track: thirukkural
+slug: "315"
+ref: Kural 315
+order: 315
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அறிவினான் ஆகுவ துண்டோ பிறிதின்நோய்
+    தந்நோய்போல் போற்றாக் கடை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      From wisdom's vaunted lore what doth the learner gain,
+      If as his own he guard not others' souls from pain?
+      What benefit has he derived from his knowledge, who does not endeavour to keep off pain from another as much as from himself ?

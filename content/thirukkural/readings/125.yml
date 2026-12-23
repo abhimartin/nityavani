@@ -1,0 +1,16 @@
+id: thirukkural-125
+track: thirukkural
+slug: "125"
+ref: Kural 125
+order: 125
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    எல்லார்க்கும் நன்றாம் பணிதல் அவருள்ளும்
+    செல்வர்க்கே செல்வம் தகைத்து.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      To all humility is goodly grace; but chief to them
+      With fortune blessed, -'tis fortune's diadem.
+      Humility is good in all; but especially in the rich it is (the excellence of) higher riches.

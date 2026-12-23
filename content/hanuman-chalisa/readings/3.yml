@@ -1,0 +1,16 @@
+id: hanuman-chalisa-3
+track: hanuman-chalisa
+slug: "3"
+ref: Chaupai 3
+order: 5
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    महावीर विक्रम बजरंगी ।
+    कुमति निवार सुमति के संगी ॥३॥
+transliteration:
+  source: generated-iast
+  text: |-
+    mahāvīra vikrama bajaraṃgī |
+    kumati nivāra sumati ke saṃgī ||3||
+translations: []

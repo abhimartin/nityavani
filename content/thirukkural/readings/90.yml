@@ -1,0 +1,16 @@
+id: thirukkural-90
+track: thirukkural
+slug: "90"
+ref: Kural 90
+order: 90
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    மோப்பக் குழையும் அனிச்சம் முகந்திரிந்து
+    நோக்கக் குழையும் விருந்து.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The flower of 'Anicha' withers away, If you do but its fragrance inhale;
+      If the face of the host cold welcome convey, The guest's heart within him will fail.
+      As the Anicham flower fades in smelling, so fades the guest when the face is turned away.

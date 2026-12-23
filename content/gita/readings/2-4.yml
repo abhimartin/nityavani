@@ -1,0 +1,27 @@
+id: gita-2-4
+track: gita
+slug: 2-4
+ref: "2.4"
+order: 51
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अर्जुन उवाच ।
+    कथं भीष्ममहं सङ्ख्ये द्रोणं च मधुसूदन ।
+    इषुभिः प्रतियोत्स्यामि पूजार्हावरिसूदन ॥ ४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    arjuna uvāca |
+    kathaṃ bhīṣmamahaṃ saṅkhye droṇaṃ ca madhusūdana |
+    iṣubhiḥ pratiyotsyāmi pūjārhāvarisūdana || 4 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Arjuna said:
+      How, O Madhusûdana, shall I attack Bhîshma and Drona with arrows in battle, they who are worthy of reverence, O slayer of foes?
+  - source: bharati-tamil-gita
+    text: |-
+      அர்ஜுனன் சொல்லுகிறான்:
+      மதுசூதனா! பீஷ்மரையும், துரோணரையும் போரில் அம்புகளால் எப்படி எதிர்ப்பேன். இவர்கள் தொழுதற்குரியவர்; பகைவரையழிப்போய்!
+  - source: gita-press-hindi

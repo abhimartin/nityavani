@@ -1,0 +1,16 @@
+id: thirukkural-250
+track: thirukkural
+slug: "250"
+ref: Kural 250
+order: 250
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    வலியார்முன் தன்னை நினைக்கதான் தன்னின்
+    மெலியார்மேல் செல்லும் இடத்து.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      When weaker men you front with threat'ning brow,
+      Think how you felt in presence of some stronger foe.
+      When a man is about to rush upon those who are weaker than himself, let him remember how he has stood (trembling) before those who are stronger than himself.

@@ -1,0 +1,16 @@
+id: hanuman-chalisa-25
+track: hanuman-chalisa
+slug: "25"
+ref: Chaupai 25
+order: 27
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    नासै रोग हरे सब पीरा ।
+    जपत निरंतर हनुमत बीरा ॥२५॥
+transliteration:
+  source: generated-iast
+  text: |-
+    nāsai roga hare saba pīrā |
+    japata niraṃtara hanumata bīrā ||25||
+translations: []

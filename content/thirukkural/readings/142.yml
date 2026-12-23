@@ -1,0 +1,16 @@
+id: thirukkural-142
+track: thirukkural
+slug: "142"
+ref: Kural 142
+order: 142
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அறன்கடை நின்றாருள் எல்லாம் பிறன்கடை
+    நின்றாரின் பேதையார் இல்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      No fools, of all that stand from virtue's pale shut out,
+      Like those who longing lurk their neighbour's gate without.
+      Among all those who stand on the outside of virtue, there are no greater fools than those who stand outside their neighbour's door.

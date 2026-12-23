@@ -1,0 +1,16 @@
+id: hanuman-chalisa-13
+track: hanuman-chalisa
+slug: "13"
+ref: Chaupai 13
+order: 15
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    सहस बदन तुम्हरो जस गावै ।
+    अस कहि श्रीपति कंठ लगावै ॥१३॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sahasa badana tumharo jasa gāvai |
+    asa kahi śrīpati kaṃṭha lagāvai ||13||
+translations: []

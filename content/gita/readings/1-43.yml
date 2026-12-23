@@ -1,0 +1,21 @@
+id: gita-1-43
+track: gita
+slug: 1-43
+ref: "1.43"
+order: 43
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    दोषैरेतैः कुलघ्नानां वर्णसङ्करकारकैः ।
+    उत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः ॥ ४३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    doṣairetaiḥ kulaghnānāṃ varṇasaṅkarakārakaiḥ |
+    utsādyante jātidharmāḥ kuladharmāśca śāśvatāḥ || 43 ||
+translations:
+  - source: besant-1922
+    text: By these caste-confusing misdeeds of the slayers of the family, the everlasting caste customs and family customs are abolished.
+  - source: bharati-tamil-gita
+    text: வர்ணக் குழப்பமுண்டாகும்படி குலக் கேடர் செய்யும் இக்குற்றங்களால் ஜாதி தர்மங்களும் தொன்றுதொட்டுள்ள குலதர்மங்களும் எடுபட்டுப் போகின்றன.
+  - source: gita-press-hindi

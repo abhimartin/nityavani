@@ -1,0 +1,16 @@
+id: thirukkural-175
+track: thirukkural
+slug: "175"
+ref: Kural 175
+order: 175
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அஃகி அகன்ற அறிவென்னாம் யார்மாட்டும்
+    வெஃகி வெறிய செயின்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      What gain, though lore refined of amplest reach he learn,
+      His acts towards all mankind if covetous desire to folly turn?
+      What is the advantage of extensive and accurate knowledge if a man through covetousness act senselessly towards all ?

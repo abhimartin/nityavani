@@ -1,0 +1,21 @@
+id: gita-6-22
+track: gita
+slug: 6-22
+ref: "6.22"
+order: 255
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः ।
+    यस्मिन्स्थितो न दुःखेन गुरुणाऽपि विचाल्यते ॥ २२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yaṃ labdhvā cāparaṃ lābhaṃ manyate nādhikaṃ tataḥ |
+    yasminsthito na duḥkhena guruṇā'pi vicālyate || 22 ||
+translations:
+  - source: besant-1922
+    text: Which, having obtained, he thinketh there is no greater gain beyond it; wherein, established, he is not shaken even by heavy sorrow;
+  - source: bharati-tamil-gita
+    text: எத்தனை யெய்தியபின் அதைக் காட்டிலும் பெரிய லாபம் வேறிருப்பதாகக் கருத மாட்டானோ, எங்கு நிலை பெறுவதால் பெரிய துக்கத்தாலும் சலிப்பெய்த மாட்டானோ,
+  - source: gita-press-hindi

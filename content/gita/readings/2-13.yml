@@ -1,0 +1,21 @@
+id: gita-2-13
+track: gita
+slug: 2-13
+ref: "2.13"
+order: 60
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा ।
+    तथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति ॥ १३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    dehino'sminyathā dehe kaumāraṃ yauvanaṃ jarā |
+    tathā dehāntaraprāptirdhīrastatra na muhyati || 13 ||
+translations:
+  - source: besant-1922
+    text: As the dweller in the body experienceth in the body childhood, youth, old age, so passeth he on to another body; the steadfast one grieveth not thereat.
+  - source: bharati-tamil-gita
+    text: ஆத்மாவுக்கு இவ்வுடலில் எங்ஙனம் பிள்ளைப் பிராயமும், இளமையும், மூப்பும் தோன்றுகின்றனவோ, அங்ஙனமே மற்றொரு சரீரப் பிறப்புத் தோன்றுகிறது. தீரன் அதில் கலங்கமாட்டான்.
+  - source: gita-press-hindi

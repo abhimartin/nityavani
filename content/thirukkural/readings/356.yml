@@ -1,0 +1,16 @@
+id: thirukkural-356
+track: thirukkural
+slug: "356"
+ref: Kural 356
+order: 356
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    கற்றீண்டு மெய்ப்பொருள் கண்டார் தலைப்படுவர்
+    மற்றீண்டு வாரா நெறி.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Who learn, and here the knowledge of the true obtain,
+      Shall find the path that hither cometh not again.
+      They, who in this birth have learned to know the True Being, enter the road which returns not into this world.

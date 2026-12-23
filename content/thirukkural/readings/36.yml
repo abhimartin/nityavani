@@ -1,0 +1,16 @@
+id: thirukkural-36
+track: thirukkural
+slug: "36"
+ref: Kural 36
+order: 36
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அன்றறிவாம் என்னாது அறஞ்செய்க மற்றது
+    பொன்றுங்கால் பொன்றாத் துணை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Do deeds of virtue now. Say not, 'To-morrow we'll be wise';
+      Thus, when thou diest, shalt thou find a help that never dies.
+      Defer not virtue to another day; receive her now; and at the dying hour she will be your undying friend.

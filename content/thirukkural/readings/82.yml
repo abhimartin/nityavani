@@ -1,0 +1,16 @@
+id: thirukkural-82
+track: thirukkural
+slug: "82"
+ref: Kural 82
+order: 82
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    விருந்து புறத்ததாத் தானுண்டல் சாவா
+    மருந்தெனினும் வேண்டாற்பாற் றன்று.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Though food of immortality should crown the board,
+      Feasting alone, the guests without unfed, is thing abhorred.
+      It is not fit that one should wish his guests to be outside (his house) even though he were eating the food of immortality.

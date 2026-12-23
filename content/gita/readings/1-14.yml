@@ -1,0 +1,21 @@
+id: gita-1-14
+track: gita
+slug: 1-14
+ref: "1.14"
+order: 14
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ ।
+    माधवः पाण्डवश्चैव दिव्यौ शङ्खौ प्रदध्मतुः ॥ १४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    tataḥ śvetairhayairyukte mahati syandane sthitau |
+    mādhavaḥ pāṇḍavaścaiva divyau śaṅkhau pradadhmatuḥ || 14 ||
+translations:
+  - source: besant-1922
+    text: Then, stationed in their great war-chariot, yoked to white horses, Mâdhava and the son of Pându blew their divine conches.
+  - source: bharati-tamil-gita
+    text: பின்பு வெள்ளைக் குதிரைகள் பூட்டிய பெருந்தேரில் நின்ற மாதவனும் பார்த்தனும் (தம்முடைய) தேவச்சங்குகளை யூதினர்.
+  - source: gita-press-hindi

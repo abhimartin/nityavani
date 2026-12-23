@@ -1,0 +1,17 @@
+id: thirukkural-111
+track: thirukkural
+slug: "111"
+ref: Kural 111
+order: 111
+title: "Chapter 12: நடுவு நிலைமை"
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    தகுதி எனவொன்று நன்றே பகுதியால்
+    பாற்பட்டு ஒழுகப் பெறின்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If justice, failing not, its quality maintain,
+      Giving to each his due, -'tis man's one highest gain.
+      That equity which consists in acting with equal regard to each of (the three) divisions of men [enemies, strangers and friends] is a pre-eminent virtue.

@@ -1,0 +1,16 @@
+id: thirukkural-44
+track: thirukkural
+slug: "44"
+ref: Kural 44
+order: 44
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    பழியஞ்சிப் பாத்தூண் உடைத்தாயின் வாழ்க்கை
+    வழியெஞ்சல் எஞ்ஞான்றும் இல்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Who shares his meal with other, while all guilt he shuns,
+      His virtuous line unbroken though the ages runs.
+      His descendants shall never fail who, living in the domestic state, fears vice (in the acquisition of property) and shares his food (with others).

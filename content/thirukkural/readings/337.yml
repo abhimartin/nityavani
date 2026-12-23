@@ -1,0 +1,16 @@
+id: thirukkural-337
+track: thirukkural
+slug: "337"
+ref: Kural 337
+order: 337
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    ஒருபொழுதும் வாழ்வது அறியார் கருதுப
+    கோடியும் அல்ல பல.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Who know not if their happy lives shall last the day,
+      In fancies infinite beguile the hours away!
+      Innumerable are the thoughts which occupy the mind of (the unwise), who know not that they shall live another moment.

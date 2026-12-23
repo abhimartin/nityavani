@@ -1,0 +1,10 @@
+id: thirukkural
+title: Thirukkural
+native_title: திருக்குறள்
+description: Tiruvalluvar's 1,330 couplets on virtue, wealth and love, one kural a day.
+unit: verse
+languages:
+  - en
+default_language: en
+position: 3
+notes: Kurals 1-360 so far (see scripts/import/thirukkural.ts for why it stops there).

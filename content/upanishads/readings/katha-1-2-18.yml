@@ -1,0 +1,23 @@
+id: upanishads-katha-1-2-18
+track: upanishads
+slug: katha-1-2-18
+ref: Katha 1.2.18
+order: 19
+title: "Katha Upanishad: the undying Self"
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    न जायते म्रियते वा विपश्चिन्
+    नायं कुतश्चिन्न बभूव कश्चित् ।
+    अजो नित्यः शाश्वतोऽयं पुराणो
+    न हन्यते हन्यमाने शरीरे ॥ १८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    na jāyate mriyate vā vipaścin
+    nāyaṃ kutaścinna babhūva kaścit |
+    ajo nityaḥ śāśvato'yaṃ purāṇo
+    na hanyate hanyamāne śarīre || 18 ||
+translations:
+  - source: paramananda-1919
+    text: This Self is never born, nor does It die. It did not spring from anything, nor did anything spring from It. This Ancient One is unborn, eternal, everlasting. It is not slain even though the body is slain.

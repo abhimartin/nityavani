@@ -1,0 +1,21 @@
+id: gita-8-18
+track: gita
+slug: 8-18
+ref: "8.18"
+order: 328
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अव्यक्ताद्व्यक्तयः सर्वाः प्रभवन्त्यहरागमे ।
+    रात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्तसंज्ञके ॥ १८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    avyaktādvyaktayaḥ sarvāḥ prabhavantyaharāgame |
+    rātryāgame pralīyante tatraivāvyaktasaṃjñake || 18 ||
+translations:
+  - source: besant-1922
+    text: From the unmanifested all the manifested stream forth at the coming of day; at the coming of night they dissolve, even in That called the unmanifested.
+  - source: bharati-tamil-gita
+    text: "'அவ்யக்தம்', அதாவது மறைவுபட்ட உலகத்தினின்றும் தோற்றப் பொருள்கள் வெளிப்படுகின்றன. *இரவு வந்தவுடன் அந்த மறைவுலகத்துக்கே மீண்டும் கழிந்து விடுகின்றன."
+  - source: gita-press-hindi

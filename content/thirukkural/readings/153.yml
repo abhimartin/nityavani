@@ -1,0 +1,16 @@
+id: thirukkural-153
+track: thirukkural
+slug: "153"
+ref: Kural 153
+order: 153
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    இன்மையுள் இன்மை விருந்தொரால் வன்மையுள்
+    வன்மை மடவார்ப் பொறை.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The sorest poverty is bidding guest unfed depart;
+      The mightiest might to bear with men of foolish heart.
+      To neglect hospitality is poverty of poverty. To bear with the ignorant is might of might.

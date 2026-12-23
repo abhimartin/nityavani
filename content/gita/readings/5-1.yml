@@ -1,0 +1,28 @@
+id: gita-5-1
+track: gita
+slug: 5-1
+ref: "5.1"
+order: 205
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अर्जुन उवाच ।
+    संन्यासं कर्मणां कृष्ण पुनर्योगं च शंससि ।
+    यच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्चितम् ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    arjuna uvāca |
+    saṃnyāsaṃ karmaṇāṃ kṛṣṇa punaryogaṃ ca śaṃsasi |
+    yacchreya etayorekaṃ tanme brūhi suniścitam || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Arjuna said:
+      Renunciation of actions Thou praisest, O Krishna, and then also yoga. Of the two which one is the better? That tell me conclusively.
+  - source: bharati-tamil-gita
+    text: |-
+      அர்ஜுனன் சொல்லுகிறான்:
+      கண்ணா! செய்கைகளின் துறவைப் புகழ்ந்து பேசுகிறாய்; பின்னர் அவற்றுடன் கலப்பதைப் புகழ்கிறாய். இவ்விரண்டில் எதுவொன்று சிறந்ததென்பதை நன்கு நிச்சயப்படுத்தி என்னிடஞ் சொல்.
+  - source: gita-press-hindi
+title: "Chapter 5: Karma Sannyasa Yoga"

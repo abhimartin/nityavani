@@ -1,0 +1,21 @@
+id: gita-5-10
+track: gita
+slug: 5-10
+ref: "5.10"
+order: 214
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः ।
+    लिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥ १० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    brahmaṇyādhāya karmāṇi saṅgaṃ tyaktvā karoti yaḥ |
+    lipyate na sa pāpena padmapatramivāmbhasā || 10 ||
+translations:
+  - source: besant-1922
+    text: He who acteth, placing all actions in the Eternal, abandoning attachment, is unaffected by sin as a lotus leaf by the waters.
+  - source: bharati-tamil-gita
+    text: செய்கைகளையெல்லாம் பிரம்மத்தில் சார்த்திவிட்டுப் பற்றுதலை நீக்கி எவன் தொழில் செய்கிறானோ அவன், நீரில் தாமரையிலைபோல், பாவத்தால் தீண்டல் பெறுவதில்லை.
+  - source: gita-press-hindi

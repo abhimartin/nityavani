@@ -1,0 +1,21 @@
+id: gita-1-25
+track: gita
+slug: 1-25
+ref: "1.25"
+order: 25
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम् ।
+    उवाच पार्थ पश्यैतान्समवेतान्कुरूनिति ॥ २५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    bhīṣmadroṇapramukhataḥ sarveṣāṃ ca mahīkṣitām |
+    uvāca pārtha paśyaitānsamavetānkurūniti || 25 ||
+translations:
+  - source: besant-1922
+    text: 'Over against Bhîshma, Drona and all the rulers of the world, said: "O Pârtha, behold these Kurus gathered together."'
+  - source: bharati-tamil-gita
+    text: பீஷ்மனுக்கும் துரோணனுக்கும் மற்றெல்லா வேந்தருக்குமெதிரே தேரை நிறுத்திக் கொண்டு, "பார்த்தா! இங்கு கூடி நிற்கும் கெளரவரைப் பார்!" என்றான்.
+  - source: gita-press-hindi

@@ -1,0 +1,16 @@
+id: hanuman-chalisa-11
+track: hanuman-chalisa
+slug: "11"
+ref: Chaupai 11
+order: 13
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    लाय संजीवन लखन जियाए ।
+    श्री रघुबीर हरषि उर लाए ॥११॥
+transliteration:
+  source: generated-iast
+  text: |-
+    lāya saṃjīvana lakhana jiyāe |
+    śrī raghubīra haraṣi ura lāe ||11||
+translations: []

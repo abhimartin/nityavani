@@ -1,0 +1,21 @@
+id: gita-4-2
+track: gita
+slug: 4-2
+ref: "4.2"
+order: 164
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    एवं परम्पराप्राप्तमिमं राजर्षयो विदुः ।
+    स कालेनेह महता योगो नष्टः परन्तप ॥ २ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    evaṃ paramparāprāptamimaṃ rājarṣayo viduḥ |
+    sa kāleneha mahatā yogo naṣṭaḥ parantapa || 2 ||
+translations:
+  - source: besant-1922
+    text: This, handed on down the line, the King-Sages knew. This yoga by great efflux of time decayed in the world, O Parantapa.
+  - source: bharati-tamil-gita
+    text: இவ்வாறு பரம்பரையாகக் கிடைத்த இதனை ராஜரிஷிகள் உணர்ந்திருந்தனர். பார்த்தா! அந்த யோகம் கால மிகுதியால் இவ்வுலகத்தில் இழக்கப்பட்டது.
+  - source: gita-press-hindi

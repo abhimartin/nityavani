@@ -1,0 +1,16 @@
+id: thirukkural-3
+track: thirukkural
+slug: "3"
+ref: Kural 3
+order: 3
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    மலர்மிசை ஏகினான் மாணடி சேர்ந்தார்
+    நிலமிசை நீடுவாழ் வார்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      His feet, 'Who o'er the full-blown flower hath past,' who gain
+      In bliss long time shall dwell above this earthly plain.
+      They who are united to the glorious feet of Him who occupies swiftly the flower of the mind, shall flourish in the highest of worlds (heaven).

@@ -1,0 +1,21 @@
+id: gita-4-20
+track: gita
+slug: 4-20
+ref: "4.20"
+order: 182
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    त्यक्त्वा कर्मफलासङ्गं नित्यतृप्तो निराश्रयः ।
+    कर्मण्यभिप्रवृत्तोऽपि नैव किञ्चित्करोति सः ॥ २० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    tyaktvā karmaphalāsaṅgaṃ nityatṛpto nirāśrayaḥ |
+    karmaṇyabhipravṛtto'pi naiva kiñcitkaroti saḥ || 20 ||
+translations:
+  - source: besant-1922
+    text: Having abandoned attachment to the fruit of action, always content, nowhere seeking refuge, he is not doing anything, although doing actions.
+  - source: bharati-tamil-gita
+    text: கர்மப் பயனிலே பற்றுக் களைந்தவனாய் எப்போதும் திருப்தியுடையோனாய் எதனிலும் சார்பற்று நிற்போன் செய்கை செய்து கொண்டிருக்கையிலும் செயலற்றவனாவான்.
+  - source: gita-press-hindi

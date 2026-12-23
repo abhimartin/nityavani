@@ -1,0 +1,27 @@
+id: gita-2-54
+track: gita
+slug: 2-54
+ref: "2.54"
+order: 101
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अर्जुन उवाच ।
+    स्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव ।
+    स्थितधीः किं प्रभाषेत किमासीत व्रजेत किम् ॥ ५४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    arjuna uvāca |
+    sthitaprajñasya kā bhāṣā samādhisthasya keśava |
+    sthitadhīḥ kiṃ prabhāṣeta kimāsīta vrajeta kim || 54 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Arjuna said:
+      What the mark, of him who is stable of mind, steadfast in contemplation, O Keshava? How doth the stable-minded talk, how doth he sit, how walk?
+  - source: bharati-tamil-gita
+    text: |-
+      அர்ஜுனன் சொல்லுகிறான்:
+      கேசவா! உறுதிகொண்ட அறிவுடன் சமாதியில் நிற்போன் எவ்வாறு பேசுவான்? ஸ்திர புத்தியுடையவன் என்ன சொல்வான்? எப்படியிருப்பான்? எதனையடைவான்?
+  - source: gita-press-hindi

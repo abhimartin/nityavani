@@ -1,0 +1,16 @@
+id: thirukkural-120
+track: thirukkural
+slug: "120"
+ref: Kural 120
+order: 120
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    வாணிகம் செய்வார்க்கு வாணிகம் பேணிப்
+    பிறவும் தமபோல் செயின்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      As thriving trader is the trader known,
+      Who guards another's interests as his own.
+      The true merchandize of merchants is to guard and do by the things of others as they do by their own.

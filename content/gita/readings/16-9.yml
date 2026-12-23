@@ -1,0 +1,21 @@
+id: gita-16-9
+track: gita
+slug: 16-9
+ref: "16.9"
+order: 580
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    एतव दृष्टिमवष्टभ्य नष्टात्मानोऽल्पबुद्धयः ।
+    प्रभवन्त्युग्रकर्माणः क्षयाय जगतोऽहिताः ॥ ९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    etava dṛṣṭimavaṣṭabhya naṣṭātmāno'lpabuddhayaḥ |
+    prabhavantyugrakarmāṇaḥ kṣayāya jagato'hitāḥ || 9 ||
+translations:
+  - source: besant-1922
+    text: Holding this view, these ruined selves of small understanding, of fierce deeds, come forth as enemies for the destruction of the world.
+  - source: bharati-tamil-gita
+    text: இந்தக் காட்சியில் நிலைபெற்று, அற்ப புத்தியுடைய அந்த நஷ்டாத்மாக்கள் உலகத்துக்குத் தீங்கு சூழ்வோராய், அதன் நாசத்துக்காகக் கொடிய தொழில் செய்கின்றனர்.
+  - source: gita-press-hindi

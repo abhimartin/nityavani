@@ -1,0 +1,21 @@
+id: gita-3-2
+track: gita
+slug: 3-2
+ref: "3.2"
+order: 121
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    व्यामिश्रेणेव वाक्येन बुद्धिं मोहयसीव मे ।
+    तदेकं वद निश्चित्य येन श्रेयोऽहमाप्नुयाम् ॥ २ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    vyāmiśreṇeva vākyena buddhiṃ mohayasīva me |
+    tadekaṃ vada niścitya yena śreyo'hamāpnuyām || 2 ||
+translations:
+  - source: besant-1922
+    text: With these perplexing words Thou only confusest my understanding; therefore tell me with certainty the one way by which I may reach bliss.
+  - source: bharati-tamil-gita
+    text: குழப்பமான பேச்சினால் என் புத்தியை மயங்கச் செய்கிறாய். ஆதலால் எது எனக்கு நன்மை தருமென்பதை உறுதிப்படுத்தி ஒரே வார்த்தையாகச் சொல்.
+  - source: gita-press-hindi

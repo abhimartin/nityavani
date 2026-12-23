@@ -1,0 +1,16 @@
+id: thirukkural-20
+track: thirukkural
+slug: "20"
+ref: Kural 20
+order: 20
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    நீர்இன்று அமையாது உலகெனின் யார்யார்க்கும்
+    வான்இன்று அமையாது ஒழுக்கு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      When water fails, functions of nature cease, you say;
+      Thus when rain fails, no men can walk in 'duty's ordered way'.
+      If it be said that the duties of life cannot be discharged by any person without water, so without rain there cannot be the flowing of water.

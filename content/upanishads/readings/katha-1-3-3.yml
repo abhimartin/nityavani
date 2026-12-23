@@ -1,0 +1,19 @@
+id: upanishads-katha-1-3-3
+track: upanishads
+slug: katha-1-3-3
+ref: Katha 1.3.3
+order: 23
+title: "Katha Upanishad: the chariot"
+original:
+  source: sanskrit-wikisource-upanishads
+  text: |-
+    आत्मानँ रथिनं विद्धि शरीरँ रथमेव तु ।
+    बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च ॥ ३ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    ātmānam̐ rathinaṃ viddhi śarīram̐ rathameva tu |
+    buddhiṃ tu sārathiṃ viddhi manaḥ pragrahameva ca || 3 ||
+translations:
+  - source: paramananda-1919
+    text: Know the Atman (Self) as the lord of the chariot, and the body as the chariot. Know also the intellect to be the driver and mind the reins.

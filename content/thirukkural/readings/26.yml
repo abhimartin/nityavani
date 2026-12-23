@@ -1,0 +1,16 @@
+id: thirukkural-26
+track: thirukkural
+slug: "26"
+ref: Kural 26
+order: 26
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    செயற்கரிய செய்வார் பெரியர் சிறியர்
+    செயற்கரிய செய்கலா தார்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Things hard in the doing will great men do;
+      Things hard in the doing the mean eschew.
+      The great will do those things which is difficult to be done; but the mean cannot do them.

@@ -1,0 +1,12 @@
+id: gita
+title: Bhagavad Gita
+native_title: श्रीमद्भगवद्गीता
+description: "Krishna's teaching to Arjuna on the battlefield of Kurukshetra: duty, devotion, knowledge and the self, in 18 chapters."
+unit: verse
+languages:
+  - en
+  - ta
+  - hi
+default_language: en
+position: 1
+notes: Numbering follows Besant 4th ed. (701 verses; 13.1 is Arjuna's question). Hindi (Gita Press) is wired as a pending source and not shown until licensed.

@@ -1,0 +1,21 @@
+id: gita-18-10
+track: gita
+slug: 18-10
+ref: "18.10"
+order: 633
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    न द्वेष्ट्यकुशलं कर्म कुशले नानुषज्जते ।
+    त्यागी सत्त्वसमाविष्टो मेधावी छिन्नसंशयः ॥ १० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    na dveṣṭyakuśalaṃ karma kuśale nānuṣajjate |
+    tyāgī sattvasamāviṣṭo medhāvī chinnasaṃśayaḥ || 10 ||
+translations:
+  - source: besant-1922
+    text: The relinquisher pervaded by purity, intelligent and with doubts cut away, hateth not unpleasurable action nor is attached to pleasurable.
+  - source: bharati-tamil-gita
+    text: சத்வ குணத்திலிசைந்து, மேதாவியாய் ஐயங்களையறுத்த தியாகி இன்பமுற்ற செய்கையைப் பகைப்பதில்லை; இன்பமுடைய செய்கையில் *நசையுறுவதில்லை. (*நசை = பற்றுதல்.)
+  - source: gita-press-hindi

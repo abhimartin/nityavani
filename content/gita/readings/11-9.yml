@@ -1,0 +1,27 @@
+id: gita-11-9
+track: gita
+slug: 11-9
+ref: "11.9"
+order: 423
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    सञ्जय उवाच ।
+    एवमुक्त्वा ततो राजन् महायोगेश्वरो हरिः ।
+    दर्शयामास पार्थाय परमं रूपमैश्वरम् ॥ ९ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sañjaya uvāca |
+    evamuktvā tato rājan mahāyogeśvaro hariḥ |
+    darśayāmāsa pārthāya paramaṃ rūpamaiśvaram || 9 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Sanjaya said:
+      Having thus spoken, O King, the great Lord of Yoga, Hari, showed to Pârtha His supreme Form as Lord.
+  - source: bharati-tamil-gita
+    text: |-
+      சஞ்ஜயன் சொல்லுகிறான்:
+      அரசனே இவ்வாறுரைத்துவிட்டு, அப்பால் பெரிய யோகத் தலைவனாகிய ஹரி பார்த்தனுக்கு மிக உயர்ந்த தன் கடவுள் வடிவைக் காட்டினான்.
+  - source: gita-press-hindi

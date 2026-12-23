@@ -1,0 +1,27 @@
+id: gita-5-2
+track: gita
+slug: 5-2
+ref: "5.2"
+order: 206
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    संन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ ।
+    तयोस्तु कर्मसंन्यासात्कर्मयोगो विशिष्यते ॥ २ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    saṃnyāsaḥ karmayogaśca niḥśreyasakarāvubhau |
+    tayostu karmasaṃnyāsātkarmayogo viśiṣyate || 2 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      Renunciation and yoga by action both lead to the highest bliss; of the two, yoga by action is verily better than renunciation of action.
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீபகவான் சொல்லுகிறான்:
+      துறவு, கர்ம யோகம், இவ்விரண்டும் உயர்ந்த நலத்தைத் தருவன. இவற்றுள் கர்மத் துறவைக் காட்டிலும் கர்மயோகம் மேம்பட்டது.
+  - source: gita-press-hindi

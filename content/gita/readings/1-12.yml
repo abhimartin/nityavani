@@ -1,0 +1,21 @@
+id: gita-1-12
+track: gita
+slug: 1-12
+ref: "1.12"
+order: 12
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    तस्य सञ्जनयन्हर्षं कुरुवृद्धः पितामहः ।
+    सिंहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान् ॥ १२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    tasya sañjanayanharṣaṃ kuruvṛddhaḥ pitāmahaḥ |
+    siṃhanādaṃ vinadyoccaiḥ śaṅkhaṃ dadhmau pratāpavān || 12 ||
+translations:
+  - source: besant-1922
+    text: To enhearten him, the Ancient of the Kurus, the Grandsire, the glorious, blew his conch, sounding on high a lion's roar.
+  - source: bharati-tamil-gita
+    text: (அப்போது) துரியோதனனுக்கு மகிழ்ச்சி விளைவிக்குமாறு கீர்த்திமிக்க கெளரவர் கிழவனாகிய பாட்டன் உயர்ந்த குரலில் சிங்கநாதம் புரிந்து சங்கையூதினான்.
+  - source: gita-press-hindi

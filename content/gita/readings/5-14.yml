@@ -1,0 +1,21 @@
+id: gita-5-14
+track: gita
+slug: 5-14
+ref: "5.14"
+order: 218
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    न कर्तृत्वं न कर्माणि लोकस्य सृजति प्रभुः ।
+    न कर्मफलसंयोगं स्वभावस्तु प्रवर्तते ॥ १४ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    na kartṛtvaṃ na karmāṇi lokasya sṛjati prabhuḥ |
+    na karmaphalasaṃyogaṃ svabhāvastu pravartate || 14 ||
+translations:
+  - source: besant-1922
+    text: The Lord of the world produceth not the idea of agency, nor actions, nor the union together of action and its fruit; nature, however, manifesteth.
+  - source: bharati-tamil-gita
+    text: செய்கைத் தலைமை, செய்கை, செய்கைப் பயன் பெறுதல் -- இவற்றுளெதனையும் கடவுள் மனிதனுக்குத் தரவில்லை. இயற்கையே இயல் பெறுகிறது.
+  - source: gita-press-hindi

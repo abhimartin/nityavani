@@ -1,0 +1,18 @@
+id: thirukkural-72
+track: thirukkural
+slug: "72"
+ref: Kural 72
+order: 72
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அன்பிலார் எல்லாம் தமக்குரியர் அன்புடையார்
+    என்பும் உரியர் பிறர்க்கு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The loveless to themselves belong alone;
+      The loving men are others' to the very bone.
+      Those who are destitute of love appropriate all they have to themselves; but those who possess love consider even their bones to belong to others.
+alignment: uncertain
+alignment_note: The Tamil Wikisource page numbers this couplet 71; by position it is kural 72, and the English for 72 matches it. Check the Tamil against the scan.

@@ -1,0 +1,16 @@
+id: thirukkural-169
+track: thirukkural
+slug: "169"
+ref: Kural 169
+order: 169
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    அவ்விய நெஞ்சத்தான் ஆக்கமும் செவ்வியான்
+    கேடும் நினைக்கப் படும்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      To men of envious heart, when comes increase of joy,
+      Or loss to blameless men, the 'why' will thoughtful hearts employ.
+      The wealth of a man of envious mind and the poverty of the righteous will be pondered.

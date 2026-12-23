@@ -1,0 +1,21 @@
+id: gita-5-5
+track: gita
+slug: 5-5
+ref: "5.5"
+order: 209
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यत्साङ्ख्यैः प्राप्यते स्थानं तद्योगैरपि गम्यते ।
+    एकं साङ्ख्यं च योगं च यः पश्यति स पश्यति ॥ ५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yatsāṅkhyaiḥ prāpyate sthānaṃ tadyogairapi gamyate |
+    ekaṃ sāṅkhyaṃ ca yogaṃ ca yaḥ paśyati sa paśyati || 5 ||
+translations:
+  - source: besant-1922
+    text: That place which is gained by the Sânkhyas is reached by the Yogîs also. He seeth, who seeth that the Sânkhya and the Yoga are one.
+  - source: bharati-tamil-gita
+    text: சாங்கியர் பெறும் நிலையையே யோகிகளும் பெறுகிறார்கள். சாங்கியத்தையும் யோகத்தையும் எவன் ஒன்றாகக் காண்பானோ, அவனே காட்சியுடையான்.
+  - source: gita-press-hindi

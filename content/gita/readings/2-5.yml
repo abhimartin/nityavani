@@ -1,0 +1,21 @@
+id: gita-2-5
+track: gita
+slug: 2-5
+ref: "2.5"
+order: 52
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    गुरूनहत्वा हि महानुभावान् श्रेयो भोक्तुं भैक्ष्यमपीह लोके ।
+    हत्वाऽर्थकामांस्तु गुरूनिहैव भुञ्जीय भोगान्रुधिरप्रदिग्धान् ॥ ५ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    gurūnahatvā hi mahānubhāvān śreyo bhoktuṃ bhaikṣyamapīha loke |
+    hatvā'rthakāmāṃstu gurūnihaiva bhuñjīya bhogānrudhirapradigdhān || 5 ||
+translations:
+  - source: besant-1922
+    text: Better in this world to eat even the beggar's crust than to slay these most noble Gurus. Slaying these Gurus, our well-wishers, I should taste of blood-besprinkled feasts.
+  - source: bharati-tamil-gita
+    text: பெரியோராகிய குருக்களைக் கொல்லாமல், உலகத்தில் பிச்சையெடுத்துண்பதும் நன்று. பொருளை விரும்பும் குருக்களைக் கொன்று நாம் துய்க்கும் இன்பங்கள் உதிரத்திற் (ரத்தத்தில்) கலந்தனவாம்.
+  - source: gita-press-hindi

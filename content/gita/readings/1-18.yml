@@ -1,0 +1,21 @@
+id: gita-1-18
+track: gita
+slug: 1-18
+ref: "1.18"
+order: 18
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    द्रुपदो द्रौपदेयाश्च सर्वशः पृथिवीपते ।
+    सौभद्रश्च महाबाहुः शङ्खान्दध्मुः पृथक्पृथक् ॥ १८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    drupado draupadeyāśca sarvaśaḥ pṛthivīpate |
+    saubhadraśca mahābāhuḥ śaṅkhāndadhmuḥ pṛthakpṛthak || 18 ||
+translations:
+  - source: besant-1922
+    text: Drupada and the Draupadeyas, O Lord of earth, and Saubhadra, the mighty-armed, on all sides their several conches blew.
+  - source: bharati-tamil-gita
+    text: துருபதனும், துரோபதை மக்களும், பெருந்தோளுடையவனாகிய சுபத்திரை மகனும் தனித்தனியே தத்தம் சங்குகளை ஒலித்தனர், *பூமிக்குத் தலைவனே! (*இங்கு பூமிக்குத் தலைவனென்று திருதராஷ்டிரனைக் கதை சொல்லி வரும் சஞ்ஜயன் விளிக்கிறான்)
+  - source: gita-press-hindi

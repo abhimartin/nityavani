@@ -1,0 +1,21 @@
+id: gita-3-22
+track: gita
+slug: 3-22
+ref: "3.22"
+order: 141
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किञ्चन ।
+    नानवाप्तमवाप्तव्यं वर्त एव च कर्मणि ॥ २२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    na me pārthāsti kartavyaṃ triṣu lokeṣu kiñcana |
+    nānavāptamavāptavyaṃ varta eva ca karmaṇi || 22 ||
+translations:
+  - source: besant-1922
+    text: There is nothing in the three worlds, O Pârtha, that should be done by Me, nor anything unattained that might be attained; yet I mingle in action.
+  - source: bharati-tamil-gita
+    text: பார்த்தா! மூன்றுலகத்திலும் எனக்கு யாதொரு கடமையுமில்லை. நான் பெற்றிராத பேறுமில்லை. எனினும் நான் தொழிலிலேதான் இயங்குகிறேன்.
+  - source: gita-press-hindi

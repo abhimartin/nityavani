@@ -1,0 +1,16 @@
+id: thirukkural-79
+track: thirukkural
+slug: "79"
+ref: Kural 79
+order: 79
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    புறத்துறுப் பெல்லாம் எவன்செய்யும் யாக்கை
+    அகத்துறுப்பு அன்பி லவர்க்கு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Though every outward part complete, the body's fitly framed;
+      What good, when soul within, of love devoid, lies halt and maimed?
+      Of what avail are all the external members (of the body) to those who are destitute of love, the internal member.

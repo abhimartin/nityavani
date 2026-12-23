@@ -1,0 +1,21 @@
+id: gita-1-11
+track: gita
+slug: 1-11
+ref: "1.11"
+order: 11
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अयनेषु च सर्वेषु यथाभागमवस्थिताः ।
+    भीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि ॥ ॥ ११ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    ayaneṣu ca sarveṣu yathābhāgamavasthitāḥ |
+    bhīṣmamevābhirakṣantu bhavantaḥ sarva eva hi || || 11 ||
+translations:
+  - source: besant-1922
+    text: Therefore in the rank and file let all, standing firmly in their respective divisions, guard Bhîshma, even all ye generals.
+  - source: bharati-tamil-gita
+    text: நீங்களனைவரும் வகுப்புகளின்படி எல்லா இடங்களிலும் நின்றுகொண்டு பீஷ்மனையே காக்கக் கடவீர்!
+  - source: gita-press-hindi

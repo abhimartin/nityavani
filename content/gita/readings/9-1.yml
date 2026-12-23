@@ -1,0 +1,28 @@
+id: gita-9-1
+track: gita
+slug: 9-1
+ref: "9.1"
+order: 339
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    इदं तु ते गुह्यतमं प्रवक्ष्याम्यनसूयवे ।
+    ज्ञानं विज्ञानसहितं यज्ज्ञात्वा मोक्ष्यसेऽशुभात् ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    idaṃ tu te guhyatamaṃ pravakṣyāmyanasūyave |
+    jñānaṃ vijñānasahitaṃ yajjñātvā mokṣyase'śubhāt || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      To thee, the uncarping, verily shall I declare this profoundest Secret, wisdom with knowledge combined, which, having known, thou shalt be freed from evil.
+  - source: bharati-tamil-gita
+    text: |-
+      கடவுள் சொல்லுகிறான்:
+      அசூயை யற்றவனாகிய உனக்கு இந்த அதி ரகசியமான ஞானத்தை விஞ்ஞானத்துடன் சொல்லுகிறேன். இதையறிவதால் தீமையிலிருந்து விடுபடுவாய்.
+  - source: gita-press-hindi
+title: "Chapter 9: Raja Vidya Raja Guhya Yoga"

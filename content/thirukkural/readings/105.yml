@@ -1,0 +1,16 @@
+id: thirukkural-105
+track: thirukkural
+slug: "105"
+ref: Kural 105
+order: 105
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    உதவி வரைத்தன்று உதவி உதவி
+    செயப்பட்டார் சால்பின் வரைத்து.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      The kindly aid's extent is of its worth no measure true;
+      Its worth is as the worth of him to whom the act you do.
+      The benefit itself is not the measure of the benefit; the worth of those who have received it is its measure.

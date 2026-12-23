@@ -1,0 +1,16 @@
+id: thirukkural-222
+track: thirukkural
+slug: "222"
+ref: Kural 222
+order: 222
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    நல்லாறு எனினும் கொளல்தீது மேலுலகம்
+    இல்லெனினும் ஈதலே நன்று.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      Though men declare it heavenward path, yet to receive is ill;
+      Though upper heaven were not, to give is virtue still.
+      To beg is evil, even though it were said that it is a good path (to heaven). To give is good, even though it were said that those who do so cannot obtain heaven.

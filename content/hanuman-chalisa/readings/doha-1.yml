@@ -1,0 +1,17 @@
+id: hanuman-chalisa-doha-1
+track: hanuman-chalisa
+slug: doha-1
+ref: Opening doha 1
+order: 1
+title: Opening dohas
+original:
+  source: hanuman-chalisa-awa-wikipedia
+  text: |-
+    श्रीगुरु चरण सरोज रज निज मनु मुकुर सुधारि ।
+    बरनऊ रघुवर विमल जसु जो दायकु फल चारि ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrīguru caraṇa saroja raja nija manu mukura sudhāri |
+    baranaū raghuvara vimala jasu jo dāyaku phala cāri ||
+translations: []

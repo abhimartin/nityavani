@@ -1,0 +1,28 @@
+id: gita-8-1
+track: gita
+slug: 8-1
+ref: "8.1"
+order: 311
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अर्जुन उवाच ।
+    किं तद्ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम ।
+    अधिभूतं च किं प्रोक्तमधिदैवं किमुच्यते ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    arjuna uvāca |
+    kiṃ tadbrahma kimadhyātmaṃ kiṃ karma puruṣottama |
+    adhibhūtaṃ ca kiṃ proktamadhidaivaṃ kimucyate || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Arjuna said:
+      What is that Eternal, what Self-knowledge, what Action, O Purushottama? And what is declared to be the knowledge of the Elements, what is called the knowledge of the Shining Ones?
+  - source: bharati-tamil-gita
+    text: |-
+      அர்ஜுனன் சொல்லுகிறான்:
+      அந்த பிரம்மம் எது? ஆத்ம ஞானம் யாது? புருஷோத்தம, கர்மமென்பது யாது? பூதஞானம் யாது? தேவஞானம் என்பது எதனை?
+  - source: gita-press-hindi
+title: "Chapter 8: Akshara Brahma Yoga"

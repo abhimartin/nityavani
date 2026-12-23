@@ -1,0 +1,16 @@
+id: thirukkural-17
+track: thirukkural
+slug: "17"
+ref: Kural 17
+order: 17
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    நெடுங்கடலும் தன்நீர்மை குன்றும் தடிந்தெழிலி
+    தான்நல்கா தாகி விடின்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If clouds restrain their gifts and grant no rain,
+      The treasures fail in ocean's wide domain.
+      Even the wealth of the wide sea will be diminished, if the cloud that has drawn (its waters) up gives them not back again (in rain).

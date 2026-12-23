@@ -1,0 +1,21 @@
+id: gita-17-10
+track: gita
+slug: 17-10
+ref: "17.10"
+order: 605
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    यातयामं गतरसं पूति पर्युषितं च यत् ।
+    उच्छिष्टमपि चामेध्यं भोजनं तामसप्रियम् ॥ १० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yātayāmaṃ gatarasaṃ pūti paryuṣitaṃ ca yat |
+    ucchiṣṭamapi cāmedhyaṃ bhojanaṃ tāmasapriyam || 10 ||
+translations:
+  - source: besant-1922
+    text: That which is stale and flat, putrid and corrupt, leavings also and unclean, is the food dear to the dark.
+  - source: bharati-tamil-gita
+    text: பழையது, சுவையற்றது, அருகியது, கெட்டுப் போனது, எச்சில், அசுத்தம் -- இத்தகைய உணவு தமோ குணமுடையோருக்குப் பிரியமானது.
+  - source: gita-press-hindi

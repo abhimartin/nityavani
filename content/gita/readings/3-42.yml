@@ -1,0 +1,21 @@
+id: gita-3-42
+track: gita
+slug: 3-42
+ref: "3.42"
+order: 161
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    इन्द्रियाणि पराण्याहुरिन्द्रियेभ्यः परं मनः ।
+    मनसस्तु परा बुद्धिर्यो बुद्धेः परतस्तु सः ॥ ४२ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    indriyāṇi parāṇyāhurindriyebhyaḥ paraṃ manaḥ |
+    manasastu parā buddhiryo buddheḥ paratastu saḥ || 42 ||
+translations:
+  - source: besant-1922
+    text: "It is said that the senses are great; greater than the senses is the mind: greater than the mind is the Reason; but what is greater than the Reason, is He."
+  - source: bharati-tamil-gita
+    text: இந்திரியங்களை உயர்வுடையன வென்பர். அவற்றிலும் மனம் மேல்; மனத்தைக் காட்டிலும் புத்தி மேல்; புத்திக்கு மேலே அவன் (ஆத்மா).
+  - source: gita-press-hindi

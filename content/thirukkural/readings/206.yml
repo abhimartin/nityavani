@@ -1,0 +1,16 @@
+id: thirukkural-206
+track: thirukkural
+slug: "206"
+ref: Kural 206
+order: 206
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    தீப்பால தான்பிறர்கண் செய்யற்க நோய்ப்பால
+    தன்னை அடல்வேண்டா தான்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      What ranks as evil spare to do, if thou would'st shun
+      Affliction sore through ill to thee by others done.
+      Let him not do evil to others who desires not that sorrows should pursue him.

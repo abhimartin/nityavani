@@ -1,0 +1,16 @@
+id: thirukkural-65
+track: thirukkural
+slug: "65"
+ref: Kural 65
+order: 65
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    மக்கள்மெய் தீண்டல் உடற்கின்பம் மற்றுஅவர்
+    சொற்கேட்டல் இன்பம் செவிக்கு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      To patent sweet the touch of children dear;
+      Their voice is sweetest music to his ear.
+      The touch of children gives pleasure to the body, and the hearing of their words, pleasure to the ear.

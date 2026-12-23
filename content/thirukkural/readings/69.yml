@@ -1,0 +1,16 @@
+id: thirukkural-69
+track: thirukkural
+slug: "69"
+ref: Kural 69
+order: 69
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    ஈன்ற பொழுதின் பெரிதுவக்கும் தன்மகனைச்
+    சான்றோன் எனக்கேட்ட தாய்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      When mother hears him named 'fulfill'd of wisdom's lore,'
+      Far greater joy she feels, than when her son she bore.
+      The mother who hears her son called "a wise man" will rejoice more than she did at his birth.

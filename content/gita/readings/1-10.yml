@@ -1,0 +1,21 @@
+id: gita-1-10
+track: gita
+slug: 1-10
+ref: "1.10"
+order: 10
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम् ।
+    पर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम् ॥ १० ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    aparyāptaṃ tadasmākaṃ balaṃ bhīṣmābhirakṣitam |
+    paryāptaṃ tvidameteṣāṃ balaṃ bhīmābhirakṣitam || 10 ||
+translations:
+  - source: besant-1922
+    text: Yet insufficient seems this army of ours, though marshalled by Bhîshma, while that army of theirs seems sufficient, though marshalled by Bhîma;
+  - source: bharati-tamil-gita
+    text: (எனினும்) பீஷ்மனால் காக்கப்படும் நமது படை (கண்ணுக்கு) நிறைந்திருக்கவில்லை. வீமனால் காக்கப்படும் இவர்களுடைய படையோ நிறைந்திருக்கிறது.
+  - source: gita-press-hindi

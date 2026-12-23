@@ -1,0 +1,21 @@
+id: gita-18-7
+track: gita
+slug: 18-7
+ref: "18.7"
+order: 630
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    नियतस्य तु संन्यासः कर्मणो नोपपद्यते ।
+    मोहात्तस्य परित्यागस्तामसः परिकीर्तितः ॥ ७ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    niyatasya tu saṃnyāsaḥ karmaṇo nopapadyate |
+    mohāttasya parityāgastāmasaḥ parikīrtitaḥ || 7 ||
+translations:
+  - source: besant-1922
+    text: Verily renunciation of actions that are prescribed is not proper; the relinquishment thereof from delusion is said to be of darkness.
+  - source: bharati-tamil-gita
+    text: "*நியமத்தின்படியுள்ள செய்கையைத் துறத்தல் தகாது; மதிமயக்கத்தால் அதனை விட்டுவிடுதல் தமோ குணத்தால் நேர்வதென்பர். (*நியமம் = ஒழுங்கு, சட்டம், சாஸ்திர விதி.)"
+  - source: gita-press-hindi

@@ -1,0 +1,28 @@
+id: gita-2-1
+track: gita
+slug: 2-1
+ref: "2.1"
+order: 48
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    सञ्जय उवाच ।
+    तं तथा कृपयाऽऽविष्टमश्रुपूर्णाकुलेक्षणम् ।
+    विषीदन्तमिदं वाक्यमुवाच मधुसूदनः ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    sañjaya uvāca |
+    taṃ tathā kṛpayā''viṣṭamaśrupūrṇākulekṣaṇam |
+    viṣīdantamidaṃ vākyamuvāca madhusūdanaḥ || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      Sanjaya said:
+      To him thus with pity overcome, with smarting brimming eyes, despondent, Madhusûdana spake these words:
+  - source: bharati-tamil-gita
+    text: |-
+      சஞ்ஜயன் சொல்லுகிறான்:
+      அவ்வண்ணம் இரக்கமிஞ்சியவனாய் நீர் நிரம்பிய சோக விழிகளுடன் வருந்திய அர்ஜுனனை நோக்கி மதுசூதனன் சொல்லுகிறான்:
+  - source: gita-press-hindi
+title: "Chapter 2: Sankhya Yoga"

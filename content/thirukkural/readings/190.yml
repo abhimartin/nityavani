@@ -1,0 +1,16 @@
+id: thirukkural-190
+track: thirukkural
+slug: "190"
+ref: Kural 190
+order: 190
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    ஏதிலார் குற்றம்போல் தங்குற்றங் காண்கிற்பின்
+    தீதுண்டோ மன்னும் உயிர்க்கு.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If each his own, as neighbours' faults would scan,
+      Could any evil hap to living man?
+      If they observed their own faults as they observe the faults of others, would any evil happen to men ?

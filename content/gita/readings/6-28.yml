@@ -1,0 +1,21 @@
+id: gita-6-28
+track: gita
+slug: 6-28
+ref: "6.28"
+order: 261
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    युञ्जन्नेवं सदाऽऽत्मानं योगी विगतकल्मषः ।
+    सुखेन ब्रह्मसंस्पर्शमत्यन्तं सुखमश्नुते ॥ २८ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    yuñjannevaṃ sadā''tmānaṃ yogī vigatakalmaṣaḥ |
+    sukhena brahmasaṃsparśamatyantaṃ sukhamaśnute || 28 ||
+translations:
+  - source: besant-1922
+    text: The Yogî who thus, ever harmonising the self, hath put away sin, he easily enjoyeth the infinite bliss of contact with the Eternal.
+  - source: bharati-tamil-gita
+    text: குற்றங்களைப் போக்கி இங்ஙனம் எப்போதும் ஆத்மாவில் கலப்புற்றிருப்பானாயின், அந்த யோகி பிரம்மத்தைத் தொடுவதாகிய மிக உயர்ந்த இன்பத்தை எளிதில் துய்க்கிறான்.
+  - source: gita-press-hindi

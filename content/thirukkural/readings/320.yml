@@ -1,0 +1,16 @@
+id: thirukkural-320
+track: thirukkural
+slug: "320"
+ref: Kural 320
+order: 320
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    நோயெல்லாம் நோய்செய்தார் மேலவாம் நோய்செய்யார்
+    நோயின்மை வேண்டு பவர்.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      O'er every evil-doer evil broodeth still;
+      He evil shuns who freedom seeks from ill.
+      Sorrow will come upon those who cause pain to others; therfore those, who desire to be free from sorrow, give no pain to others.

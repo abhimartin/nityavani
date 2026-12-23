@@ -1,0 +1,16 @@
+id: thirukkural-332
+track: thirukkural
+slug: "332"
+ref: Kural 332
+order: 332
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    கூத்தாட்டு அவைக்குழாத் தற்றே பெருஞ்செல்வம்
+    போக்கும் அதுவிளிந் தற்று.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      As crowds round dancers fill the hall, is wealth's increase;
+      Its loss, as throngs dispersing, when the dances cease.
+      The acquisition of wealth is like the gathering together of an assembly for a theatre; its expenditure is like the breaking up of that assembly.

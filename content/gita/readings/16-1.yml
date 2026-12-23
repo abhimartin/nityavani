@@ -1,0 +1,28 @@
+id: gita-16-1
+track: gita
+slug: 16-1
+ref: "16.1"
+order: 572
+original:
+  source: besant-1922-sanskrit
+  text: |-
+    श्रीभगवानुवाच ।
+    अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः ।
+    दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ॥ १ ॥
+transliteration:
+  source: generated-iast
+  text: |-
+    śrībhagavānuvāca |
+    abhayaṃ sattvasaṃśuddhirjñānayogavyavasthitiḥ |
+    dānaṃ damaśca yajñaśca svādhyāyastapa ārjavam || 1 ||
+translations:
+  - source: besant-1922
+    text: |-
+      The Blessed Lord said:
+      Fearlessness, cleanness of life, steadfastness in the Yoga of wisdom, almsgiving, self-restraint and sacrifice and study of the Scriptures, austerity and straightforwardness,
+  - source: bharati-tamil-gita
+    text: |-
+      ஸ்ரீபகவான் சொல்லுகிறான்:
+      அஞ்சாமை, உள்ளத் தூய்மை, ஞான யோகத்தில் உறுதி, ஈகை, தன்னடக்கம், வேள்வி, வேதங் கற்றல், தவம், நேர்மை,
+  - source: gita-press-hindi
+title: "Chapter 16: Daivasura Sampad Vibhaga Yoga"

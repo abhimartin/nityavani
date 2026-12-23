@@ -1,0 +1,16 @@
+id: thirukkural-13
+track: thirukkural
+slug: "13"
+ref: Kural 13
+order: 13
+original:
+  source: thirukkural-tamil-wikisource
+  text: |-
+    விண்இன்று பொய்ப்பின் விரிநீர் வியனுலகத்து
+    உள்நின்று உடற்றும் பசி.
+translations:
+  - source: pope-1886-kural
+    text: |-
+      If clouds, that promised rain, deceive, and in the sky remain,
+      Famine, sore torment, stalks o'er earth's vast ocean-girdled plain.
+      If the cloud, withholding rain, deceive (our hopes) hunger will long distress the sea-girt spacious world.
