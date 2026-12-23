@@ -3,6 +3,7 @@ import { calendarWeeks, currentStreak, readInLast, readSlugs, trackProgress } fr
 import { navigate } from '../lib/router.ts';
 import { useApp } from '../state.tsx';
 import { ShareJourneyButton } from './ShareButtons.tsx';
+import { readingLabel } from './Festivals.tsx';
 import { useIndex } from './useReading.ts';
 
 function TrackBar({ track }: { track: ManifestTrack }) {
@@ -49,7 +50,7 @@ function Favourites() {
                 navigate({ tab: 'verse', track: track.id, slug });
               }}
             >
-              {track.title} {slug.replace(/-/g, '.')}
+              {track.title} {readingLabel(slug)}
             </a>
           </li>
         );

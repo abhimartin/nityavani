@@ -10,6 +10,16 @@ import { useApp } from '../state.tsx';
 
 const QUIZ_HOST = 'https://quiz.rolledoff.com/q/';
 
+/** "2-47" reads as "2.47"; "doha-1" and "isha-1" read as "doha 1". */
+export function readingLabel(slug: string): string {
+  return /^\d+-\d+$/.test(slug) ? slug.replace('-', '.') : slug.replace(/-/g, ' ');
+}
+
+/** The citation without its URL or the punctuation that led up to it. */
+export function sourceLabel(source: string): string {
+  return source.replace(/https?:\/\/\S+/g, '').replace(/[\s,;:]+$/, '').trim() || 'the panchang';
+}
+
 function formatDates(dates: string[]): string {
   const fmt = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'long' });
   return dates.length > 1 ? `${fmt(dates[0]!)} to ${fmt(dates[dates.length - 1]!)}` : fmt(dates[0]!);
@@ -52,7 +62,7 @@ function Festival({ f }: { f: ManifestFestival }) {
                     navigate({ tab: 'verse', track: track.id, slug });
                   }}
                 >
-                  {track.title} {slug.replace(/-/g, '.')}
+                  {track.title} {readingLabel(slug)}
                 </a>
               </span>
             );
@@ -66,7 +76,7 @@ function Festival({ f }: { f: ManifestFestival }) {
           </a>
         </p>
       ) : null}
-      <p className="credit">Date checked against {f.source.replace(/https?:\/\/\S+/g, '').trim() || 'the panchang'}.</p>
+      <p className="credit">Date checked against {sourceLabel(f.source)}.</p>
     </li>
   );
 }
