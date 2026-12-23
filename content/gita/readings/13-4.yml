@@ -5,10 +5,14 @@ ref: "13.4"
 order: 493
 original:
   source: besant-1922-sanskrit
-  text: स च यो यत्प्रभावश्च तत्समासेन मे शृणु ॥ ४ ॥
+  text: |-
+    तत्क्षेत्रं यच्च यादृक् च यद्विकारि यतश्च यत् ।
+    स च यो यत्प्रभावश्च तत्समासेन मे शृणु ॥ ४ ॥
 transliteration:
   source: generated-iast
-  text: sa ca yo yatprabhāvaśca tatsamāsena me śṛṇu || 4 ||
+  text: |-
+    tatkṣetraṃ yacca yādṛk ca yadvikāri yataśca yat |
+    sa ca yo yatprabhāvaśca tatsamāsena me śṛṇu || 4 ||
 translations:
   - source: besant-1922
     text: What that Field is and of what nature, how modified, and whence it is, and what He is and what His powers, hear that now briefly from Me.

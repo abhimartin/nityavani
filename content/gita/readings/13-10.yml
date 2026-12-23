@@ -5,10 +5,14 @@ ref: "13.10"
 order: 499
 original:
   source: besant-1922-sanskrit
-  text: नित्यं च समचित्तत्वमिष्टानिष्टोपपत्तिषु ॥ १० ॥
+  text: |-
+    असक्तिरनभिष्वङ्गः पुत्रदारगृहादिषु ।
+    नित्यं च समचित्तत्वमिष्टानिष्टोपपत्तिषु ॥ १० ॥
 transliteration:
   source: generated-iast
-  text: nityaṃ ca samacittatvamiṣṭāniṣṭopapattiṣu || 10 ||
+  text: |-
+    asaktiranabhiṣvaṅgaḥ putradāragṛhādiṣu |
+    nityaṃ ca samacittatvamiṣṭāniṣṭopapattiṣu || 10 ||
 translations:
   - source: besant-1922
     text: Unattachment, absence of self-identification with son, wife or home, and constant balance of mind in wished-for and unwished-for events,

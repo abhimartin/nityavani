@@ -5,10 +5,14 @@ ref: "13.28"
 order: 517
 original:
   source: besant-1922-sanskrit
-  text: विनश्यत्स्वविनश्यन्तं यः पश्यति स पश्यति ॥ २८ ॥
+  text: |-
+    समं सर्वेषु भूतेषु तिष्ठन्तं परमेश्वरम् ।
+    विनश्यत्स्वविनश्यन्तं यः पश्यति स पश्यति ॥ २८ ॥
 transliteration:
   source: generated-iast
-  text: vinaśyatsvavinaśyantaṃ yaḥ paśyati sa paśyati || 28 ||
+  text: |-
+    samaṃ sarveṣu bhūteṣu tiṣṭhantaṃ parameśvaram |
+    vinaśyatsvavinaśyantaṃ yaḥ paśyati sa paśyati || 28 ||
 translations:
   - source: besant-1922
     text: Seated equally in all beings, the supreme Lord, unperishing within the perishing—he who thus seeth, he seeth.

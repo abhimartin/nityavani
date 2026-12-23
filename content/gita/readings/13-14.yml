@@ -5,10 +5,14 @@ ref: "13.14"
 order: 503
 original:
   source: besant-1922-sanskrit
-  text: सर्वतः श्रुतिमल्लोके सर्वमावृत्य तिष्ठति ॥ १४ ॥
+  text: |-
+    सर्वतः पाणिपादं तत्सर्वतोऽक्षिशिरोमुखम् ।
+    सर्वतः श्रुतिमल्लोके सर्वमावृत्य तिष्ठति ॥ १४ ॥
 transliteration:
   source: generated-iast
-  text: sarvataḥ śrutimalloke sarvamāvṛtya tiṣṭhati || 14 ||
+  text: |-
+    sarvataḥ pāṇipādaṃ tatsarvato'kṣiśiromukham |
+    sarvataḥ śrutimalloke sarvamāvṛtya tiṣṭhati || 14 ||
 translations:
   - source: besant-1922
     text: Everywhere That hath hands and feet, everywhere eyes, heads, and mouths; all-hearing, He dwelleth in the world, enveloping all,

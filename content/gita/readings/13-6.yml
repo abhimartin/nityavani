@@ -5,10 +5,14 @@ ref: "13.6"
 order: 495
 original:
   source: besant-1922-sanskrit
-  text: इन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचराः ॥ ६ ॥
+  text: |-
+    महाभूतान्यहङ्कारो बुद्धिरव्यक्तमेव च ।
+    इन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचराः ॥ ६ ॥
 transliteration:
   source: generated-iast
-  text: indriyāṇi daśaikaṃ ca pañca cendriyagocarāḥ || 6 ||
+  text: |-
+    mahābhūtānyahaṅkāro buddhiravyaktameva ca |
+    indriyāṇi daśaikaṃ ca pañca cendriyagocarāḥ || 6 ||
 translations:
   - source: besant-1922
     text: The great Elements, Individuality, Reason, and also the unmanifested, the ten senses and the one, and the five pastures of the senses;

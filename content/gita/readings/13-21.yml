@@ -5,10 +5,14 @@ ref: "13.21"
 order: 510
 original:
   source: besant-1922-sanskrit
-  text: पुरुषः सुखदुःखानां भोक्तृत्वे हेतुरुच्यते ॥ २१ ॥
+  text: |-
+    कार्यकारणकर्तृत्वे हेतुः प्रकृतिरुच्यते ।
+    पुरुषः सुखदुःखानां भोक्तृत्वे हेतुरुच्यते ॥ २१ ॥
 transliteration:
   source: generated-iast
-  text: puruṣaḥ sukhaduḥkhānāṃ bhoktṛtve heturucyate || 21 ||
+  text: |-
+    kāryakāraṇakartṛtve hetuḥ prakṛtirucyate |
+    puruṣaḥ sukhaduḥkhānāṃ bhoktṛtve heturucyate || 21 ||
 translations:
   - source: besant-1922
     text: Matter is called the cause of the generation of causes and effects; Spirit is called the cause of the enjoyment of pleasure and pain.

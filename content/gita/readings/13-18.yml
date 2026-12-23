@@ -5,10 +5,14 @@ ref: "13.18"
 order: 507
 original:
   source: besant-1922-sanskrit
-  text: ज्ञानं ज्ञेयं ज्ञानगम्यं हृदि सर्वस्य धिष्ठितम् ॥ १८ ॥
+  text: |-
+    ज्योतिषामपि तज्ज्योतिस्तमसः परमुच्यते ।
+    ज्ञानं ज्ञेयं ज्ञानगम्यं हृदि सर्वस्य धिष्ठितम् ॥ १८ ॥
 transliteration:
   source: generated-iast
-  text: jñānaṃ jñeyaṃ jñānagamyaṃ hṛdi sarvasya dhiṣṭhitam || 18 ||
+  text: |-
+    jyotiṣāmapi tajjyotistamasaḥ paramucyate |
+    jñānaṃ jñeyaṃ jñānagamyaṃ hṛdi sarvasya dhiṣṭhitam || 18 ||
 translations:
   - source: besant-1922
     text: That, the Light of all lights, is said to be beyond darkness; Wisdom, the Object of Wisdom, by Wisdom to be reached, seated in the hearts of all.

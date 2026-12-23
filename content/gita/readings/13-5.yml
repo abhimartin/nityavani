@@ -5,10 +5,14 @@ ref: "13.5"
 order: 494
 original:
   source: besant-1922-sanskrit
-  text: ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितैः ॥ ५ ॥
+  text: |-
+    ऋषिभिर्बहुधा गीतं छन्दोभिर्विविधैः पृथक् ।
+    ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितैः ॥ ५ ॥
 transliteration:
   source: generated-iast
-  text: brahmasūtrapadaiścaiva hetumadbhirviniścitaiḥ || 5 ||
+  text: |-
+    ṛṣibhirbahudhā gītaṃ chandobhirvividhaiḥ pṛthak |
+    brahmasūtrapadaiścaiva hetumadbhirviniścitaiḥ || 5 ||
 translations:
   - source: besant-1922
     text: Rishis have sung in manifold ways, in many various chants, and in decisive Brahma-sûtra verses full of reasonings.

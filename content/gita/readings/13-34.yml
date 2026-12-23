@@ -5,10 +5,14 @@ ref: "13.34"
 order: 523
 original:
   source: besant-1922-sanskrit
-  text: क्षेत्रं क्षेत्री तथा कृत्स्नं प्रकाशयति भारत ॥ ३४ ॥
+  text: |-
+    यथा प्रकाशयत्येकः कृत्स्नं लोकमिमं रविः ।
+    क्षेत्रं क्षेत्री तथा कृत्स्नं प्रकाशयति भारत ॥ ३४ ॥
 transliteration:
   source: generated-iast
-  text: kṣetraṃ kṣetrī tathā kṛtsnaṃ prakāśayati bhārata || 34 ||
+  text: |-
+    yathā prakāśayatyekaḥ kṛtsnaṃ lokamimaṃ raviḥ |
+    kṣetraṃ kṣetrī tathā kṛtsnaṃ prakāśayati bhārata || 34 ||
 translations:
   - source: besant-1922
     text: As the one sun illumineth the whole earth, so the Lord of the Field illumineth the whole Field, O Bhârata.

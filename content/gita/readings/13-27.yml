@@ -5,10 +5,14 @@ ref: "13.27"
 order: 516
 original:
   source: besant-1922-sanskrit
-  text: क्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धि भरतर्षभ ॥ २७ ॥
+  text: |-
+    यावत्सञ्जायते किञ्चित्सत्त्वं स्थावरजङ्गमम् ।
+    क्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धि भरतर्षभ ॥ २७ ॥
 transliteration:
   source: generated-iast
-  text: kṣetrakṣetrajñasaṃyogāttadviddhi bharatarṣabha || 27 ||
+  text: |-
+    yāvatsañjāyate kiñcitsattvaṃ sthāvarajaṅgamam |
+    kṣetrakṣetrajñasaṃyogāttadviddhi bharatarṣabha || 27 ||
 translations:
   - source: besant-1922
     text: Whatsoever creature is born immobile or mobile, know thou, O best of the Bhâratas, that it is from the union between the Field and the Knower of the Field.

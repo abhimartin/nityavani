@@ -5,10 +5,14 @@ ref: "13.35"
 order: 524
 original:
   source: besant-1922-sanskrit
-  text: भूतप्रकृतिमोक्षं च ये विदुर्यान्ति ते परम् ॥ ३५ ॥
+  text: |-
+    क्षेत्रक्षेत्रज्ञयोरेवमन्तरं ज्ञानचक्षुषा ।
+    भूतप्रकृतिमोक्षं च ये विदुर्यान्ति ते परम् ॥ ३५ ॥
 transliteration:
   source: generated-iast
-  text: bhūtaprakṛtimokṣaṃ ca ye viduryānti te param || 35 ||
+  text: |-
+    kṣetrakṣetrajñayorevamantaraṃ jñānacakṣuṣā |
+    bhūtaprakṛtimokṣaṃ ca ye viduryānti te param || 35 ||
 translations:
   - source: besant-1922
     text: They who by the eyes of Wisdom perceive this difference between the Field and the Knower of the Field, and the liberation of beings from Matter they go to the Supreme.

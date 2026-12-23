@@ -5,10 +5,14 @@ ref: "13.7"
 order: 496
 original:
   source: besant-1922-sanskrit
-  text: एतत्क्षेत्रं समासेन सविकारमुदाहृतम् ॥ ७ ॥
+  text: |-
+    इच्छा द्वेषः सुखं दुःखं सङ्घातश्चेतना धृतिः ।
+    एतत्क्षेत्रं समासेन सविकारमुदाहृतम् ॥ ७ ॥
 transliteration:
   source: generated-iast
-  text: etatkṣetraṃ samāsena savikāramudāhṛtam || 7 ||
+  text: |-
+    icchā dveṣaḥ sukhaṃ duḥkhaṃ saṅghātaścetanā dhṛtiḥ |
+    etatkṣetraṃ samāsena savikāramudāhṛtam || 7 ||
 translations:
   - source: besant-1922
     text: Desire, aversion, pleasure, pain, combination, intelligence, firmness; these, briefly described, constitute the Field and its modifications.
