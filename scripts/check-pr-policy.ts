@@ -57,13 +57,15 @@ export function policyProblems(p: PolicyInput): string[] {
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const base = mergeBase(process.env['BASE_SHA'] || 'origin/main');
-  const shas = git(['rev-list', '--no-merges', `${base}..HEAD`]).split('\n').filter(Boolean);
+  // REPO_DIR: the PR head, checked out separately and only read as data (see ci.yml).
+  const cwd = process.env['REPO_DIR'] || undefined;
+  const base = mergeBase(process.env['BASE_SHA'] || 'origin/main', cwd);
+  const shas = git(['rev-list', '--no-merges', `${base}..HEAD`], cwd).split('\n').filter(Boolean);
   const problems = policyProblems({
     author: process.env['PR_AUTHOR'] ?? '',
     association: process.env['PR_AUTHOR_ASSOCIATION'] ?? 'NONE',
-    files: changedFiles(base).flatMap((c) => (c.from ? [c.from, c.path] : [c.path])),
-    commits: shas.map((sha) => ({ sha, message: git(['log', '-1', '--format=%B', sha]) })),
+    files: changedFiles(base, cwd).flatMap((c) => (c.from ? [c.from, c.path] : [c.path])),
+    commits: shas.map((sha) => ({ sha, message: git(['log', '-1', '--format=%B', sha], cwd) })),
     body: process.env['PR_BODY'] ?? '',
   });
   if (problems.length) {

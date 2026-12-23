@@ -98,13 +98,15 @@ export function report(v: Violations, allow: { original: boolean; licence: boole
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const baseRef = process.env['BASE_SHA'] || process.argv[2] || 'origin/main';
-  const base = mergeBase(baseRef);
-  const inputs: LockInput[] = changedFiles(base).map((c) => {
+  // REPO_DIR: the PR head, checked out separately and only read as data (see ci.yml).
+  const cwd = process.env['REPO_DIR'] || undefined;
+  const base = mergeBase(baseRef, cwd);
+  const inputs: LockInput[] = changedFiles(base, cwd).map((c) => {
     const input: LockInput = {
       path: c.path,
       status: c.status,
-      base: showAt(base, c.from ?? c.path),
-      head: c.status === 'D' ? null : showAt('HEAD', c.path),
+      base: showAt(base, c.from ?? c.path, cwd),
+      head: c.status === 'D' ? null : showAt('HEAD', c.path, cwd),
     };
     if (c.from) input.from = c.from;
     return input;
