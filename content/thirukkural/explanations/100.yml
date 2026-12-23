@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-100
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: 'This couplet makes its point with a single everyday picture. Imagine standing before a tree
+  with sweet, ripe fruit in easy reach and picking the hard, sour, unripe fruit instead. Nobody
+  would do that on purpose. Yet the verse says this is exactly what happens when you speak harshly
+  while kind words are just as available. The translation stresses that pleasant words are "easy"
+  and "at hand": the verse is not about moments when no gentle way of speaking exists, but about the
+  ordinary case where you have a choice. Seen this way, harsh speech is less a sign of strength or
+  honesty than a poor choice, like passing over what is good for something that leaves a bad taste.
+  The verse invites you to notice, before speaking, that the sweeter option is usually right there.'
+licence: CC-BY-SA-4.0

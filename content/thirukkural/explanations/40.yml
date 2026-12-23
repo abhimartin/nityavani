@@ -1,0 +1,16 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-40
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This short couplet closes a chapter of the Kural in praise of virtue, and it works like a
+  summary. It says that virtue is simply the name for what a person ought to do, and vice is the
+  name for what a person ought to avoid. Notice how practical this is. Virtue is not presented as a
+  lofty idea to admire from a distance; it is defined by action. If something is truly worth doing,
+  that is where virtue lies. If something brings blame or shame, that is what to steer clear of. The
+  verse does not list rules here. Instead it offers a simple test you can carry into any day: before
+  acting, ask whether this is something that should be done, or something better left alone."
+licence: CC-BY-SA-4.0

@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-338
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet compares the bond between soul and body to a bird and the home it leaves behind.
+  The translation gives the image in two ways: in the verse rendering, a bird flies off and leaves
+  its nest deserted; in the prose rendering, a bird leaves behind the empty egg it came from. Either
+  way, the point is the same. The body is a temporary dwelling, and the life within it will one day
+  depart, leaving it empty. The verse calls this a friendship, and a short-lived one. The two are
+  close companions for a while, but they are not bound together forever. You might read it as a
+  quiet reminder that life in the body is brief, and that what feels permanent is really a passing
+  stay."
+licence: CC-BY-SA-4.0

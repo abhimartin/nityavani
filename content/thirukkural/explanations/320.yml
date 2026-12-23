@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-320
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet makes a simple claim about how harm travels. The Tamil repeats one word, noy,
+  meaning pain or affliction, four times, and the translation mirrors that by repeating \"evil\" and
+  \"sorrow\". The point is that pain does not stay where you put it. Those who cause suffering to
+  others find suffering settling over themselves; the verse translation pictures it brooding above
+  the wrongdoer. From this comes a practical conclusion: if you want a life free of sorrow, do not
+  inflict it on anyone else. The verse does not explain how the pain returns, whether through other
+  people's reactions, your own conscience, or some larger moral order, so you are free to consider
+  that for yourself. What it offers is a reason for kindness that rests on your own wish to be well,
+  as much as on concern for others."
+licence: CC-BY-SA-4.0

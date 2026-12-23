@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The verse translation reads "decide within", which looks like a transcription error for "deride within": the Tamil word நகும் means "will laugh", and the prose rendering in the same source says "will laugh within him". The explanation follows the prose rendering and the Tamil. Please check the trans
+reading: thirukkural-271
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This verse is about hypocrisy: looking good on the outside while the mind is busy deceiving.
+  You might fool everyone around you, it says, but you cannot fool yourself. The translation
+  pictures the five elements that make up your own body laughing quietly inside you at the act you
+  are putting on. It is a vivid way of saying that pretence always has at least one witness. The
+  very stuff you are made of knows what you are really thinking and doing, and finds the performance
+  ridiculous. The verse does not threaten punishment. It simply points out how hollow a false show
+  of virtue is when you yourself, down to your own body, know the truth. It invites you to ask
+  whether your outward conduct matches what is going on in your mind."
+licence: CC-BY-SA-4.0

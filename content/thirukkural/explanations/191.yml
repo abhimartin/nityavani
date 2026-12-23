@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-191
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet is about the cost of empty talk. It says that a person who keeps speaking
+  useless things, to the point that many listeners are put off, ends up looked down on by everyone.
+  The translation gives it twice: once as a rhyming verse, where the speaker \"babbles\" words
+  without sense, and once in plain prose. Notice that the verse does not talk about lies or cruel
+  words. The fault here is simply speech that serves no purpose, talk that fills the air and gives
+  nothing to the people hearing it. The consequence it names is social: people lose respect for you.
+  You might read it as a small prompt to pause before speaking and ask whether what you are about to
+  say is worth someone's time. Words spend other people's attention, and the couplet suggests they
+  remember how you spent it."
+licence: CC-BY-SA-4.0

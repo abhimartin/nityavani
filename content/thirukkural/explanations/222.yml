@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-222
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet sets two claims side by side, and both cut against the idea of doing good for a
+  reward. First, taking from others is a bad thing, even if people tell you it is a good path that
+  leads to heaven. Second, giving is a good thing, even if there were no heaven to gain from it. The
+  provided translation words the first half in two ways: the verse speaks of receiving, while the
+  prose speaks of begging. Either way, the point is that the worth of an action does not depend on
+  what you are promised for it. Giving is treated as good in itself, not as a payment toward
+  something later. You might ask yourself how much of your own generosity depends on getting
+  something back, and what it would look like if it did not."
+licence: CC-BY-SA-4.0

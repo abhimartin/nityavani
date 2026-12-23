@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-63
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet comes from the Kural's chapter on children, and it makes a simple claim: a
+  person's real wealth is their children. The translation gives two renderings. The verse version
+  says the wise call children a man's fortune, and that fortunes arise from each one's deeds. The
+  prose version spells out one way to read that: people call their sons their wealth because good
+  comes to the parents through what the children do on their behalf. Either way, the point is that
+  wealth here is not money or land. It is something living, and it grows out of action rather than
+  being simply owned. The translation speaks of sons, reflecting its time; the verse's opening line
+  is rendered more broadly as children. You might read it as a reminder of how deeply parents' and
+  children's lives are bound together."
+licence: CC-BY-SA-4.0

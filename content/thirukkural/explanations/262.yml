@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil text as supplied appears to be missing a word. The translation's 'vain pretence' / 'useless' has no counterpart in the transcribed verse; the standard text of Kural 262 reads 'ஆகும் அவம்அதனை', with 'அவம்' (vain, futile) before 'அதனை'. Please check the original against the source and restor
+reading: thirukkural-262
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet is about who truly benefits from austerity, meaning disciplined practices such
+  as self-denial or penance. It says such practice works for those who really have it in them, and
+  that for anyone else taking it up is in vain. The translation given here shows two ways of
+  understanding this. The verse rendering puts the weight on sincerity: penance helps the sincere,
+  and without that inner quality it is only an empty show. The prose rendering adds, in brackets,
+  the idea that the capacity comes from having practised in a former birth, so those without that
+  preparation will find the attempt useless. Either way, the point is that outward discipline alone
+  is not enough. What you bring to a practice, whether readiness, sincerity or long preparation,
+  shapes what it can do for you."
+licence: CC-BY-SA-4.0

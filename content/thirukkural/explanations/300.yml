@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-300
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet closes the Kural's chapter on truthfulness, and it reads like a final verdict.
+  The speaker says that, having looked carefully at everything that could be called genuinely good,
+  nothing matches being truthful. The Tamil begins with \"we\", so the claim is presented as
+  something tested and observed, not just handed down. The translation's phrase \"scanned with
+  studious care\" carries the same sense: this is a conclusion reached after weighing many good
+  things against each other. The verse does not say other virtues are worthless. It says that when
+  they are set side by side, truthfulness comes out on top. You might take it as an invitation to
+  run the comparison yourself: of the qualities you admire in people, how many would still hold up
+  if honesty were missing?"
+licence: CC-BY-SA-4.0

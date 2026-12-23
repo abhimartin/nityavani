@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-282
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet says that wrongdoing begins before any act. In the translation given here, even
+  to form the thought \"I will get my neighbour's wealth by fraud\" is already a wrong, not just the
+  theft that might follow. The verse does not wait for anything to be taken; it points at the moment
+  the plan takes shape in the mind. The prose rendering makes the practical point plain: since the
+  thought itself is a fault, do not entertain the idea of slyly taking what belongs to someone else.
+  You might read this as a strict moral standard, or as a practical observation that actions grow
+  out of what we allow ourselves to dwell on. Either way, it invites you to notice the small private
+  moments when wanting something that is another's turns into scheming for it."
+licence: CC-BY-SA-4.0

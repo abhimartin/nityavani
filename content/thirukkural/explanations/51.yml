@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The translation matches the verse, but the Tamil text appears to contain a transcription error: the first word reads "மனைக்தக்க" where the standard reading is "மனைத்தக்க". Please check the original against the source before publishing.
+reading: thirukkural-51
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet opens the Kural's reflections on married life by describing what makes a wife a
+  true partner in the home. It names two qualities. The first is a goodness of character that suits
+  household life, which the translation calls the excellence of home virtues. The second is
+  practical: she spends in keeping with what her husband earns, neither beyond the family's means
+  nor out of step with them. A woman with both, the verse says, is a real help in life together. The
+  words are addressed to a wife in a household of a much earlier time, but the underlying idea is
+  easy to recognise today: a shared home rests on good character and on living within what the
+  household actually has. It leaves you to consider how much a home's peace depends on both."
+licence: CC-BY-SA-4.0

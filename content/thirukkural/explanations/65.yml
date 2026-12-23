@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The meaning of the verse is clear and the prose translation matches the Tamil. Flagging only because the verse translation as transcribed reads "To patent sweet", which looks like a transcription error for "To parent sweet". Please check the displayed translation text against the source before publi
+reading: thirukkural-65
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet is about a very ordinary happiness: the joy children bring to the people who
+  raise them. It names two simple pleasures. One is physical, the feel of a child's touch, such as a
+  small hand in yours or a child climbing into your lap. The other is the sound of their voice,
+  which the verse translation calls the sweetest music to a parent's ear. Notice what the verse does
+  not mention. It says nothing about a child's achievements, obedience or usefulness. The delight
+  comes simply from the child being near and being heard. You might read it as a reminder that some
+  of the richest joys in life are close at hand and cost nothing, and that they are easy to miss
+  when you are busy or tired."
+licence: CC-BY-SA-4.0

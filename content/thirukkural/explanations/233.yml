@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-233
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet makes a simple, striking claim: everything in the world eventually perishes,
+  with one exception. The translation calls that exception praise or fame, the good name a person
+  leaves behind. Bodies, wealth and possessions all come to an end, but a reputation that rises high
+  can go on standing after everything else has gone. The prose rendering describes this fame as
+  exalted in solitary greatness, suggesting it stands alone, with nothing else to match it in
+  lasting power. The verse itself does not say here how such fame is earned; it only points out how
+  rare it is for anything to endure. You might read it as an invitation to ask what, out of all the
+  things you spend your days on, will still be remembered when you are gone, and whether that is
+  what you would want to be remembered for."
+licence: CC-BY-SA-4.0

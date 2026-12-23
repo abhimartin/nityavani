@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-350
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: 'This verse plays on one word. In the Tamil, the word for clinging or attachment appears again
+  and again, and the translation echoes that with "cling" and "desire". The idea is a kind of
+  paradox: to get free of all your attachments, take hold of one attachment, namely to the one who
+  has no attachments at all. Rather than trying to drop every craving by sheer willpower, you are
+  told to hold firmly to something higher, and let that hold loosen the grip of everything else. The
+  translation writes "He" with a capital, pointing to God; the Tamil itself simply says "the one
+  without attachment" and does not name who that is. Either way, the practical point is that what
+  you choose to hold on to shapes what you are able to let go of.'
+licence: CC-BY-SA-4.0

@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-291
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet asks a simple question: what is truth? You might expect the answer to be about
+  facts, saying what really happened. Instead, the verse defines truthful speech by its effect. In
+  this translation, truth is speech that is free from even the smallest trace of evil, and the prose
+  rendering adds that this means harm to others. So the test is not only whether your words are
+  accurate, but whether they injure anyone. That is a demanding standard. It suggests that a
+  statement used to wound or damage someone falls short of truthfulness in the fullest sense, even
+  if it is factually correct. It may be worth noticing, the next time you speak, not just whether
+  what you say is so, but what it will do to the person who hears it."
+licence: CC-BY-SA-4.0

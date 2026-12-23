@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Pope's verse rendering says each desire is relinquished "in its order", which could suggest one by one, while the prose rendering says "at the same time". The Tamil word "ஒருங்கு" appears to mean all together or at once, so the explanation follows the prose. Reviewer should check this reading. The e
+reading: thirukkural-343
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: 'This couplet speaks about the person who has chosen a life of renunciation, the ascetic named
+  in the prose translation. It asks two things of them. First, the five senses (sight, hearing,
+  smell, taste and touch) must be overcome, so that what they perceive no longer pulls the person
+  around. The translation uses strong words, "destroyed" and "expire", which can be read as ending
+  the hold the senses have on you. Second, everything the person once wanted must be given up, and
+  the prose says this happens "at the same time", not bit by bit. The thought seems to be that
+  letting go halfway does not work: if you keep a few favourite desires, the senses still have
+  something to chase. Even for readers who are not ascetics, the verse raises a question about how
+  much of what you want comes from habit.'
+licence: CC-BY-SA-4.0

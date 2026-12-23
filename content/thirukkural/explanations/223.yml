@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The prose translation reads "the mad of noble birth", which looks like a transcription error for "the man of noble birth"; please check it against the source before display. Also, the verse and prose renderings assign the words "I have nothing" differently (the asker's cry versus the giver's excuse)
+reading: thirukkural-223
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: This couplet is about giving when it is hard to give. The easy way out, when someone asks for
+  help, is to say "I have nothing." The verse says a person of truly noble character does not reach
+  for that excuse. They give anyway, even when their own means are small. The two renderings shown
+  here bring out slightly different shades. In the verse form, "I have nothing" is also the cry of
+  the person in need, and the noble person answers it by giving. In the prose form, it is the excuse
+  the giver refuses to make. Either way, the point is that nobility shows in generosity, not in
+  wealth or status. You might ask yourself how often "I can't spare it" is really true, and how
+  often it is just the comfortable thing to say.
+licence: CC-BY-SA-4.0

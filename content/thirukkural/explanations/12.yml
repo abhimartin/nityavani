@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-12
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet praises rain by pointing out that it feeds us twice. First, rain makes crops
+  grow, so every pleasant meal on your plate began as water falling on a field. Second, rain is
+  itself something we take in directly: the water we drink to quench thirst. The translation puts it
+  simply: rain produces good food, and is itself food. In the original Tamil, the verse plays on one
+  repeated sound, as almost every word begins with the same syllable, which makes the line feel like
+  a small celebration of how much depends on this one thing. The verse does not ask you to do
+  anything. It invites you to notice that eating and drinking, the most ordinary acts of the day,
+  both trace back to rain, and that something so easy to take for granted quietly holds up all of
+  life."
+licence: CC-BY-SA-4.0

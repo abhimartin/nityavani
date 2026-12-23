@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-52
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: This couplet comes from the part of the Kural about married and household life. It says that a
+  home can have every outward advantage, such as wealth, status or splendour, and still amount to
+  nothing if the wife lacks what the translation calls household or domestic excellence. The verse
+  does not list what that excellence includes; the wording points to the qualities that make a home
+  work well. The underlying claim is that a household's worth is measured by the character at its
+  centre, not by what it owns or how it looks from outside. The verse reflects its own time in
+  placing this responsibility on the wife. Reading it today, you might ask what it would mean for
+  the people who make a home, whoever they are, to matter more than its display.
+licence: CC-BY-SA-4.0

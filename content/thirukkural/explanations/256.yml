@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-256
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This verse answers a familiar defence: \"I only eat the meat, I did not kill the animal.\"
+  The translation puts that objection in the eater's mouth and then replies with a question: who
+  would kill and sell if nobody came to buy? The prose line says the same thing plainly. If the
+  world did not take life for the sake of eating, no one would offer flesh for money. The point is
+  about shared responsibility. The person who pays for something is part of the chain that brings it
+  about, even if someone else does the act. The verse sits within a larger argument against eating
+  meat, but its reasoning reaches further. It invites you to consider how your own demand and your
+  own purchases shape what others do on your behalf."
+licence: CC-BY-SA-4.0

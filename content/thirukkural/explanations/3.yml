@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil நிலமிசை literally reads as 'on the earth', but the Pope/Drew-Lazarus translation renders it as 'above this earthly plain' and 'the highest of worlds (heaven)'. The explanation mentions both readings neutrally; please check that this is acceptable. The 'flower of the mind' gloss comes from 
+reading: thirukkural-3
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet, the third in the Kural, describes the divine through an image: one who has
+  walked upon the flower. The prose translation here explains this as the flower of the mind,
+  meaning that God arrives quickly in the heart of a person who thinks of him. To reach or be united
+  to his feet is a picture of humble devotion and of taking refuge. The promise is that such people
+  will live long and flourish. The translation shown places that life in a heaven above the earth.
+  The last Tamil phrase can also be read more plainly as on the earth, which would point to a long
+  and good life here. Either way, the verse suggests that a mind turned steadily toward what is
+  highest becomes a place where it dwells, and that a life rooted there endures."
+licence: CC-BY-SA-4.0

@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-128
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet is about how much damage a single harmful word can do. The translation offers it
+  in two ways. The verse rendering says that even when a hurtful word seems to bring you some small
+  advantage, it still gives rise to harm. The prose rendering puts the weight elsewhere: if your
+  speech causes even one real injury, the good you have otherwise done is spoiled by it. Both
+  readings point the same direction. Words are not weightless, and one careless or cruel remark can
+  outweigh a great deal of kindness. You may recognise this from ordinary life, where a single
+  cutting sentence is remembered long after many gentle ones are forgotten. The couplet invites you
+  to notice the moment before speaking, when winning a point seems worth it, and to ask what that
+  word may cost."
+licence: CC-BY-SA-4.0

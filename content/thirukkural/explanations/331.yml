@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-331
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet opens with a blunt claim: the poorest kind of understanding is the kind that
+  treats passing things as if they were permanent. The translation calls it the lowest and meanest
+  lore, and the prose rendering calls it an ignorance that the wise find dishonourable. The verse
+  does not list what the passing things are, but it is easy to think of examples from your own life,
+  such as health, money, status, youth, or even a mood. The point is not that these things are bad
+  or worthless. It is that relying on them as though they will always be there is a mistake in
+  seeing clearly. You might read this as a gentle prompt to notice what you are treating as fixed,
+  and to ask whether it really is."
+licence: CC-BY-SA-4.0

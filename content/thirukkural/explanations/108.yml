@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-108
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: 'This couplet sets two kinds of memory side by side. When someone does you a kindness, hold on
+  to it: the translation says it is never good to let that thought slip away. When someone wrongs
+  you, do the opposite and let it go, not eventually but at once. The verse rendering says "that
+  very day", and the prose rendering goes further, "even in the very moment" the injury is done. The
+  verse is not saying the wrong did not happen or did not matter. It is pointing at what you choose
+  to carry. Remembered kindness keeps gratitude alive and ties you to other people; a remembered
+  injury mostly weighs on the one who keeps it. The advice is short enough to try today: notice
+  which of the two you tend to replay.'
+licence: CC-BY-SA-4.0
