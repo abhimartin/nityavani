@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { shareCard, verseUrl, type ShareEnv } from '../app/src/lib/share.ts';
-import { CARD_H, CARD_W, drawJourneyCard, drawVerseCard, fontFor, wrap, type Ctx2D } from '../app/src/lib/shareCard.ts';
+import { CARD_H, CARD_W, cardDate, drawJourneyCard, drawVerseCard, fontFor, wrap, type Ctx2D } from '../app/src/lib/shareCard.ts';
+import { ON_HERO, ON_HERO_SOFT, TRACK_PALETTES } from '../app/src/lib/palette.ts';
 import { readingLabel, sourceLabel, splitFestivals } from '../app/src/components/Festivals.tsx';
 import type { ManifestFestival } from '../scripts/build-content.ts';
 
@@ -57,23 +58,42 @@ describe('shareCard: never sends `text`', () => {
   });
 });
 
-/** Records what a card draws, with 20px per character as the width. */
+/** Records what a card draws (with its fill), with 20px per character as the width. */
 function recorder() {
-  const texts: { text: string; font: string; x: number; y: number }[] = [];
+  const texts: { text: string; font: string; x: number; y: number; fill: unknown }[] = [];
   const rects: number[][] = [];
+  const fills: unknown[] = [];
+  const gradients: { line: number[]; stops: [number, string][] }[] = [];
   const ctx: Ctx2D = {
     font: '',
     fillStyle: '',
     textBaseline: 'top',
     textAlign: 'left',
-    fillRect: (x, y, w, h) => void rects.push([x, y, w, h]),
+    fillRect(x, y, w, h) {
+      rects.push([x, y, w, h]);
+      fills.push(this.fillStyle);
+    },
     fillText(text, x, y) {
-      texts.push({ text, font: this.font, x, y });
+      texts.push({ text, font: this.font, x, y, fill: this.fillStyle });
     },
     measureText: (t) => ({ width: t.length * 20 }),
+    createLinearGradient(x0, y0, x1, y1) {
+      const g = { line: [x0, y0, x1, y1], stops: [] as [number, string][], addColorStop: (o: number, c: string) => void g.stops.push([o, c]) };
+      gradients.push(g);
+      return g as unknown as CanvasGradient;
+    },
   };
-  return { ctx, texts, rects };
+  return { ctx, texts, rects, fills, gradients };
 }
+
+const verse = {
+  trackTitle: 'Bhagavad Gita',
+  reference: 'Shloka 2.47',
+  date: '2026-12-23',
+  original: { text: 'कर्मण्येवाधिकारस्ते मा फलेषु कदाचन', lang: 'sa' },
+  translation: { text: 'Thy business is with the action only, never with its fruits.', lang: 'en' },
+  credit: 'Translated by Annie Besant (1922), CC BY-SA 4.0',
+};
 
 describe('cards', () => {
   it('wraps on spaces, keeps verse line breaks, and ellipsises', () => {
@@ -103,6 +123,7 @@ describe('cards', () => {
     drawVerseCard(ctx, {
       trackTitle: 'Bhagavad Gita',
       reference: '2.47',
+      date: '2026-12-23',
       original: { text: 'कर्मण्येवाधिकारस्ते मा फलेषु कदाचन', lang: 'sa' },
       translation: { text: 'Thy business is with the action only, never with its fruits.', lang: 'en' },
       credit: 'Translated by Annie Besant (1922)',
@@ -123,9 +144,68 @@ describe('cards', () => {
 
   it('a very long verse stays inside the card', () => {
     const { ctx, texts } = recorder();
-    drawVerseCard(ctx, { trackTitle: 'T', reference: '1', original: { text: 'शब्द '.repeat(400), lang: 'sa' }, translation: { text: 'word '.repeat(400), lang: 'en' } });
+    drawVerseCard(ctx, { trackTitle: 'T', reference: '1', date: '2026-12-23', original: { text: 'शब्द '.repeat(400), lang: 'sa' }, translation: { text: 'word '.repeat(400), lang: 'en' } });
     const body = texts.filter((t) => t.text.includes('शब्द') || t.text.includes('word'));
     for (const t of body) expect(t.y).toBeLessThan(CARD_H - 200);
+  });
+
+  it('writes the date out the same in every locale', () => {
+    expect(cardDate('2026-12-23')).toBe('23 December 2026');
+    expect(cardDate('2027-01-05')).toBe('5 January 2027');
+    expect(cardDate('2028-02-29')).toBe('29 February 2028');
+    expect(cardDate('not-a-date')).toBe('');
+  });
+
+  it('dates a verse card with the day it is shared, above the reference', () => {
+    const { ctx, texts } = recorder();
+    drawVerseCard(ctx, { ...verse, trackId: 'gita' });
+    const kicker = texts.find((t) => t.text === 'Today’s Vani · 23 December 2026');
+    const ref = texts.find((t) => t.text === 'BHAGAVAD GITA · SHLOKA 2.47');
+    expect(kicker).toBeDefined();
+    expect(ref).toBeDefined();
+    expect(kicker!.y).toBeLessThan(ref!.y);
+  });
+
+  it('draws a known track on its 160deg hero gradient, in the hero inks', () => {
+    const { ctx, texts, fills, gradients } = recorder();
+    drawVerseCard(ctx, { ...verse, trackId: 'gita' });
+    expect(gradients).toHaveLength(1);
+    const g = gradients[0]!;
+    expect(g.stops).toEqual([
+      [0, TRACK_PALETTES['gita']!.heroA],
+      [1, TRACK_PALETTES['gita']!.heroB],
+    ]);
+    // 160deg runs top to bottom, leaning right, like the CSS on the hero.
+    const [x0, y0, x1, y1] = g.line as [number, number, number, number];
+    expect(y1).toBeGreaterThan(y0);
+    expect(x1).toBeGreaterThan(x0);
+    expect(fills[0]).toBe(g);
+    expect(texts.find((t) => t.text.includes('कर्मण्येवाधिकारस्ते'))!.fill).toBe(ON_HERO);
+    expect(texts.find((t) => t.text.startsWith('Thy business'))!.fill).toBe(ON_HERO_SOFT);
+    for (const s of ['Today’s Vani', 'BHAGAVAD GITA', 'Translated by', 'nityavani.rolledoff.com']) {
+      expect(texts.find((t) => t.text.startsWith(s))!.fill).toBe(ON_HERO_SOFT);
+    }
+  });
+
+  it('falls back to the cream card for an unknown track', () => {
+    const { ctx, texts, fills, gradients } = recorder();
+    drawVerseCard(ctx, { ...verse, trackId: 'not-a-track' });
+    expect(gradients).toHaveLength(0);
+    expect(fills[0]).toBe('#fbf7f0');
+    expect(texts.some((t) => t.fill === ON_HERO || t.fill === ON_HERO_SOFT)).toBe(false);
+    expect(texts.map((t) => t.text)).toContain('Today’s Vani · 23 December 2026');
+  });
+
+  it('never drops or ellipsises the credit, shrinking it instead', () => {
+    const credit = 'Translated by Annie Besant (1922), from Wikisource, licensed CC BY-SA 4.0, with corrections by many volunteer proofreaders over the years';
+    const { ctx, texts } = recorder();
+    drawVerseCard(ctx, { ...verse, trackId: 'gita', translation: { text: 'word '.repeat(400), lang: 'en' }, credit });
+    const creditLines = texts.filter((t) => t.font.includes('system-ui') && t.font.startsWith('400'));
+    expect(creditLines.map((t) => t.text).join(' ')).toBe(credit);
+    expect(creditLines.some((t) => t.text.includes('…'))).toBe(false);
+    // The verse stops above the credit.
+    const top = Math.min(...creditLines.map((t) => t.y)) - 40;
+    for (const t of texts.filter((x) => x.text.includes('word'))) expect(t.y).toBeLessThan(top);
   });
 
   it('a journey card shows the gentle streak and each track', () => {

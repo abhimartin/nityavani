@@ -57,7 +57,8 @@
   --gold: #9c6b14;
   /* Gold for text (the completion badge): 4.5:1 on --bg. */
   --gold-ink: #8a6212;
-  /* Text on the track-coloured hero, in both themes (the hero is dark in both). */
+  /* Text on the track-coloured hero, in both themes (the hero is dark in both).
+     Mirrored in app/src/lib/palette.ts for the share card; keep in sync (a test checks). */
   --on-hero: #fffaf2;
   --on-hero-soft: #f2e4cf;
   --line: #e7ddd0;
@@ -121,6 +122,10 @@
  * prerendered pages would emit inline styles the browser then blocks. Contrast
  * measured for WCAG AA by the designer: --on-hero on both stops, --t-ink on --bg and
  * --surface, in each theme.
+ *
+ * The light --hero-a / --hero-b below are mirrored in app/src/lib/palette.ts, because
+ * the share card's canvas cannot read these attribute-selected properties. Keep the two
+ * in sync: test/palette.test.ts parses this file and fails if they drift.
  */
 [data-track='gita'] { --hero-a: #1e2f6e; --hero-b: #1d5d78; --t-ink: #1e2f6e; --t-tint: #e8edf8; }
 [data-track='upanishads'] { --hero-a: #2e1f5c; --hero-b: #5a3680; --t-ink: #5a3680; --t-tint: #efeaf7; }
