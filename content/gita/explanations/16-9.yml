@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The first word of the Sanskrit appears as "एतव" (etava), which looks like a transcription error for "एतां" (etāṁ, "this"); the generated transliteration carries the same error. Both translations match the expected reading ("this view"), so the explanation is unaffected, but the original text should 
+reading: gita-16-9
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "This verse describes what happens to people who settle firmly into a certain outlook. \"This
+  view\" points back to the way of seeing the world described just before this verse. The verse says
+  that those who hold fast to it have lost touch with themselves (\"ruined selves\") and understand
+  little. Their actions turn fierce or cruel, and they end up working against the world's wellbeing,
+  even toward its destruction. Both translations give the same picture: the English calls such
+  people enemies of the world, and the Tamil says they intend harm to it and do cruel deeds for its
+  ruin. The point for a reader is that the verse ties belief to behaviour. How you see the world is
+  not treated as a private matter here. A narrow or distorted outlook, firmly held, is shown as
+  flowing outward into harmful action that affects everyone."
+licence: CC-BY-SA-4.0

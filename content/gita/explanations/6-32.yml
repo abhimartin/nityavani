@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil translation ends with the words "அர்ஜுனன் சொல்லுகிறான்:" ("Arjuna says:"). This is not part of verse 6.32; it appears to be the speaker introduction for 6.33 carried over in transcription. The reviewer may want to trim it before display. The rest of the Tamil text and the Besant translatio
+reading: gita-6-32
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'Krishna tells Arjuna what marks the highest kind of yogi. It is not a special power or a
+  withdrawn life, but a way of seeing: looking at everything with an equal eye, whether it is
+  pleasant or painful. The measure for this is "the likeness of the Self", which means taking your
+  own self as the point of comparison. The wording can be read in two ways. One is that you
+  understand the joy and suffering of others by likening them to your own, so that their pain
+  matters to you as yours does. The other is that you meet pleasure and pain alike with the same
+  steadiness, because the same Self is present everywhere. Either way, the verse ties spiritual
+  maturity to how evenly you regard the world.'
+licence: CC-BY-SA-4.0

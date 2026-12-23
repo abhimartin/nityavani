@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil translation as transcribed has "you are Sat" but no "Asat", although the Sanskrit has sadasat and the Tamil then says "beyond those" (plural). This looks like a dropped phrase in the transcription; please check against a printed Bharati text. Also, the glosses of Sat and Asat as "what is" 
+reading: gita-11-37
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+  - bharati-tamil-gita
+text: 'This verse is praise in the form of a question: how could anyone not bow to you? The speaker
+  then gives the reasons. The one addressed is called the first cause, greater even than Brahma, the
+  creator god. He is infinite, the lord of the gods, and the home in which all worlds rest. The last
+  line reaches further. Besant leaves two Sanskrit words untranslated: Sat and Asat, roughly "what
+  is" and "what is not". The verse says the divine is the imperishable, is both of these, and is
+  also whatever lies beyond them. In other words, no category is wide enough, not even existence and
+  non-existence together. You might read it as a picture of awe, where reverence is not commanded
+  but is the natural response to something seen as the source of everything.'
+licence: CC-BY-SA-4.0

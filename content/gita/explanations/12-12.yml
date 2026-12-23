@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The two translations differ on the last clause. The Sanskrit 'tyāgāc chāntir anantaram' and Besant say peace follows on (or immediately after) renunciation. The Tamil says peace is higher than that renunciation, treating it as a further comparison. The explanation mentions both phrasings neutrally; 
+reading: gita-12-12
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+  - bharati-tamil-gita
+text: "This verse lays out a kind of ladder. Wisdom, it says, is better than constant practice,
+  meaning repeated effort done without understanding. Meditation is better than wisdom. And better
+  than meditation is letting go of the fruit of action: doing what you have to do without clinging
+  to how it turns out for you. The verse ends with peace. In the English translation, peace follows
+  once that letting go has happened; the Tamil translation phrases it as peace being higher still
+  than renunciation. Either way, the direction is the same. The verse points away from effort and
+  technique for their own sake and toward a quiet mind that is no longer anxious about results. You
+  might notice that the step it ranks highest is not something reserved for experts, but an attitude
+  that can be brought to any ordinary task."
+licence: CC-BY-SA-4.0

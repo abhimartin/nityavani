@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Besant text reads "I the ablation", which looks like a transcription error for "oblation" (the Sanskrit is kratu, a ritual act, and the Tamil has "ōmam", a fire offering). Please check it against the printed edition. The explanation avoids the word. Also, the two translations differ on auṣadham 
+reading: gita-9-16
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse is a list, and the repetition is the point. The speaker names each part of a fire
+  ritual one by one and says "I am that": the ritual act, the sacrifice, the offering made to
+  ancestors, the herb, the sacred words that are chanted, the clarified butter poured in, the fire,
+  and the offering that is burnt. Nothing in the ceremony is left out. The idea is that the divine
+  is not only the one who receives worship from a distance but is present in every piece of it: the
+  materials, the words, the flame and the act itself. The translations differ on small details. The
+  English calls one item a "fire-giving herb", where the Tamil simply says "medicine". For a reader
+  today, the verse invites the thought that the sacred may be found in the ordinary things used to
+  reach for it.'
+licence: CC-BY-SA-4.0

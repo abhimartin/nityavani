@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Besant's English matches the Sanskrit. The Tamil text as transcribed appears to omit "at the coming of day" (aharāgame) in its first sentence, and has a stray asterisk before the word for night, possibly a footnote marker or a transcription drop. Please check the Tamil against the source. The explan
+reading: gita-8-18
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+  - bharati-tamil-gita
+text: This verse describes a vast rhythm. When "day" comes, everything that can be seen or known
+  streams out of something called the unmanifested, a hidden state in which nothing has yet taken
+  form. When "night" comes, all of it dissolves back into that same hidden state. Since the verse
+  speaks of all manifested things, the day and night here are on the scale of the whole world rather
+  than a single sunrise and sunset. Nothing is pictured as coming from nowhere or vanishing into
+  nothing. Things appear, then return to the source they came from. You might read this as a
+  reminder that whatever exists in a visible form is temporary, and part of a cycle much larger than
+  any one life. The verse does not say here what, if anything, lies beyond that cycle.
+licence: CC-BY-SA-4.0

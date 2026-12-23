@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The two translations differ in the second half: Besant has first person ("I go indeed to that Primal Man"), matching the Sanskrit prapadye, while Bharati's Tamil has third person (the seeker stands relying on the Primal Person). They also differ on padam ("path" vs "state"). The explanation presents
+reading: gita-15-4
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse points to a goal beyond the ordinary world: a place or path from which, once
+  reached, there is no coming back. The English translation calls it a path to be sought, while the
+  Tamil speaks of a state that can be attained; the Sanskrit word, padam, can carry both senses. The
+  verse then names where that goal lies: in the Primal Person, the original source from which the
+  ancient flow of energy or activity, everything that moves and happens, first streamed out. In the
+  English, this is spoken in the first person, "I go indeed to that Primal Man", like words a seeker
+  might say as an act of taking refuge. The Tamil instead describes the seeker as someone who rests
+  in that Primal Person. Either way, the idea is that lasting freedom is found by turning back
+  toward the source of all things.'
+licence: CC-BY-SA-4.0

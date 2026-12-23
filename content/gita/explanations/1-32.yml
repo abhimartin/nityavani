@@ -1,0 +1,16 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil translation as transcribed appears to say the opposite of the Sanskrit and of Besant in its first sentence: it reads "நான் வெற்றியை விரும்புகிறேன் ... வேண்டுகிறேன்" ("I desire victory ... I want kingdom and pleasures"), whereas the Sanskrit has "na kāṅkṣe" ("I do not desire"). This looks l
+reading: gita-1-32
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+text: "Here Arjuna speaks to Krishna, whom he also calls Govinda. He says he does not want victory,
+  nor a kingdom, nor pleasures. Then he turns it into a question: what use is a kingdom to us, what
+  use is enjoyment, or even life itself? These are the very things a person would normally fight
+  for, and he finds that they have lost their pull on him. Notice that he does not argue here, he
+  simply reports how he feels: the prizes look empty. The verse leaves the question open rather than
+  answering it. You may recognise the moment, when something you were working toward suddenly seems
+  not worth its cost, and you have to ask what you actually want and why."
+licence: CC-BY-SA-4.0

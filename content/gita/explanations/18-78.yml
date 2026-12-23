@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Besant's English lists three qualities (prosperity, victory, happiness) and appears to leave out the Sanskrit nīti, which the Tamil renders as unwavering justice; the explanation mentions both. The Tamil text also ends with a colophon ("Srimad Bhagavad Gita is completed") that is not part of the ver
+reading: gita-18-78
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This is the final verse of the Gita, and it ends on a note of personal conviction. The
+  narrator says that wherever Krishna, called the Lord of Yoga, and Partha (Arjuna), the archer, are
+  found together, prosperity, victory and happiness are assured. The Tamil translation shown here
+  also names a justice that never wavers, a fourth quality that the Sanskrit verse includes as well.
+  Notice the pairing: Krishna is the one who has guided and taught throughout, and Arjuna is the one
+  holding the bow, ready to act. One way to read the verse is that good outcomes follow where wisdom
+  and willing effort stand side by side. The closing words, "So I think," are modest. The narrator
+  presents this as his own settled view and leaves you to weigh it.'
+licence: CC-BY-SA-4.0

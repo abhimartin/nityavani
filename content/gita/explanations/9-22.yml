@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The Tamil renders yogakṣemaṃ as "nanmai tīmai" (their good and bad), which differs from Besant's "full security" and is not a literal match for the Sanskrit term. The explanation presents both readings side by side; please check that the Tamil transcription is accurate and that this framing is accep
+reading: gita-9-22
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'Krishna is speaking here, and he makes a promise. It is addressed to people who worship him
+  alone, with their minds not wandering to anything else, and who stay steadily joined to him. The
+  English translation calls them "ever harmonious" and the Tamil calls them constant yogis. To such
+  people he says, "I bring full security." The Sanskrit word behind this is yogakshema, and the two
+  translations take it a little differently. The English reads it as complete security. The Tamil
+  has Krishna say that he himself will bear responsibility for their good and their bad. Either way,
+  the idea is that someone whose attention rests wholly on the divine does not carry the burden of
+  their welfare alone. Notice that the verse says "I carry": the care is described as personal and
+  direct.'
+licence: CC-BY-SA-4.0

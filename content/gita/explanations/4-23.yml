@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The printed Sanskrit reads "muktasya" (freed, liberated), which the Tamil translation follows, but Besant has "harmonious", the word she normally uses for "yukta". This may reflect a variant reading or a looser rendering. The explanation mentions the difference neutrally; reviewer should confirm tha
+reading: gita-4-23
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: 'This verse describes a certain kind of person and what happens to their actions. They no
+  longer cling to things, their mind rests steadily in wisdom, and they do their work as a
+  sacrifice, meaning as an offering rather than for personal gain. For such a person, the verse
+  says, all action "melts away". The Tamil translation says it slips off by itself. The person does
+  not stop acting. The point seems to be that their actions no longer stick to them or bind them,
+  because nothing is being grasped for. The two translations differ on one word: the English calls
+  this person "harmonious", while the Tamil says they have attained freedom. Either way, the verse
+  suggests that the spirit in which you act matters as much as what you do.'
+licence: CC-BY-SA-4.0

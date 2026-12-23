@@ -1,0 +1,19 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Besant renders the first verb, hṛṣyati, as 'loveth'. The Sanskrit word normally means to rejoice or exult, and the Tamil translation has 'களித்தல்' (rejoicing). The explanation points out the difference using the Tamil source. A reviewer should check that this is handled acceptably, and also check t
+reading: gita-12-17
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - bharati-tamil-gita
+  - besant-1922-sanskrit
+text: "Krishna continues describing the kind of person who is dear to him. This verse lists four
+  reactions such a person has moved beyond. The English here says they neither love nor hate, grieve
+  nor desire. The Tamil translation words the first as not exulting, which suggests the point is not
+  being swept up in elation rather than not caring for anyone. Together the four make two pairs:
+  being thrilled or repelled by what is in front of you, and mourning what is lost or craving what
+  is absent. The person is also said to renounce good and evil. The verse does not spell this out.
+  It may mean letting go of attachment to pleasant and unpleasant outcomes, rather than ignoring
+  right and wrong. What remains through all of this is devotion. The picture is of steadiness: a
+  heart that is not thrown about by gain and loss."
+licence: CC-BY-SA-4.0

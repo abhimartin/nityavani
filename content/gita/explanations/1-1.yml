@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: gita-1-1
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+  - bharati-tamil-gita
+text: "The Gita opens with a question, not a teaching. Dhritarashtra asks Sanjaya what happened when
+  two armies gathered, eager to fight, on the field of Kuru. One army he calls \"my people\"; the
+  other is the Pandavas. Notice that small word \"my\": before anything else is said, the speaker
+  has already drawn a line between his side and the other. The place is also described in two ways
+  at once. It is a battlefield, but the translation calls it a holy plain, and the Sanskrit word
+  used is dharma, which carries the sense of right or duty. So the scene is set somewhere that is
+  both a place of conflict and a place where what is right is at stake. Everything that follows in
+  the Gita is, in effect, Sanjaya's answer to this one question."
+licence: CC-BY-SA-4.0

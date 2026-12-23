@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The two translations differ in the second half. Besant's English follows the Sanskrit (tām eva śraddhāṃ vidadhāmi: 'I bestow/make firm that very faith'). The Tamil says 'I take on the form suited to his unwavering faith', which does not appear to match the Sanskrit wording. The explanation mentions 
+reading: gita-7-21
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - besant-1922
+  - besant-1922-sanskrit
+  - bharati-tamil-gita
+text: "Krishna is speaking here about people who worship in different ways. Whatever form or aspect
+  of the divine a person sincerely wants to worship, Krishna says he is the one who makes that
+  person's faith steady. In the English translation, the faith itself is his gift: he does not pull
+  the worshipper away from the chosen form but strengthens the devotion already there. The Tamil
+  translation puts the last part differently, saying that Krishna takes on the form that suits the
+  devotee's unwavering faith. Both renderings share one idea: sincere worship, whatever form it is
+  directed to, is met and supported rather than rejected. The verse invites you to consider that the
+  faith a person holds, and the faith of others who worship differently, may have a single source."
+licence: CC-BY-SA-4.0
