@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-330
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This verse is about the weight of taking life. It reports a saying of the wise: people who
+  now live in sick, painful bodies, in poverty and low standing, are those who once separated life
+  from a body, meaning they killed. The prose rendering adds in brackets that this happened in a
+  former birth and that the victims were animals, which makes the idea explicit: an act of killing
+  follows the killer and returns as suffering. Notice that the verse says \"the wise declare\",
+  presenting this as received teaching. Its force is aimed at the reader's own choices. It is a
+  warning about how seriously to treat any living creature's life, not an invitation to judge people
+  who are ill or poor."
+licence: CC-BY-SA-4.0

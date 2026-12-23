@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The meaning of the verse and translation is clear and they agree, but the transcribed verse translation reads "hollowed waters", which looks like a transcription error for "hallowed waters" (sacred waters). Please check the displayed translation text against the 1886 source.
+reading: thirukkural-278
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet is about the gap between how a person looks and what they are inside. It
+  describes people who bathe in sacred waters and carry themselves like the great and holy, earning
+  a fine reputation, while their minds remain stained and their real conduct stays hidden. The verse
+  says there are many such people, not just a few. The washing here is a picture of outward
+  religious practice: water can clean the body, but it does not reach the heart. The point is not
+  that ritual is worthless, but that it can become a mask when the inner life does not match. You
+  might read it as a caution against being too easily impressed by a show of piety, and also as a
+  quiet question to ask yourself: is what others see of me the same as what is really there?"
+licence: CC-BY-SA-4.0

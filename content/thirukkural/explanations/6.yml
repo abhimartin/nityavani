@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The prose translation reads "Those shall long proposer", which looks like a transcription error for "prosper"; I explained it as "prosper" (the verse line says "long live"). Please check the translation text against the source before display. The translation otherwise seems to match the Tamil verse.
+reading: thirukkural-6
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: 'This verse describes a way of living and makes a promise about it. It speaks of someone who
+  has quenched the desires that enter through the five senses, pictured here as five gates: sight,
+  hearing, smell, taste and touch. The path this one has shown is called faultless and free from
+  falsehood. Those who stand firmly on it, the verse says, will live long and well. The translation
+  writes "Him" with a capital letter, pointing to a divine or perfected being, but the verse does
+  not name him. What it stresses is the quality that defines him, which is mastery over craving, and
+  the honesty of the way he has laid out. You might read it as a simple claim: a life not pushed
+  around by every appetite, and not built on pretence, is one that lasts.'
+licence: CC-BY-SA-4.0

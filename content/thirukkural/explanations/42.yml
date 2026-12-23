@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-42
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: This verse says that a person living an ordinary family life is the support of three groups
+  who cannot support themselves. The first is those who have left worldly life behind; the verse
+  translation calls them anchorites, meaning people who have withdrawn for a spiritual life, while
+  the prose version says "the forsaken". The second is the poor. The third is the dead, though the
+  verse does not spell out how they are helped. The point is that the householder, the one who
+  earns, cooks and keeps a home, is not living a lesser life. Others lean on that home. The prose
+  rendering adds that this helping is the very thing that makes a household life flourish. You might
+  read it as a quiet reminder that everyday work and a stocked kitchen can be a form of care for
+  people beyond your own family.
+licence: CC-BY-SA-4.0

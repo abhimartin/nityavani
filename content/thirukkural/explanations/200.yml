@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-200
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet gives one piece of advice from two sides: if you are going to speak, say things
+  that bear fruit, and leave unsaid the things that do not. The translation uses the image of fruit
+  for words that are useful, words that leave the listener with something of value. The verse does
+  not ask you to be silent, and it does not list which topics count as worthwhile. It simply sets a
+  test you can apply before opening your mouth: will this do any good? The Tamil original returns to
+  the word for speaking again and again, and the translation echoes this by repeating \"If speak you
+  will\", which makes the verse sound like a rule meant to be remembered. It might matter because so
+  much of daily life is talk, and a moment's pause over whether your words help anyone can change
+  what you choose to say."
+licence: CC-BY-SA-4.0

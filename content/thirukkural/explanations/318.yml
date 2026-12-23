@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: The translation matches the verse, but the Tamil text appears to have a transcription error: the first word reads "தன்னயிர்க்கு" where "தன்னுயிர்க்கு" is expected (missing vowel sign). Please check the original against the source before publishing.
+reading: thirukkural-318
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: 'This verse asks a question instead of giving a rule. You already know what it feels like to
+  be hurt, because you have felt it yourself. So how can a person who knows that pain go on to cause
+  it to someone else? The verse does not answer. It leaves the question with you, and that is where
+  its force lies. Your own experience of suffering is treated as all the evidence you need: what
+  hurts you hurts others in the same way. The two English renderings differ slightly in how far this
+  reaches. The verse translation speaks of the "soul of man", while the prose speaks of "other
+  creatures", which would take in every living being and not only people. Either way, the test is
+  simple and personal: remember your own pain before you act.'
+licence: CC-BY-SA-4.0

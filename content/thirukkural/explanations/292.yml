@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-292
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: 'This couplet makes a striking claim about honesty: even a falsehood can count as
+  truthfulness, provided it brings about a good that is completely free from fault. The verse
+  measures truthful speech not only by whether the words match the facts, but by what the words do.
+  The condition is strict, though. The benefit has to be faultless, which suggests that a lie told
+  for your own gain, or one that quietly harms someone, would not qualify. The word "even" also
+  signals that this is an exception rather than a licence to lie whenever it is convenient. You
+  might read it as an invitation to ask, before speaking, not just "Is this accurate?" but also
+  "Will this do harm or good?" How far the exception stretches is left for the reader to weigh.'
+licence: CC-BY-SA-4.0

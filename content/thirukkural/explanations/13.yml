@@ -1,0 +1,16 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-13
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet comes from the Kural's early praise of rain. Its point is simple and stark: if
+  the clouds hold back the rain people were counting on, hunger follows, and it does not stay small.
+  The translation pictures the earth as a wide land ringed by ocean, and that detail carries a quiet
+  irony. A world surrounded by water can still starve, because it is rain falling from the sky, not
+  the sea, that grows food. The word \"deceive\" treats the rain almost like a promise that can be
+  broken, showing how much human life leans on something no one controls. You might read it as a
+  reminder that every meal depends on the weather, and that plenty is never guaranteed."
+licence: CC-BY-SA-4.0

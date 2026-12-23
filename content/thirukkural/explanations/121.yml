@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-121
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet sets two paths side by side. Self-control, it says, carries a person to the
+  company of the immortals, to the bliss the gods share. Its opposite, a life without restraint,
+  leads into the deepest darkness and leaves you there. The prose rendering adds \"of hell\" in
+  brackets, showing this is the translators' way of reading the darkness; the Tamil verse itself
+  simply says deep darkness. You can take the verse as a statement about what follows after death,
+  or as a picture of how life goes here and now: mastering your impulses lifts you up, while giving
+  in to every urge slowly drags you somewhere hard to climb out of. Either way, the point is that
+  restraint is not a small private virtue. In this verse, it decides the direction of a whole life."
+licence: CC-BY-SA-4.0

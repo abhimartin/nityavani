@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-270
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: 'This verse offers a blunt explanation for why so many people go without. In the translation,
+  the many "all things lack" because only a few practise austerity, meaning self-discipline and the
+  willingness to bear hardship for a higher purpose, while most people avoid that kind of
+  difficulty. The prose rendering puts it in terms of the destitute and the rich: there are many of
+  the first and few of the second because the disciplined are few. You can read this as a claim
+  about how the world works, where lasting prosperity grows out of restraint and effort rather than
+  luck. The verse itself does not say whether the lack it speaks of is only material, so it can also
+  be read more broadly, as a lack of anything truly worth having. Either way, it invites you to ask
+  what you are willing to give up, and endure, for what you value.'
+licence: CC-BY-SA-4.0

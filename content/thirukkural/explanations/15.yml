@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-15
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: 'This couplet gives rain the power over both ruin and recovery. The translation says rain
+  "works all": it spreads ruin, and it also brings timely aid that lets the ruined rise again. The
+  prose line makes the meaning plain. When rain fails to come, people are ruined; when it falls,
+  they are restored to fortune. The same force stands behind both outcomes. The verse does not treat
+  rain as simply good or bad. It points out how completely human life depends on it, since crops,
+  food and livelihoods all rest on something no one controls. You might read it as a reminder of how
+  much of what we call our own success or failure rests on things outside us, and as a prompt to
+  respect what sustains us while it is here.'
+licence: CC-BY-SA-4.0

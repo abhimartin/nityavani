@@ -1,0 +1,18 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-1
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: 'This opening couplet of the Thirukkural makes a simple comparison. Every alphabet starts with
+  the letter A, and in the same way, the verse says, the world starts with God. The translation
+  calls this source the "Primal Deity" and the "eternal God", meaning the one who comes first,
+  before everything else. The image is easy to picture: just as A stands at the head of all the
+  letters and all writing follows from it, the world too has a first beginning that everything else
+  follows from. Notice that the verse does not name a particular deity or describe one. It only
+  points to a first source. As the very first verse of the book, it sets a tone of looking to where
+  things begin before saying anything else. You might read it as an invitation to pause and ask what
+  comes first in your own life.'
+licence: CC-BY-SA-4.0

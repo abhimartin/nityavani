@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-17
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet comes from the Kural's early verses in praise of rain. It pictures the sea, the
+  largest thing most of us can imagine, and says even it depends on something else. Clouds draw
+  water up from the ocean; if they kept it and never gave it back as rain, the translation says, the
+  sea's own wealth would shrink. The point is simple and striking: nothing is so vast that it stands
+  alone. The ocean looks like the source of everything, yet it too is part of a cycle of taking and
+  returning. You can read it plainly as an observation about nature and how much life rests on rain.
+  You may also notice a wider idea in the image: that abundance lasts only when what is taken is
+  given back."
+licence: CC-BY-SA-4.0

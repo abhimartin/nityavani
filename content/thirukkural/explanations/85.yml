@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-85
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet asks a question instead of making a statement: does a person who feeds guests
+  first, and only then eats what is left, even need to sow seed in their field? The verse rendering
+  in the translation spells out the implied answer: such a person's fields will yield rich harvests
+  without being sown at all. The image is deliberately bold. A farmer who does not plant should have
+  nothing, yet the verse suggests that generosity is itself a kind of sowing. Notice the order of
+  things, too: the host does not share leftovers with the guest, but serves the guest first and
+  takes the remainder. You can read this as a promise that giving brings abundance back, or as a
+  vivid way of praising hospitality. The verse leaves that open by framing it as a question."
+licence: CC-BY-SA-4.0

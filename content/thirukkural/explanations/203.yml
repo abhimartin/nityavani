@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Pope's verse rendering says "wisdom's highest law" but the prose line beneath it says "the chief of all virtues". The Tamil has அறிவினுள் (among wisdom/knowledge), so the explanation follows "wisdom". Reviewer may wish to check that the prose line is transcribed correctly, or decide whether to displ
+reading: thirukkural-203
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet says that refusing to harm people, even those who hate you, is the highest form
+  of wisdom. The words \"'tis said\" show the poet is passing on a long-held view rather than a
+  private opinion. The key word is \"even\". Being harmless toward friends is easy. The test comes
+  when someone has wronged you and striking back feels deserved. The verse does not ask you to like
+  your enemies or to pretend nothing happened. It asks only that you do not return the harm. Calling
+  this wisdom, and not just kindness, suggests that restraint is a matter of seeing clearly: a
+  person who truly understands how harm works chooses not to add to it. You might ask yourself where
+  in your own life that choice is hardest."
+licence: CC-BY-SA-4.0

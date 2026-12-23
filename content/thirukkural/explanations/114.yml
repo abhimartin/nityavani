@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. The model flagged this as uncertain: Two points for review. (1) The Tamil text reads "காணப்ப படும்", which looks like a transcription slip for "காணப் படும்" / "காணப்படும்"; please check against the source. (2) The explanation mentions that "எச்சம்" literally means "what remains" and can be read more broadly than "offspring". This comes
+reading: thirukkural-114
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This couplet comes from a part of the Kural concerned with fairness. It says that whether a
+  person was truly just or unjust will show in time, and that the proof lies in what they leave
+  behind. The translation here takes this as children: a fair person's uprightness shows in good
+  offspring, and an unfair person's lack of it shows too. The Tamil word behind \"offspring\"
+  literally means \"what remains\", so the line can also be read more broadly, as a person's legacy
+  and the name they leave. Either way, the point is that fairness is hard to fake over a lifetime.
+  You may look just or unjust for a while, but the lasting results of how you treated people tell
+  the real story."
+licence: CC-BY-SA-4.0

@@ -1,0 +1,17 @@
+# AI DRAFT, NOT REVIEWED. Edit freely; set review: approved and reviewed_by when you are happy with it.
+reading: thirukkural-20
+review: draft
+drafted_by: ai
+model: claude-fable-5-2
+cites:
+  - pope-1886-kural
+  - thirukkural-tamil-wikisource
+text: "This verse closes a chapter in praise of rain with a simple chain of reasoning. Everyone
+  agrees that life cannot go on without water. But water itself depends on rain falling from the
+  sky. So whoever you are, everything you do rests on something you cannot command. The two
+  renderings given here take the last word differently. The verse translation reads it as right
+  conduct: when the rain fails, no one can keep walking in the ordered way of duty. The prose
+  rendering reads it as the flow of water itself: without rain, nothing flows. Both point the same
+  way. Ordinary life and even goodness stand on a gift from the sky that is easy to take for
+  granted. You might notice how much of your own daily routine quietly depends on it."
+licence: CC-BY-SA-4.0
