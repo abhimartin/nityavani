@@ -118,6 +118,10 @@ it again later), and opens one PR per finished track.
   sample first: run (a) and read its drafts before (b) anyway, because the sample is what
   shows whether the prompt produces usable explanations. Do not split the full run into several under-budget commands to get around this: the
   budget applies per command, not to the credit.
+- **No double submits:** `--submit` also refuses (exit 4, nothing sent) when any reading it
+  would send is already in a batch that has not been collected, and names that batch. Run
+  `--collect all` first. It checks only this checkout's `.drafts/manifest.json`, so submit
+  and collect from one machine.
 - **After:** `--collect` prints, and puts in each PR body, the measured usage from the API
   (input, cache write, cache read, output, of which thinking) and the actual cost at batch
   prices. The Anthropic Console's usage page is the final word.

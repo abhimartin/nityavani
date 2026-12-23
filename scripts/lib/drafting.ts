@@ -337,6 +337,28 @@ export function budgetProblem(estimateUsd: number, budgetUsd: number): string | 
 }
 
 /**
+ * null when none of `readingIds` is in a batch that is still uncollected, otherwise the
+ * refusal message naming those batches.
+ *
+ * Without this, a second --submit drafted (and billed) the same readings again: on
+ * 2026-12-23 a full run was submitted twice, and cancelling the duplicate saved only the
+ * 67 of 1,139 requests not yet started. A submitted reading has no explanation file until
+ * --collect writes one, so the "skip readings that already have a file" rule cannot see
+ * it; the manifest can. Only this machine's manifest is checked: a run submitted from
+ * another checkout is invisible here.
+ */
+export function pendingProblem(manifest: readonly BatchRecord[], readingIds: readonly string[]): string | null {
+  const wanted = new Set(readingIds);
+  const clashes = manifest
+    .filter((b) => !b.collectedAt)
+    .map((b) => ({ b, overlap: b.readings.filter((id) => wanted.has(id)).length }))
+    .filter((c) => c.overlap > 0);
+  if (clashes.length === 0) return null;
+  const list = clashes.map((c) => `  ${c.b.batchId} (${c.b.track}, submitted ${c.b.submittedAt}): ${c.overlap} of these readings`).join('\n');
+  return `Refusing to submit: these batches are not collected yet and already cover readings in this run:\n${list}\nRun --collect all first (it skips batches still running; run it again later). If a batch is lost for good, remove its record from .drafts/manifest.json deliberately.`;
+}
+
+/**
  * N items spread evenly across the list, deterministically: the middle of each of N
  * equal slices. The same list and N always give the same sample, so a sample run can be
  * repeated or extended, and it covers the start, middle and end of a text instead of

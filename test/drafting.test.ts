@@ -5,7 +5,7 @@
  * `review: draft` or is rejected outright.
  */
 import { spawnSync } from 'node:child_process';
-import { mkdtempSync } from 'node:fs';
+import { cpSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { parse } from 'yaml';
@@ -15,6 +15,7 @@ import {
   ANSWER_ALLOWANCE,
   batchRequest,
   budgetProblem,
+  pendingProblem,
   CALIBRATION_MARGIN,
   calibratedOutput,
   CHARS_PER_TOKEN,
@@ -273,6 +274,29 @@ describe('cost estimate (characters only, no token-counting call)', () => {
   });
 });
 
+describe('duplicate-submit guard', () => {
+  const rec = (over: Partial<BatchRecord>): BatchRecord => ({ batchId: 'msgbatch_pending1', track: 'gita', model: 'claude-fable-5-2', effort: 'medium', submittedAt: '2026-12-23T06:40:00Z', estimateUsd: 11, readings: ['gita-1-1', 'gita-1-2'], allowed: {}, ...over });
+
+  it('refuses when a reading is already in an uncollected batch, naming the batch', () => {
+    const msg = pendingProblem([rec({})], ['gita-1-2', 'gita-1-3']);
+    expect(msg).toMatch(/Refusing to submit/);
+    expect(msg).toMatch(/msgbatch_pending1 \(gita, submitted 2026-12-23T06:40:00Z\): 1 of these readings/);
+    expect(msg).toMatch(/--collect all/);
+  });
+
+  it('allows readings that are only in collected batches, or in none', () => {
+    expect(pendingProblem([rec({ collectedAt: '2026-12-23T07:00:00Z' })], ['gita-1-1'])).toBeNull();
+    expect(pendingProblem([rec({})], ['thirukkural-1'])).toBeNull();
+    expect(pendingProblem([], ['gita-1-1'])).toBeNull();
+  });
+
+  it('lists every clashing batch, as a repeated full run would hit one per track', () => {
+    const msg = pendingProblem([rec({}), rec({ batchId: 'msgbatch_pending2', track: 'thirukkural', readings: ['thirukkural-1'] })], ['gita-1-1', 'thirukkural-1']);
+    expect(msg).toMatch(/msgbatch_pending1/);
+    expect(msg).toMatch(/msgbatch_pending2/);
+  });
+});
+
 describe('budget guard', () => {
   it('refuses over budget and accepts within it', () => {
     expect(budgetProblem(96.27, 90)).toMatch(/Refusing to submit: the estimate \$96.27 exceeds --budget \$90.00/);
@@ -281,10 +305,19 @@ describe('budget guard', () => {
     expect(budgetProblem(1, Number('abc'))).toMatch(/positive/);
   });
 
+  // A throwaway copy of the fixture tree with its drafts removed, so the CLI always has
+  // licensed readings left to submit, whatever state the live content is in.
+  const draftingRoot = (): string => {
+    const dir = mkdtempSync(join(tmpdir(), 'nv-drafting-'));
+    cpSync(resolve(import.meta.dirname, 'fixtures/tree'), dir, { recursive: true });
+    rmSync(join(dir, 'content/demo/explanations'), { recursive: true, force: true });
+    return dir;
+  };
+
   it('--submit over budget exits 3 before any client exists (no key, no network)', () => {
-    const env = { ...process.env };
+    const env: NodeJS.ProcessEnv = { ...process.env, NITYAVANI_DRAFTING_ROOT: draftingRoot() };
     delete env['ANTHROPIC_API_KEY'];
-    const r = spawnSync(process.execPath, ['scripts/draft-explanations.ts', '--track', 'gita', '--sample', '5', '--submit', '--budget', '0.01'], { cwd: resolve(import.meta.dirname, '..'), env, encoding: 'utf8' });
+    const r = spawnSync(process.execPath, ['scripts/draft-explanations.ts', '--track', 'demo', '--submit', '--budget', '0.0000001'], { cwd: resolve(import.meta.dirname, '..'), env, encoding: 'utf8' });
     expect(r.status).toBe(3);
     expect(r.stderr).toMatch(/Refusing to submit/);
     // Without the guard it would have stopped at the missing key (exit 2) instead.
@@ -292,11 +325,23 @@ describe('budget guard', () => {
   });
 
   it('--submit with no key, token or ant profile exits 2 before any request, pointing at ant auth login', () => {
-    const env: NodeJS.ProcessEnv = { ...process.env, ANTHROPIC_CONFIG_DIR: mkdtempSync(join(tmpdir(), 'nv-noauth-')) };
+    const env: NodeJS.ProcessEnv = { ...process.env, ANTHROPIC_CONFIG_DIR: mkdtempSync(join(tmpdir(), 'nv-noauth-')), NITYAVANI_DRAFTING_ROOT: draftingRoot() };
     for (const k of ['ANTHROPIC_API_KEY', 'ANTHROPIC_AUTH_TOKEN', 'ANTHROPIC_PROFILE', 'ANTHROPIC_FEDERATION_RULE_ID', 'ANTHROPIC_ORGANIZATION_ID']) delete env[k];
-    const r = spawnSync(process.execPath, ['scripts/draft-explanations.ts', '--track', 'gita', '--sample', '1', '--submit'], { cwd: resolve(import.meta.dirname, '..'), env, encoding: 'utf8' });
+    const r = spawnSync(process.execPath, ['scripts/draft-explanations.ts', '--track', 'demo', '--submit'], { cwd: resolve(import.meta.dirname, '..'), env, encoding: 'utf8' });
     expect(r.status).toBe(2);
     expect(r.stderr).toMatch(/No Anthropic credentials found\. Run `ant auth login`/);
+  });
+
+  it('--submit of readings already in an uncollected batch exits 4 before any client exists', () => {
+    const dir = draftingRoot();
+    mkdirSync(join(dir, '.drafts'));
+    const pending = { batchId: 'msgbatch_fixturepending', track: 'demo', model: 'claude-fable-5-2', effort: 'medium', submittedAt: '2026-12-23T07:00:00Z', estimateUsd: 0.01, readings: ['demo-1-1', 'demo-1-3'], allowed: {} };
+    writeFileSync(join(dir, '.drafts/manifest.json'), JSON.stringify({ batches: [pending] }));
+    const env: NodeJS.ProcessEnv = { ...process.env, NITYAVANI_DRAFTING_ROOT: dir };
+    delete env['ANTHROPIC_API_KEY'];
+    const r = spawnSync(process.execPath, ['scripts/draft-explanations.ts', '--track', 'demo', '--submit'], { cwd: resolve(import.meta.dirname, '..'), env, encoding: 'utf8' });
+    expect(r.status).toBe(4);
+    expect(r.stderr).toMatch(/msgbatch_fixturepending \(demo/);
   });
 });
 
